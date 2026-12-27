@@ -1,4 +1,0 @@
-bed(0,at('rock1')-.6,[AM,F_,DM,EM],96,'drive'); bed(at('rock1'),at('air1')-.6,[AM,CC,DM,F_],92); bed(at('air1'),at('pole1')-.6,[DM,AM,F_,EM],92); bed(at('pole1'),at('jump1')-.4,[F_,CC,DM,AM],84)
-bed(at('jump1','jump'),at('jump3')-.3,[AM,F_,CC,GG],116,'drive',1.1); bed(at('jump3'),end('jump4')+.3,[F_,AM,CC,GG],80,'still',1.3); bed(at('jump5'),end('jump5')+.6,[AM,F_,CC,GG],116,'drive',1.1)
-bed(at('grav1'),at('mid1')-.6,[CC,AM,F_,GG],90); bed(at('mid1'),end('mid2')+.4,[F_,CC],70,'still',1.5); bed(at('mid3'),end('mid5')+.6,[AM,F_,CC,GG],116,'drive'); bed(at('up1'),end('up4')+.6,[AM,EM,F_,DM],100,'drive')
-bed(at('ever1'),at('race1')-.6,[F_,CC,AM,GG],80); bed(at('race1'),at('rail1')-.6,[CC,GG,AM,F_],112,'happy'); bed(at('rail1'),at('stay1')-.6,[CC,F_,AM,GG],104,'happy'); bed(at('stay1'),at('moon1')-.6,[AM,F_],72,'still',1.4); bed(at('moon1'),at('last1')-.6,[F_,CC,DM,CC],84); bed(at('last1'),T['total'],[AM,F_,CC,GG],100,'drive')
