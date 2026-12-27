@@ -22,7 +22,8 @@ for x in claims:
 linked = [x for x in claims if x.get('url')]; site = lambda u: '.'.join(urllib.parse.urlsplit(u).hostname.split('.')[-2:])
 if len(found) < 2 or len(found) < .6 * len(linked): bad.append(f'only {len(found)} of {len(linked)} claims are proven. At least 2, and 6 out of 10, are needed. Replace pages that don\'t open')
 if len({site(x['url']) for x in found}) < 2: bad.append('all proofs are from one site. Use at least 2')
-if len(linked) < len(claims) / 2: bad.append('more than half of the claims are only calculated')
+most = 2 / 3 if 'long/episodes' in d.replace('\\', '/') else 1 / 2      # a long story follows our own simulation, so it calculates more
+if len(claims) - len(linked) > len(claims) * most: bad.append('too many claims are only calculated. Find pages for more of them')
 number = re.compile(r'\b(hundred|thousand|million|billion|trillion|percent|(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-\w+)?|(?:\w+) (?:miles|mph|degrees|pounds|tons|feet|gs))\b')
 have = {x['scene'] for x in claims}
 for n, s in script:
