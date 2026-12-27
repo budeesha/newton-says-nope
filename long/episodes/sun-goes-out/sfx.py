@@ -9,7 +9,7 @@ shut(at('dark1','click')-.05); [ding(at('dark1','stars')-.1+i*.17,1700+i*260) fo
 wo(at('dark3','fly')-.2,1.4,.07); wo(at('dark3','back')-.1,1.4,.07); chime(at('dark3','hour')-.3); shut(at('dark4','too')-.1); [shut(at('dark4','planets')+x) for x in (.3,1.1)]; shut(at('dark4','neptune')+.9)
 # air and dinosaurs
 [add(F,blub(420+40*i),at('breath1','oxygen')+i*.18,.1) for i in range(5)]; add(F,ring([(196,.6),(185,.5)],1.2,3),at('breath1','suffocate')-.1,.12); nope(at('breath2','nope')-.05); ding(at('breath2','thousands')-.1); add(F,ring([(196,.6),(185,.5)],1.2,3),at('breath2','lunch')-.1,.12)
-wo(at('breath3','asteroid')-.3,at('breath3','hit')-at('breath3','asteroid')+.35,.14); hit(at('breath3','hit')+.05,1.2); wind(at('breath3','hit'),end('breath4'),.022,80,600)
+wo(at('breath3','asteroid')-.9,at('breath3','hit')-at('breath3','asteroid')+.95,.14); hit(at('breath3','hit')+.05,1.2); wind(at('breath3','hit'),end('breath4'),.022,80,600)
 for w in ('no','plant','meat'): add(F,thud(),at('breath4',w)+.3,.5)
 # cold
 wind(at('cool1'),at('cool1','coffee')-.5,.03,300,1600); pop(at('cool1','coffee')-.4,.18); add(F,tap(),at('cool1','coffee')-.35,.14); wo(at('cool2','fast')-.2,1.6,.05,0); pop(at('cool2','slower')-.1,.12); chime(at('cool3','coffee')-.2); wind(at('cool3','space')-.2,end('cool3')+.3,.03,300,1500)
