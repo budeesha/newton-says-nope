@@ -4,7 +4,7 @@ Read this before you choose a question. These rules come from what viewers reall
 never over the rules about facts and safety. Only the weekly review changes this file.
 
 ## Now
-- Too early for rules: the first six Shorts have about 900 to 1,250 views each, and there are no numbers yet about how long people watch. Follow the skill.
+- Too early for rules: the first five Shorts have about 900 to 1,250 views each, and there are no numbers yet about how long people watch. Follow the skill.
 - The best three questions so far were falling through the Earth, a falling elevator and a plane door. In all three the viewer is inside the danger from the first word.
 
 ## Try now (experiments)

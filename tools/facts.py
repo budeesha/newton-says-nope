@@ -1,4 +1,4 @@
-"""python tools/facts.py <episode folder>    opens the page of every claim in choices.json and looks for its proof words"""
+"""python tools/facts.py <episode folder>    opens the page of every claim in choices.json and looks for its proof words. It finds words, not their meaning: the weekly review reads some pages itself"""
 import concurrent.futures, html, io, json, re, sys, unicodedata, urllib.parse, urllib.request
 d = sys.argv[1]; c = json.load(open(d + '/choices.json', encoding='utf-8')); script = json.load(open(d + '/script.json', encoding='utf-8')); claims = c['claims']
 flat = lambda s: ' '.join(re.sub(r'[^a-z0-9.%]+', ' ', re.sub(r'(?<=\d),(?=\d)', '', unicodedata.normalize('NFKC', s).lower())).replace('. ', ' ').strip('. ').split())
