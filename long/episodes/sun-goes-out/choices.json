@@ -1,0 +1,440 @@
+{
+ "slot": "2026-12-29-long",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "What if the Sun went out?",
+  "why": "Everybody thinks we would freeze at once, so the true answer is a surprise. It is a journey in time with clear stages (minutes, days, a year, millions of years), and Newton has two real roles: he is right about cooling and wrong about the speed of gravity.",
+  "not_picked": [
+   [
+    "How deep can a human dive, meter by meter?",
+    "Viewers could copy it, and the long snorkel Short is close to it"
+   ],
+   [
+    "What if you fell into Jupiter?",
+    "Falling again, right after the fall through the Earth"
+   ],
+   [
+    "What if the Earth stopped spinning?",
+    "Good, but the effects are harder to prove with two good pages each"
+   ]
+  ]
+ },
+ "hook": {
+  "picked": "It is noon, and you are at the beach. And then, somebody turns off the Sun.",
+  "why": "A nice normal place, the viewer is in it, and the shock comes after eight seconds with a picture of a lamp chain on the Sun.",
+  "not_picked": [
+   "The Sun could already be off, and you would not know it",
+   "How long would you live without the Sun?"
+  ]
+ },
+ "answer": {
+  "text": "Nope, you don't freeze in minutes. It takes days to get below freezing, a year to reach about minus 100 degrees, and millions of years to reach the bottom near minus 400.",
+  "sure": "high",
+  "why": "A Caltech planetary scientist and Popular Science give the same numbers for a year and for the end, and Live Science with an MIT and a George Mason scientist agrees on the first days."
+ },
+ "claims": [
+  {
+   "scene": "eight2",
+   "say": "The Sun is 93 million miles away",
+   "url": "https://science.nasa.gov/sun/facts/",
+   "proof": "about 93 million miles"
+  },
+  {
+   "scene": "eight2",
+   "say": "Its light needs 8 minutes and 20 seconds",
+   "url": "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+   "proof": "at least 8 minutes, 20 seconds"
+  },
+  {
+   "scene": "eight2",
+   "say": "Sunlight needs about 8.3 minutes",
+   "url": "https://en.wikipedia.org/wiki/Sunlight",
+   "proof": "Sunlight takes about 8.3 minutes to reach Earth"
+  },
+  {
+   "scene": "dark2",
+   "say": "The Moon goes dark",
+   "url": "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+   "proof": "would go completely dark"
+  },
+  {
+   "scene": "dark3",
+   "say": "Light needs 43 minutes to Jupiter",
+   "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+   "proof": "it takes sunlight 43 minutes to travel"
+  },
+  {
+   "scene": "dark4",
+   "say": "Light needs 4 hours to Neptune",
+   "url": "https://science.nasa.gov/neptune/neptune-facts/",
+   "proof": "it takes sunlight 4 hours to travel"
+  },
+  {
+   "scene": "breath2",
+   "say": "Enough oxygen for thousands of years",
+   "url": "https://theconversation.com/humans-will-always-have-oxygen-to-breathe-but-we-cant-say-the-same-for-ocean-life-165148",
+   "proof": "we could continue breathing for millennia"
+  },
+  {
+   "scene": "breath3",
+   "say": "Too dark for plants for more than a year and a half",
+   "url": "https://news.ucar.edu/128593/dino-killing-asteroid-could-have-thrust-earth-two-years-darkness",
+   "proof": "impossible for more than a year and a half"
+  },
+  {
+   "scene": "breath3",
+   "say": "66 million years ago",
+   "url": "https://news.ucar.edu/128593/dino-killing-asteroid-could-have-thrust-earth-two-years-darkness",
+   "proof": "66 million years ago"
+  },
+  {
+   "scene": "breath4",
+   "say": "50 degrees colder on land",
+   "url": "https://news.ucar.edu/128593/dino-killing-asteroid-could-have-thrust-earth-two-years-darkness",
+   "proof": "a drop of 50 degrees Fahrenheit"
+  },
+  {
+   "scene": "cool2",
+   "say": "Newton: cooling follows the temperature difference",
+   "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+   "proof": "proportional to the difference in temperatures between the body and its"
+  },
+  {
+   "scene": "cool4",
+   "say": "36 degrees colder in the first day",
+   "url": "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+   "proof": "cool by an average of roughly 36 F"
+  },
+  {
+   "scene": "cool5",
+   "say": "Below freezing after two or three days",
+   "url": "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+   "proof": "within just two to three days"
+  },
+  {
+   "scene": "cool6",
+   "say": "Below zero after one week",
+   "url": "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/",
+   "proof": "average global surface temperature would drop below 0"
+  },
+  {
+   "scene": "cool6",
+   "say": "Within days to a week below the freezing point of sea water",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "Within days to a week"
+  },
+  {
+   "scene": "sea2",
+   "say": "Ice floats, so water does not freeze from the bottom",
+   "url": "https://en.wikipedia.org/wiki/Ice",
+   "proof": "this prevents bottom-up freezing"
+  },
+  {
+   "scene": "sea3",
+   "say": "The deepest water freezes after a thousand years",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "would freeze after 1,000 years"
+  },
+  {
+   "scene": "sea3",
+   "say": "Others say hundreds of thousands of years",
+   "url": "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/",
+   "proof": "for hundreds of thousands of years"
+  },
+  {
+   "scene": "year1",
+   "say": "About minus 100 degrees after one year",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "roughly minus 100 Fahrenheit"
+  },
+  {
+   "scene": "year1",
+   "say": "About minus 100 degrees after one year, second page",
+   "url": "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/",
+   "proof": "In a year, it would dip to"
+  },
+  {
+   "scene": "year2",
+   "say": "Minus 128 in Antarctica in 1983",
+   "url": "https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth",
+   "proof": "Vostok Station in Antarctica on 21 July 1983"
+  },
+  {
+   "scene": "year2",
+   "say": "People live at this station in winter",
+   "url": "https://en.wikipedia.org/wiki/Vostok_Station",
+   "proof": "In winter, their number drops to 15"
+  },
+  {
+   "scene": "year3",
+   "say": "No Sun for months in winter",
+   "url": "https://en.wikipedia.org/wiki/South_Pole",
+   "proof": "As the six-month"
+  },
+  {
+   "scene": "warm2",
+   "say": "Nine out of ten homes in Iceland",
+   "url": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+   "proof": "at least 90% of all homes in Iceland are heated with geothermal energy"
+  },
+  {
+   "scene": "warm3",
+   "say": "A gold mine two and a half miles deep, rock of 150 degrees",
+   "url": "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
+   "proof": "The temperature of the rock reaches 66"
+  },
+  {
+   "scene": "warm3",
+   "say": "They pump down ice",
+   "url": "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
+   "proof": "pumps slurry ice underground to cool the tunnel air"
+  },
+  {
+   "scene": "warm4",
+   "say": "A small number of people could live deep underground",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "A small number of people could survive a long time"
+  },
+  {
+   "scene": "vent1",
+   "say": "1977, one and a half miles down",
+   "url": "https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html",
+   "proof": "2,500 meters (8,250 feet) below"
+  },
+  {
+   "scene": "vent2",
+   "say": "Clams, crabs and worms",
+   "url": "https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html",
+   "proof": "Tubeworms, white crabs"
+  },
+  {
+   "scene": "vent3",
+   "say": "Over 700 degrees",
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/",
+   "proof": "400°C (750°F)"
+  },
+  {
+   "scene": "vent3",
+   "say": "Food from chemicals instead of sunlight",
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/",
+   "proof": "chemical energy instead of sunlight"
+  },
+  {
+   "scene": "vent4",
+   "say": "Maybe for billions of years",
+   "url": "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+   "proof": "that could be billions of years"
+  },
+  {
+   "scene": "snow2",
+   "say": "Oxygen turns liquid at minus 297 degrees and is pale blue",
+   "url": "https://en.wikipedia.org/wiki/Oxygen",
+   "proof": "liquid and solid: pale blue"
+  },
+  {
+   "scene": "snow2",
+   "say": "Nitrogen turns liquid at minus 320 degrees",
+   "url": "https://en.wikipedia.org/wiki/Nitrogen",
+   "proof": "condenses ( liquefies ) at 77 K"
+  },
+  {
+   "scene": "snow3",
+   "say": "The air freezes out as solid oxygen and nitrogen",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "freezing out as solid oxygen and nitrogen"
+  },
+  {
+   "scene": "snow4",
+   "say": "The air weighs as much as 34 feet of water",
+   "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+   "proof": "10.3 m (33.8 ft)"
+  },
+  {
+   "scene": "floor1",
+   "say": "It stops near minus 400 degrees",
+   "url": "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/",
+   "proof": "our planet would reach a stable"
+  },
+  {
+   "scene": "floor1",
+   "say": "It stops near minus 400 degrees, second page",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "approaching minus 400 Fahrenheit"
+  },
+  {
+   "scene": "floor2",
+   "say": "173,000 terawatts of sunlight",
+   "url": "https://en.wikipedia.org/wiki/Earth%27s_internal_heat_budget",
+   "proof": "173,000 TW of incoming solar radiation"
+  },
+  {
+   "scene": "floor3",
+   "say": "It takes millions of years",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+   "proof": "until millions of years had elapsed"
+  },
+  {
+   "scene": "fly2",
+   "say": "Almost 67,000 miles an hour",
+   "url": "https://en.wikipedia.org/wiki/Earth",
+   "proof": "66,622 mph"
+  },
+  {
+   "scene": "fly2",
+   "say": "Like a ball on a string",
+   "url": "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/",
+   "proof": "like a ball swung on a string"
+  },
+  {
+   "scene": "fly3",
+   "say": "In Newton's math gravity works instantly",
+   "url": "https://en.wikipedia.org/wiki/Speed_of_gravity",
+   "proof": "respond instantaneously to every other particle"
+  },
+  {
+   "scene": "fly4",
+   "say": "Gravity waves and light two seconds apart",
+   "url": "https://www.ligo.caltech.edu/page/press-release-gw170817",
+   "proof": "about two seconds after the gravitational waves"
+  },
+  {
+   "scene": "fly5",
+   "say": "130 million years",
+   "url": "https://www.nasa.gov/news-release/nasa-missions-catch-first-light-from-a-gravitational-wave-event/",
+   "proof": "about 130 million light-years from Earth"
+  },
+  {
+   "scene": "fly6",
+   "say": "Trillions of planets without a star, 20 for every star",
+   "url": "https://www.nasa.gov/missions/roman-space-telescope/new-study-reveals-nasas-roman-could-find-400-earth-mass-rogue-planets/",
+   "proof": "20 times more rogue planets than stars"
+  },
+  {
+   "scene": "fly7",
+   "say": "The next star is 4.25 light-years away",
+   "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+   "proof": "4.25 light-years"
+  },
+  {
+   "scene": "core2",
+   "say": "At least 10,000 years to get out",
+   "url": "https://en.wikipedia.org/wiki/Sun",
+   "proof": "between 10,000 and 170,000 years"
+  },
+  {
+   "scene": "core2",
+   "say": "10,000 years or more, second page",
+   "url": "https://scienceblogs.com/startswithabang/2010/07/12/q-a-how-long-would-we-have-if",
+   "proof": "Between 10,000 and 170,000 years"
+  },
+  {
+   "scene": "core4",
+   "say": "About 100 trillion neutrinos through you every second",
+   "url": "https://www.smithsonianmag.com/science-nature/looking-for-neutrinos-natures-ghost-particles-64200742/",
+   "proof": "About 100 trillion neutrinos pass through our bodies every second"
+  },
+  {
+   "scene": "core4",
+   "say": "They go straight through the Earth",
+   "url": "https://apod.nasa.gov/apod/ap980605.html",
+   "proof": "pass completely through planet Earth"
+  },
+  {
+   "scene": "core5",
+   "say": "A picture of the Sun from a mine in Japan",
+   "url": "https://apod.nasa.gov/apod/ap980605.html",
+   "proof": "Constructed in an unused mine in Japan"
+  },
+  {
+   "scene": "core6",
+   "say": "Another five billion years",
+   "url": "https://science.nasa.gov/sun/facts/",
+   "proof": "will last another 5 billion years"
+  },
+  {
+   "scene": "dark2",
+   "say": "Two and a half seconds",
+   "calculation": "At full Moon the light goes to the Moon and back to us: 2 times 238,855 miles at 186,282 miles a second is 2.56 seconds"
+  },
+  {
+   "scene": "dark3",
+   "say": "More than an hour",
+   "calculation": "When Jupiter is closest: 43.2 minutes from the Sun to Jupiter plus 34.9 back to the Earth, minus the 8.3 direct minutes, is 70 minutes"
+  },
+  {
+   "scene": "dark4",
+   "say": "About eight hours",
+   "calculation": "4.17 hours from the Sun to Neptune plus 4.03 back to the Earth, minus 0.14 hours, is 8.1 hours"
+  },
+  {
+   "scene": "cool4",
+   "say": "The hot beach feels like a cold spring night",
+   "calculation": "85 degrees minus the published 36 degrees is 49 degrees. Near the sea it would really cool more slowly"
+  },
+  {
+   "scene": "sea1",
+   "say": "A thousand times more heat",
+   "calculation": "Sea 1.4e21 kg times 4,000 J against air 5.15e18 kg times 1,000 J for each degree is about 1,090 times"
+  },
+  {
+   "scene": "snow4",
+   "say": "A layer about 34 feet deep",
+   "calculation": "10,330 kg of air stand on each square meter. Frozen nitrogen has about 0.95 and oxygen 1.4 times the density of water: about 10 meters, 33 feet"
+  },
+  {
+   "scene": "floor2",
+   "say": "More than three thousand times",
+   "calculation": "173,000 terawatts of sunlight divided by 47 terawatts of heat from inside the Earth is 3,680"
+  },
+  {
+   "scene": "fly7",
+   "say": "About 43,000 years",
+   "calculation": "4.247 light-years are 2.497e13 miles. Divided by 66,622 miles an hour and 8,766 hours a year is 42,750 years"
+  },
+  {
+   "scene": "warm1",
+   "say": "There is a lot of heat under your feet",
+   "url": "https://en.wikipedia.org/wiki/Geothermal_gradient",
+   "proof": "temperature rises with depth at a rate of about"
+  },
+  {
+   "scene": "core3",
+   "say": "The Sun would look the same for the next thousand years",
+   "url": "https://scienceblogs.com/startswithabang/2010/07/12/q-a-how-long-would-we-have-if",
+   "proof": "For the first 10,000 years, everything would appear the same as always"
+  }
+ ],
+ "left_out": [
+  "How thick the sea ice is after a year: no page gave a number",
+  "When exactly the air starts to rain: pages only say within millions of years",
+  "How many people could survive: no page gives a number",
+  "That the Sun would keep shining for millions of years because it shrinks: true, but one idea too many"
+ ],
+ "pictures": {
+  "main_place": "A beach with a palm and an umbrella that comes back dark, frozen and at the end, between space, sea floor, underground and frozen city",
+  "hardest_part": "To show time passing in the dark: a panel that counts how long the Sun is off, and a lamp glow around the hero"
+ },
+ "title": {
+  "picked": "What If the Sun Went Out?",
+  "not_picked": [
+   "How Long Would You Survive Without the Sun?",
+   "What If Somebody Turned Off the Sun?"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "saw": "Looked at own small test pictures before the first run on GitHub: the ice cube hid the hero, titles covered the hero and the Sun, card names were too wide, the hero stood inside the ground in one scene",
+   "changed": "Ice made clear, titles and the Sun moved, smaller names, camera and floor corrected"
+  }
+ ],
+ "weak_points": [
+  "Many scenes are dark, because the Sun is off. The pictures may look alike to a quick viewer",
+  "The hero mostly stands and looks, with few different poses",
+  "The part with Einstein and the two dead stars is the hardest to understand without sound",
+  "The dates of the cooling come from estimates of scientists, not from a computer model of our own, and the first day differs between pages"
+ ],
+ "skill_problems": [
+  "The kit has no face with different moods, so the hero can't look surprised or happy"
+ ]
+}

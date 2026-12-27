@@ -1,0 +1,6 @@
+bed(0,at('open1','somebody')-.2,[CC,GG,AM,F_],104,'happy'); bed(at('open1','off')+.2,at('open3','nope')-.2,[AM,F_,DM,EM],76,'still',1.4); bed(at('open3','nope')+.3,at('eight1')-.6,[AM,F_,CC,GG],104,'drive')
+bed(at('eight1'),at('eight4')-.5,[CC,AM,F_,GG],108,'happy'); bed(at('eight4'),at('dark1')-.4,[DM,AM],100,'drive'); bed(at('dark1','click')+.3,at('breath1')-.6,[F_,CC,AM,EM],74,'still',1.5)
+bed(at('breath1'),at('cool1')-.6,[DM,AM,F_,EM],92); bed(at('cool1'),at('cool4')-.5,[CC,AM,F_,GG],96); bed(at('cool4'),at('sea1')-.6,[AM,EM,F_,DM],104,'drive'); bed(at('sea1'),at('year1')-.6,[F_,CC,DM,AM],84)
+bed(at('year1'),at('year4')-.5,[AM,F_,DM,EM],92); bed(at('year4'),at('warm1')-.6,[F_,CC,GG,AM],100,'drive'); bed(at('warm1'),at('vent1')-.6,[CC,F_,AM,GG],104,'happy'); bed(at('vent1'),at('vent4')-.5,[AM,F_,CC,EM],76,'still',1.3); bed(at('vent4'),at('snow1')-.6,[CC,GG,AM,F_],112,'happy',1.1)
+bed(at('snow1'),at('floor1')-.6,[AM,F_,DM,AM],72,'still',1.5); bed(at('floor1'),at('fly1')-.6,[F_,CC,DM,AM],88); bed(at('fly1'),at('fly3')-.5,[AM,F_,CC,GG],114,'drive',1.1); bed(at('fly3'),at('fly6')-.5,[DM,AM,F_,GG],96); bed(at('fly6'),at('core1')-.6,[F_,CC,AM,GG],72,'still',1.4)
+bed(at('core1'),at('core4')-.5,[AM,CC,DM,F_],100); bed(at('core4'),at('last1')-.6,[DM,F_,AM,EM],90); bed(at('last1'),T['total'],[AM,F_,CC,GG],104,'drive')

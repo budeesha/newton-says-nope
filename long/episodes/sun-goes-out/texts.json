@@ -1,0 +1,75 @@
+{
+ "title": "What If the Sun Went Out?",
+ "description": "Somebody turns off the Sun. How long until everything freezes? Most people say minutes. Newton says nope.\n\nWe follow the whole story: the last eight minutes of sunshine, the Moon that goes out, the first week, the first year, the places where you could survive, and the day when the sky itself falls down as snow. And then two other ways to lose the Sun, and one of them makes Newton wrong.\n\n{CHAPTERS}\n\n{SOURCES}\n\nOwn calculations from published numbers: when the Moon, Jupiter and Neptune go dark, how much more heat the sea holds than the air, how deep the frozen air would lie, sunlight against the Earth's own heat, and the trip to the next star. The Sun can't really switch off like this. The temperatures are estimates by planetary scientists.\n\n#physics #science #whatif",
+ "chapters": [
+  [
+   "open1",
+   "The Sun goes out"
+  ],
+  [
+   "eight1",
+   "The last eight minutes"
+  ],
+  [
+   "dark1",
+   "Stars at noon"
+  ],
+  [
+   "breath1",
+   "Do we run out of air?"
+  ],
+  [
+   "cool1",
+   "How fast does it get cold?"
+  ],
+  [
+   "sea1",
+   "Why the sea saves us"
+  ],
+  [
+   "year1",
+   "One year without the Sun"
+  ],
+  [
+   "warm1",
+   "Where you could live"
+  ],
+  [
+   "vent1",
+   "The animals that don't care"
+  ],
+  [
+   "snow1",
+   "The sky falls down"
+  ],
+  [
+   "floor1",
+   "The coldest it can get"
+  ],
+  [
+   "fly1",
+   "What if the Sun disappears?"
+  ],
+  [
+   "core1",
+   "The sneaky way"
+  ],
+  [
+   "last1",
+   "The answer"
+  ]
+ ],
+ "sources": [
+  "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would",
+  "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/",
+  "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+  "https://news.ucar.edu/128593/dino-killing-asteroid-could-have-thrust-earth-two-years-darkness",
+  "https://theconversation.com/humans-will-always-have-oxygen-to-breathe-but-we-cant-say-the-same-for-ocean-life-165148",
+  "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/",
+  "https://www.ligo.caltech.edu/page/press-release-gw170817",
+  "https://www.nasa.gov/missions/roman-space-telescope/new-study-reveals-nasas-roman-could-find-400-earth-mass-rogue-planets/",
+  "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+  "https://en.wikipedia.org/wiki/Earth%27s_internal_heat_budget",
+  "https://apod.nasa.gov/apod/ap980605.html"
+ ]
+}
