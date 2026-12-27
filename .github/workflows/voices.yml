@@ -1,0 +1,25 @@
+# Keeps the voice files in the cache of main, where every branch can read them. Without it each run downloads them again.
+name: Keep the voice files ready
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/voices.yml, tools/voices.sh]
+  schedule:
+    - cron: '37 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GH_TOKEN: '${{ github.token }}', KOKORO: /home/runner/voices, HF_HOME: /home/runner/voices/hf }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - id: cache
+        uses: actions/cache@v4
+        with: { path: /home/runner/voices, key: voices-1 }
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: pip install -q faster-whisper==1.2.1 av==19.1.0 ctranslate2==4.9.5 && bash tools/voices.sh
