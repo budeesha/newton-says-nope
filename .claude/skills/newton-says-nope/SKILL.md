@@ -5,6 +5,8 @@ description: Make a 35-50 second vertical 2D cutaway Short for the channel Newto
 
 # Newton Says Nope
 
+The long 16:9 videos have their own skill, `newton-long`. Never touch the folder `long`.
+
 One question, one true answer, about 40 seconds. A narrator, big captions, a cut-open 2D drawing that shows what the voice
 says, and usually "Newton says nope" at the end. You write small files, GitHub makes the voice, sound and pictures.
 

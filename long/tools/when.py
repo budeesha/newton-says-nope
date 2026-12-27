@@ -18,5 +18,5 @@ for i in range(3):
     due = dt.datetime(day.year, day.month, day.day, HOUR, tzinfo=US); slot = f'{day}-long'
     if day >= START and (day - START).days % EVERY == 0 and dt.timedelta(hours=5) < due - now < dt.timedelta(hours=46) and not handed_over(slot):
         print(json.dumps({'slot': slot, 'posts_at_us_eastern': due.strftime('%b %d, %I:%M %p'), 'posts_at_sri_lanka': due.astimezone(SL).strftime('%b %d, %I:%M %p'),
-                          'hand_over_before': (due - dt.timedelta(minutes=90)).astimezone(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}, indent=1)); break
+                          'hand_over_before': (due - dt.timedelta(hours=3)).astimezone(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}, indent=1)); break
 else: print('NOTHING TO MAKE: the next slot has its video, or it is not near yet.')
