@@ -1,0 +1,126 @@
+# The long videos. Reads long/request.json: { "mode": "test" | "video", "episode": "<folder in long/episodes/>", "round": n }
+# Results go to a public release named run-<commit>, status.json last. On a branch claude/<date>-long a finished video
+# also goes to video-<date>-long, where the owner's uploader takes it.
+name: Make long video
+on:
+  push:
+    branches: ['claude/**']
+    paths: [long/request.json]
+permissions:
+  contents: write
+concurrency: { group: 'long-${{ github.ref }}', cancel-in-progress: true }
+defaults:
+  run: { shell: bash, working-directory: long }
+env:
+  GH_TOKEN: ${{ github.token }}
+  KOKORO: /home/runner/voices
+  HF_HOME: /home/runner/voices/hf
+jobs:
+  sound:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs: { mode: '${{ steps.read.outputs.mode }}', episode: '${{ steps.read.outputs.episode }}', parts: '${{ steps.read.outputs.parts }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with: { path: /home/runner/voices, key: voices-1 }
+      - id: read
+        run: |
+          mkdir -p build
+          node -e '
+            const r = JSON.parse(require("fs").readFileSync("request.json", "utf8"));
+            if (!["test", "video"].includes(r.mode) || !/^[a-z0-9-]{1,60}$/.test(r.episode)) throw Error("long/request.json is not valid");
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `mode=${r.mode}\nepisode=${r.episode}\nparts=${r.mode === "test" ? "[1]" : "[1,2,3,4,5,6,7,8]"}\n`)' 2>&1 | tee build/log-1.txt
+      - uses: actions/cache@v4   # only the changed lines are spoken again
+        with: { path: long/build/voice, key: 'speech-${{ steps.read.outputs.episode }}-${{ github.run_id }}', restore-keys: 'speech-${{ steps.read.outputs.episode }}-' }
+      - env: { E: '${{ steps.read.outputs.episode }}' }
+        run: |
+          exec > >(tee -a build/log-1.txt) 2>&1
+          pip install -q kokoro-onnx==0.7.0 faster-whisper==1.2.1 av==19.1.0 ctranslate2==4.9.5 onnxruntime==1.32.0 soundfile==0.14.0 scipy==1.18.1 numpy==2.5.5
+          python3 tools/check.py text "$E"
+          for f in lib one two thumb; do node --check "episodes/$E/$f.js"; done
+          bash ../tools/voices.sh
+          python3 sound/voice.py "$E" "$KOKORO" 0 1 | tail -3
+          python3 sound/align.py "$E" 0 1 | grep heard || true
+          python3 sound/timing.py "$E"; python3 sound/sound.py "$E"
+          python3 -c 'import json; T=json.load(open("build/timing.json")); json.dump({s["name"]: u for s in T["scenes"] if (u := json.load(open("build/voice/%s.json" % s["name"]))["unheard"])}, open("build/unheard.json", "w"))'
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: sound, path: "long/build/timing.json\nlong/build/unheard.json\nlong/build/mix.wav\nlong/build/log-1.txt\nlong/episodes/*/script.json", retention-days: 3 }
+  pictures:
+    needs: sound
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: true, matrix: { part: '${{ fromJSON(needs.sound.outputs.parts) }}' } }
+    env: { MODE: '${{ needs.sound.outputs.mode }}', E: '${{ needs.sound.outputs.episode }}', P: '${{ matrix.part }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: sound, path: long }
+      - run: |
+          exec > >(tee -a "build/log-2$P.txt") 2>&1
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null
+          if [ "$MODE" = test ]; then
+            python3 -m pip install -q --break-system-packages pillow==13.0.0
+            node render/render.mjs --episode "$E" --size 960x540 --test 1 --out build/s && python3 tools/sheet.py
+          else   # 8 computers with 4 parts each
+            pids=(); for i in 1 2 3 4; do k=$(((P - 1) * 4 + i)); node render/render.mjs --episode "$E" --part "$k/32" --out "build/p$(printf %02d "$k").mp4" & pids+=($!); done
+            for p in "${pids[@]}"; do wait "$p"; done
+          fi
+          [ "$P" != 1 ] || { node render/render.mjs --episode "$E" --size 1280x720 --query thumb=1 --times 1 --out build/thumb && mv build/thumb-1.jpg build/thumbnail.jpg; }
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'pictures-${{ matrix.part }}', path: "long/build/p*.mp4\nlong/build/sheet*.jpg\nlong/build/thumbnail.jpg\nlong/build/log-2*.txt\nlong/tools/check.py", retention-days: 3 }
+  finish:
+    needs: [sound, pictures]
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { MODE: '${{ needs.sound.outputs.mode }}', E: '${{ needs.sound.outputs.episode }}', BEFORE: '${{ needs.pictures.result }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/download-artifact@v4
+        with: { path: long, merge-multiple: true }
+      - id: join
+        run: |
+          mkdir -p build; exec > >(tee build/log-3.txt) 2>&1
+          [ "$BEFORE" = success ] || { echo "An earlier step failed"; exit 1; }
+          [ "$MODE" = video ] || exit 0
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null
+          [ "$(ls build/p??.mp4 | wc -l)" = 32 ]; for f in build/p??.mp4; do echo "file '$(basename "$f")'"; done > build/list.txt
+          ffmpeg -y -loglevel error -f concat -i build/list.txt -i build/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -movflags +faststart build/video.mp4
+          ffmpeg -y -loglevel error -i build/video.mp4 -vf "fps=1/8.5,scale=300:-2,tile=8x10" -frames:v 1 -update 1 build/contact.jpg
+          python3 tools/check.py video
+      - if: always()
+        env: { RESULT: '${{ steps.join.outcome }}' }
+        run: |
+          [ "$RESULT" = success ] || RESULT=failure
+          cat build/log-*.txt > build/log.txt || true
+          files=(); for f in log.txt sheet{1,2,3,4,5,6}.jpg contact.jpg thumbnail.jpg timing.json; do [ ! -f "build/$f" ] || files+=("build/$f"); done
+          python3 -c 'import json,os,sys; p="build/unheard.json"; print(json.dumps({"result": sys.argv[1], "mode": sys.argv[2], "unheard_words": json.load(open(p)) if os.path.exists(p) else None}, separators=(",", ":")))' "$RESULT" "$MODE" > build/status.json
+          slot=${GITHUB_REF_NAME#claude/}
+          if [ "$RESULT$MODE" = successvideo ]; then
+            if [[ "$slot" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}-long$ ]]; then
+              gh release view "video-$slot" >/dev/null 2>&1 || gh release create "video-$slot" --target "$GITHUB_SHA" --prerelease -t "Video $slot" -n ''
+              gh release upload "video-$slot" --clobber build/video.mp4 build/thumbnail.jpg
+            else files+=(build/video.mp4); fi
+          fi
+          gh release create "run-$GITHUB_SHA" --target "$GITHUB_SHA" --prerelease -t "Run ${GITHUB_SHA::7}" -n '' "${files[@]}"
+          gh release upload "run-$GITHUB_SHA" build/status.json   # last, because tools/wait.sh looks for it
+      - name: Add the finished episode to main, so its topic is not used again
+        if: steps.join.outcome == 'success' && needs.sound.outputs.mode == 'video'
+        working-directory: .
+        run: |
+          [[ "$GITHUB_REF_NAME" =~ ^claude/[0-9]{4}-[0-9]{2}-[0-9]{2}-long$ ]] || exit 0
+          git reset -q --hard; git fetch -q origin main && git checkout -q -B library origin/main && git checkout "$GITHUB_SHA" -- "long/episodes/$E"
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Add the finished long episode $E"
+          for i in 1 2 3; do git push -q origin library:main && exit 0; git pull -q --rebase origin main; done; exit 1
