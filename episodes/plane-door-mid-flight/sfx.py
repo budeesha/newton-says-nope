@@ -1,0 +1,8 @@
+wind(0,at('low'),.022,60,500); wind(at('low'),end('safe')+.2,.03,200,1600); wind(at('end'),T['total'],.022,60,500)
+for q in range(5): add(F,tap(.6),at('try')+.3+q*.38,.12)
+add(F,tap(.5),at('hook','door')-.1,.3); nope(at('try','nope')-.05); add(F,env(band(1.6,600,4000),.5,.5),at('air','so'),.03)
+k=at('push','twenty')-.15; add(F,whoosh(.8),k-.8,.08); add(F,thud(),k,.9)
+for i in range(6): add(F,thud(),at('push','six')-.1+i*.09,.28); add(F,tap(.4),at('push','six')-.1+i*.09,.1)
+b=at('plug','bigger'); [add(F,thud(),b+.1+i*.9,.35) for i in range(2)]; add(F,ring([(300,.8),(450,.3)],.3,14),at('plug','plug'),.2); add(F,whoosh(.6),at('plug','inward')-.6,.05)
+add(F,thud(),at('fight','air')-.15,.8); o=at('low','opened')-.15; add(F,clang(),o,.16); add(F,env(band(1.2,300,5000),.01,1.1),o,.09)
+z=at('safe')+1.45; add(F,env(band(.5,1500,6000),.01,.45),z,.06); add(F,thud(),z,.5); chime(at('safe','everyone')+.3); nope(at('end','nope')-.05)

@@ -1,0 +1,8 @@
+j=at('hook','jump')-.1; add(F,env(band(1.1,60,500),.1,.4),at('hook','straight')-.1,.06); add(F,whoosh(1.1),j,.1)
+wind(at('fall'),end('fall')+.2,.03,150,1200); add(F,whoosh(at('center','and')-at('center')),at('center'),.1); add(F,thud(),at('center','seventeen')-.1,.6)
+add(F,ring([(520,.5),(780,.4),(1040,.2)],1.4,2.5),at('center','gravity')-.1,.09); nope(at('stop','nope')-.05); add(F,whoosh(1.2),at('stop','nope'),.08)
+add(F,whoosh(at('other','stop')-at('other'),0),at('other'),.08); add(F,ring([(1300,.5),(1900,.3)],.3,14),at('other','edge'),.12)
+for i in range(3): add(F,ring([(2100,.5)],.08,60),at('other','total')+.1+i*.25,.12)
+chime(at('other','thirty')-.1); b=at('back','or')
+for i in range(4): add(F,whoosh(1.15),b+i*1.2,.05)
+add(F,whoosh(1.),at('spin','earth')-.1,.05); k=at('spin','smash')-.1; add(F,thud(),k,1.); add(F,env(band(.6,200,4000),.001,.55),k,.1); chime(at('spin','pole')-.1); nope(at('end','nope')-.05)
