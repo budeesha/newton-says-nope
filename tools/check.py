@@ -38,3 +38,4 @@ else:
     print(f'{length:.1f} s, {lufs} LUFS, {os.path.getsize(v) >> 20} MB')
 print('CHECK FAILED\n- ' + '\n- '.join(bad) if bad else f'CHECK OK {mode}')
 sys.exit(bool(bad))
+# x
