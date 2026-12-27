@@ -111,7 +111,7 @@ function scene(t) {
   if (n === 'fins') {
     const k = A('stayed') - .15; cam = cm(C(20, -90, 2.1), C(0, -170, 1.55), ramp(t, A('running') - .1, A('running') + .7));
     act = v => { lab(v, t); beam(); pool(t); runner(t, 6); pool(t, 1); for (let i = 0; i < 4; i++) { const w = .3, q = (t + i * w / 2) % (w * 2); splash(i % 2 ? 55 : -45, q, .34); } };
-    top = () => { tag(150, -44, 'FINS', { a: pop(t, A('fins') - .1, k), size: 50, bg: '#7ddc3a' }); big('RUNNING IN PLACE', 230, 108, '#fff', pop(t, A('running') - .1, k)); big('THEY STAYED UP!', 230, 122, '#7ddc7a', pop(t, k)); };
+    top = () => { tag(150, -44, 'FINS', { a: pop(t, A('fins') - .1, k), size: 50, bg: '#7ddc3a' }); big('RUNNING IN PLACE', 230, 108, '#fff', pop(t, A('running') - .1, k)); big('MOST STAYED UP!', 230, 122, '#7ddc7a', pop(t, k)); };
   }
   if (n === 'end') {
     const k = A('nope') - .05, m = A('in') - .08, y = A('maybe') - .1; if (t < m) { cam = cm(C(170, -30, 1.5), C(170, -20, 1.65), u); shake = t > k ? 12 * Math.exp(-(t - k) * 4) : 0; act = v => lake(v, () => person(190, 190 + Math.sin(t * 3) * 10, 'float', { ...ME, t: t * 1.5, worry: 1 }), { a: .42 }); }
