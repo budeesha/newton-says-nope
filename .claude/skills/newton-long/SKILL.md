@@ -17,12 +17,14 @@ It must stay over 8 minutes. You write the files of one episode, GitHub makes th
 
 Change only `long/episodes/<your topic>/`, `long/request.json` and `posts/<slot>.json`. If the kit, tools or workflow have a fault, stop and report it.
 
+Read `lessons.md` and `choices.md` in `.claude/skills/newton-says-nope/` before step 2: what works on the channel, and what the last videos chose.
+Use `node tools/video.mjs <command>` from the main folder for everything: it checks, commits, pushes, waits and hands over.
+**Yours to decide:** the question, the words, the facts, the pictures, the music and the title. Write every one of them down in `choices.json`.
+**Not yours:** the posting times, the checks, the kits, the tools and this skill. If one of them is in your way, write it in `skill_problems` and go on inside the rules.
+
 ## 1. Which video
-Run `python3 long/tools/when.py`. If it prints `NOTHING TO MAKE`, stop and say so in one line. Otherwise it prints one slot, such as `2027-01-04-long`:
-```bash
-git fetch origin && git checkout -B claude/<slot> origin/main
-```
-If `claude/<slot>` already exists on GitHub from a run that stopped, check it out instead and carry on from there.
+Run `node tools/video.mjs todo long`. If it prints `NOTHING TO MAKE` and no slot, stop and say so in one line. Otherwise it prints one slot, such as `2027-01-04-long`: run `node tools/video.mjs start <slot>`.
+It goes to the branch `claude/<slot>`, and carries on with the work of a run that stopped.
 
 ## 2. The question
 List `ls long/episodes episodes; cat older-topics.txt`. Don't repeat a long video. A topic that has a Short may be used, if the long video adds much more.
@@ -39,7 +41,7 @@ where people died, real living people, brands and logos, politics, medical advic
 ## 3. The facts
 Collect 25 to 40 facts and numbers before you write. Every one needs a page that you opened: a university, NASA or another official body, a science magazine, an encyclopedia
 or a paper. The main answer and each number shown in a big title need **two** independent pages. A search summary is not a source. If two good pages disagree, say "about", give a
-range, or leave it out. You may calculate a number (say so in the description) if you check the formula and the result is close to a published one.
+range, or leave it out. While you read, copy 2 to 14 words from the page that prove each claim: GitHub opens the page and looks for exactly these words. You may calculate a number (say so in the description) if you check the formula and the result is close to a published one.
 Say the condition when the answer needs one: "with no air", "if nothing melts".
 
 ## 4. The script: `script.json`
@@ -68,11 +70,13 @@ Optional `pauses.json`: `{"scene": seconds}` for a special pause after a scene.
 **`texts.json`**: `title` (the question, at most 70 letters, no hashtag), `description` (the question and a first line that makes people curious, 2 to 4 sentences,
 `{CHAPTERS}`, `{SOURCES}`, a note about own calculations if there are any, and a last line with 3 hashtags), `chapters` (`[["scene", "Name"], ...]`, 8 to 18, the first scene first, each at least 10 seconds), `sources` (at least 5 links that you opened).
 
-In the folder `long`, run `python3 tools/check.py text <topic>` and `node --check` on the 4 js files until all are fine. Commit and push your work often.
+**`choices.json`**: the choices that you took. `.claude/skills/newton-says-nope/choices-example.json` shows every field, and step 4 of the skill `newton-says-nope` explains them.
+Give a claim for every scene with a number. Be honest about the weak points.
+
+Run `node tools/video.mjs check <topic>` until it says `READY`. Save your work often with `node tools/video.mjs send "<message>"`, at least once an hour.
 
 ## 6. Test pictures (about 10 minutes)
-Set `long/request.json` to `{ "mode": "test", "episode": "<topic>", "round": 1 }`, commit, push, and run `bash long/tools/wait.sh` in the main folder (timeout 600000 ms).
-Raise `round` each time: GitHub starts only when this file changes. If it is still waiting, run it again.
+Run `node tools/video.mjs test <topic>`, then `node tools/video.mjs wait` (up to 9 minutes; run it again if it is still waiting, or use `wait 4` if your terminal stops sooner).
 
 It gives `results/sheet1.jpg` to `sheet5.jpg` (4 pictures of each scene) and `results/thumbnail.jpg`. The log says the total length: it must be 8:10 to 10:30. Open every sheet and look at each scene as a viewer:
 - Is it clear what every object is? Does the picture fit the words under it? Is the hero visible and whole?
@@ -83,15 +87,14 @@ A picture taken while a title is popping in looks faded: that is fine. `unheard_
 Fix and test again, **at most 5 rounds**.
 
 ## 7. The video (about 20 minutes)
-Set `"mode": "video"`, raise `round`, commit, push, wait. The log must end with `CHECK OK video`. Look at `results/contact.jpg` and `results/thumbnail.jpg`. Fix and render again if needed, twice at most.
+Bring `choices.json` up to date (`rounds`, `weak_points`), then run `node tools/video.mjs video <topic>` and `wait`. The log must end with `CHECK OK video`. Look at `results/contact.jpg` and `results/thumbnail.jpg`. Fix and render again if needed, twice at most.
 
 ## 8. Hand over
-Only when every check passed and every claim has a source:
-1. In the main folder run `python3 long/tools/post.py <topic> <slot>`. It writes `posts/<slot>.json` with the real chapter times. Read the text once. Commit only that file to `claude/<slot>` and push. Don't change the video after this.
-2. Check that `https://github.com/budeesha/newton-says-nope/releases/download/video-<slot>/video.mp4`, the same address with `thumbnail.jpg`, and
-   `https://raw.githubusercontent.com/budeesha/newton-says-nope/refs/heads/claude/<slot>/posts/<slot>.json` open.
+Only when every check passed and you would be proud to show the video: `node tools/video.mjs handover <topic>`. It writes the text with the real chapter times and must end with `HANDED OVER`. Don't change the video after this.
 
-The owner's uploader looks for the file through the day, uploads the video and sets the posting time. Never post a video any other way: it would be posted twice.
-You can't see the upload, so say "handed over", not "scheduled". If the video isn't good enough after the allowed tries, don't hand it over: say why.
+The owner's uploader looks for the file through the day, uploads the video with its thumbnail and sets the posting time. Never post a video any other way: it would be posted twice.
+You can't see the upload, so say "handed over", not "scheduled".
+
+If the video isn't good enough after the allowed tries, run `node tools/video.mjs giveup <topic> "<why>"`. An empty slot is better than a wrong or ugly video.
 
 This repository is public: no names, emails or other personal details in any file, commit or branch name.

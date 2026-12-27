@@ -12,22 +12,27 @@ says, and usually "Newton says nope" at the end. You write small files, GitHub m
 
 | Path | What it is |
 |---|---|
-| `episodes/<topic>/` | One video: `script.json`, `story.js`, `sfx.py`, `texts.json`. Finished ones are examples and the list of used topics |
+| `episodes/<topic>/` | One video: `script.json`, `story.js`, `sfx.py`, `texts.json`, `choices.json`. Finished ones are examples and the list of used topics |
 | `older-topics.txt` | More used topics |
 | `.claude/skills/newton-says-nope/kit.md` | The drawing and sound helpers. Read it fully before writing |
 | `request.json` | What GitHub makes when you push |
-| `posts/<slot>.json` | The hand-over file. The uploader posts a video only when this exists |
+| `posts/<slot>.json` | The hand-over file, written by the tool. The uploader posts a video only when this exists |
 
 Change only `episodes/<your topic>/`, `request.json` and `posts/<slot>.json`. If the kit, tools or workflow have a fault, stop and report it.
 
+## The two files that change
+- `lessons.md` (this folder): what works on the channel. Read it before step 2. It is updated every week.
+- `choices.md` (this folder): what the last videos chose, and their weak points. Read it before step 2, and be different.
+
+## One tool for everything
+`node tools/video.mjs <command>`, from the main folder. It checks, commits, pushes, waits and hands over. Don't use other git commands to send files.
+**Which decisions are yours:** the question, the words, the facts, the pictures, the sounds and the title. Write every one of them down in `choices.json` (step 4).
+**Not yours:** the posting times, the checks, the kit, the tools, this skill, and posting without a hand-over. If one of them is in your way, write it in `skill_problems` and go on inside the rules.
+
 ## 1. Which videos to make
-Run `python3 tools/when.py`. It prints up to 2 slots, such as `2027-01-05-1` (11 AM US Eastern) and `2027-01-05-2` (1 PM, two hours later).
-Make them one after the other: finish and hand over the first before starting the second. For each one:
-```bash
-git fetch origin && git checkout -B claude/<slot> origin/main
-```
-If `NOTHING TO MAKE` is printed, stop.
-If `claude/<slot>` already exists on GitHub from a run that stopped, check it out instead and carry on from there.
+Run `node tools/video.mjs todo shorts`. It prints up to 2 slots, such as `2027-01-05-1` (11 AM US Eastern) and `2027-01-05-2` (1 PM, two hours later).
+Make them one after the other: finish and hand over the first before starting the second. For each one run `node tools/video.mjs start <slot>`.
+It goes to the branch `claude/<slot>`, and carries on with the work of a run that stopped. If `NOTHING TO MAKE` is printed, stop.
 
 ## 2. Choose the question
 List `ls episodes; cat older-topics.txt`, and don't repeat a topic or its answer. The 2 videos of a day must be clearly different (for
@@ -48,7 +53,7 @@ self-harm, blood, real accidents where people died, real people, brands and logo
 ## 3. Check the facts
 Every number and claim in the script needs a page that you opened: a university, NASA or another official body, a science magazine, an encyclopedia,
 or a paper. The main answer needs **two** independent pages. A search summary is not a source. If two good pages disagree, say "about", give a range, or leave
-the number out. You may calculate a number yourself (say so in the report) if you check the formula and the result is close to a published one.
+the number out. While you read, copy 2 to 14 words from the page that prove each claim: GitHub opens the page and looks for exactly these words. You may calculate a number yourself (say so in the report) if you check the formula and the result is close to a published one.
 Say "with no air" or "if nothing melts" when the answer needs it.
 
 ## 4. Write the episode: `episodes/<topic>/`
@@ -74,11 +79,17 @@ Topic name: small letters and hyphens, such as `run-on-water`.
 **`texts.json`**: `title` (the question, at most 80 letters, ending in ` #shorts`), `description` (the question, 2 to 4 sentences with the answer, then a
 last line with 3 hashtags such as `#physics #science #space`), `sources` (links of the pages you opened).
 
-Run `python3 tools/check.py text <topic> slot` and `node --check episodes/<topic>/story.js` until both are fine.
+**`choices.json`**: the choices that you took, so that the weekly review can see why a video did well or badly. `choices-example.json` in this folder shows every field.
+- Be honest. A weak point that you name is useful; "everything is good" is not. Name what a viewer may not understand or may find boring.
+- `claims`: one for every number and every surprising statement, with the `scene`, the page (`url`) and the `proof` words copied from it, or your `calculation`.
+- `not_picked`: real alternatives that you thought about, with the reason.
+- `skill_problems`: anything in this skill or the kit that was unclear, missing or wrong. The skill gets better from this list.
+- Add one entry to `rounds` after each look at the test pictures: what you saw and what you changed.
+
+Run `node tools/video.mjs check <topic>` until it says `READY`. Save your work often with `node tools/video.mjs send "<message>"`.
 
 ## 5. Test pictures (about 5 minutes)
-Set `request.json` to `{ "mode": "test", "episode": "<topic>", "round": 1 }`, commit, push, and run `bash tools/wait.sh` (timeout 600000 ms).
-Raise `round` each time: GitHub starts only when `request.json` changes. If it says it is still waiting, run it again.
+Run `node tools/video.mjs test <topic>`, then `node tools/video.mjs wait` (up to 9 minutes; run it again if it is still waiting, or use `wait 4` if your terminal stops sooner).
 
 It draws the whole video to find errors, and gives `results/sheet1.jpg` and `sheet2.jpg`: 4 pictures of each scene. Open both and look at them as a viewer with the sound off:
 - Do you understand the question from the first picture? Can you tell what every object is?
@@ -91,16 +102,15 @@ It draws the whole video to find errors, and gives `results/sheet1.jpg` and `she
 Fix and test again, **at most 4 rounds**. A simple picture that is right beats a complicated one that is not.
 
 ## 6. The video (about 6 minutes)
-Set `"mode": "video"`, raise `round`, commit, push, and run `bash tools/wait.sh`. Look at `results/contact.jpg` with the same questions. The log must end
+Bring `choices.json` up to date (`rounds`, `weak_points`), then run `node tools/video.mjs video <topic>` and `wait`. Look at `results/contact.jpg` with the same questions. The log must end
 with `CHECK OK video`. If something is wrong, fix it and render again, twice at most.
 
 ## 7. Hand over
-Only when every check passed and every claim has a source:
-1. Write `posts/<slot>.json` with exactly two fields, `title` and `description`, copied from `texts.json`. Commit only that file to `claude/<slot>` and push. Don't change the video after this.
-2. Check that `https://github.com/budeesha/newton-says-nope/releases/download/video-<slot>/video.mp4` and
-   `https://raw.githubusercontent.com/budeesha/newton-says-nope/refs/heads/claude/<slot>/posts/<slot>.json` both open.
+Only when every check passed and you would be proud to show the video: `node tools/video.mjs handover <topic>`. It must end with `HANDED OVER`. Don't change the video after this.
 
 The owner's uploader looks for the file every hour or so, uploads the video and sets the posting time. Never post a video any other way: it would be posted twice.
-You can't see the upload, so say "handed over", not "scheduled". If a video isn't good enough after the allowed tries, don't hand it over: say why.
+You can't see the upload, so say "handed over", not "scheduled".
+
+If the video isn't good enough after the allowed tries, run `node tools/video.mjs giveup <topic> "<why>"`. An empty slot is better than a wrong or ugly video.
 
 This repository is public: no names, emails or other personal details in any file, commit or branch name.

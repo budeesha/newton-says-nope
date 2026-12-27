@@ -1,0 +1,3 @@
+{
+ "install": "node --version && python3 --version && git config user.name 'video maker' && git config user.email actions@users.noreply.github.com"
+}

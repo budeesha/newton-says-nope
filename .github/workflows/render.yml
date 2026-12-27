@@ -39,7 +39,8 @@ jobs:
           pip install -q kokoro-onnx==0.7.0 faster-whisper==1.2.1 av==19.1.0 ctranslate2==4.9.5 onnxruntime==1.32.0 soundfile==0.14.0 scipy==1.18.1 numpy==2.5.5 pillow==13.0.0   # fixed, so that a new release can't break the daily run
           bash tools/voices.sh
           read -r MODE EPISODE < out/request || true
-          SLOT=; [[ "$GITHUB_REF_NAME" =~ ^claude/[0-9]{4}-[0-9]{2}-[0-9]{2}-[12]$ ]] && SLOT=yes
+          SLOT=; [[ "$GITHUB_REF_NAME" =~ ^claude/[0-9]{4}-[0-9]{2}-[0-9]{2}-[12]$ ]] && SLOT=${GITHUB_REF_NAME#claude/}
+          [ -z "$SLOT" ] || bash tools/guard.sh
           bash tools/make.sh "$MODE" "$EPISODE" $SLOT
       - if: always()
         shell: bash
@@ -63,8 +64,4 @@ jobs:
         env: { EPISODE: '${{ steps.make.outputs.episode }}' }
         run: |
           [[ "$GITHUB_REF_NAME" =~ ^claude/[0-9]{4}-[0-9]{2}-[0-9]{2}-[12]$ ]] || exit 0
-          git fetch -q origin main && git checkout -q -B library origin/main && git checkout "$GITHUB_SHA" -- "episodes/$EPISODE"
-          git diff --cached --quiet && exit 0
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "Add the finished episode $EPISODE"
-          for i in 1 2 3; do git push -q origin library:main && exit 0; git pull -q --rebase origin main; done; exit 1
+          bash tools/to_main.sh "$GITHUB_SHA" "episodes/$EPISODE"

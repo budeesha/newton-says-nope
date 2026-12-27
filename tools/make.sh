@@ -7,6 +7,7 @@ MODE=$1; E=$2; SLOT=${3:-}; PY=${PY:-python3}; GL=${GL:-cpu}; N=${PARTS:-4}
 rm -rf build; mkdir -p build
 $PY tools/check.py text "$E" $SLOT
 node --check "episodes/$E/story.js"
+[ -z "$SLOT" ] || { $PY tools/choices.py check "episodes/$E" "$SLOT"; $PY tools/facts.py "episodes/$E"; }
 $PY sound/voice.py "$E" "$KOKORO"
 $PY sound/align.py "$E"
 $PY sound/sound.py "$E"
