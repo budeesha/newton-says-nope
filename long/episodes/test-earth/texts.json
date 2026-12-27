@@ -1,0 +1,78 @@
+{
+ "title": "System Test of the Long Video Chain",
+ "description": "You jump into a hole that goes straight through the Earth. Do you stop in the middle? Newton says nope.\n\nWe fix the four problems that would kill you, jump in at the North Pole, and follow the whole fall: how fast you go, what happens to gravity on the way down, and why you end up 9,000 feet short of the exit.\n\n{CHAPTERS}\n\n{SOURCES}\n\nThe speeds and times come from our own calculation with a standard model of the inside of the Earth (PREM). It gives the same 38 minutes as the published study above.\n\n#physics #science #whatif",
+ "sources": [
+  "https://arxiv.org/abs/1308.1342",
+  "https://physicstoday.aip.org/news/traversing-a-hypothetical-tunnel-through-the-center-of-the-earth",
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "https://en.wikipedia.org/wiki/Gravity_train",
+  "https://en.wikipedia.org/wiki/Shell_theorem",
+  "https://en.wikipedia.org/wiki/South_Pole"
+ ],
+ "chapters": [
+  [
+   "open1",
+   "A hole through the Earth"
+  ],
+  [
+   "rock1",
+   "Problem 1: Rock"
+  ],
+  [
+   "heat1",
+   "Problem 2: Heat"
+  ],
+  [
+   "air1",
+   "Problem 3: Air"
+  ],
+  [
+   "spin1",
+   "Problem 4: The spin"
+  ],
+  [
+   "pole1",
+   "Pole to pole"
+  ],
+  [
+   "jump1",
+   "The jump"
+  ],
+  [
+   "grav1",
+   "What happens to gravity"
+  ],
+  [
+   "mid1",
+   "The center of the Earth"
+  ],
+  [
+   "up1",
+   "Up the other side"
+  ],
+  [
+   "ever1",
+   "Falling forever"
+  ],
+  [
+   "race1",
+   "You against a satellite"
+  ],
+  [
+   "rail1",
+   "New York to London in 42 minutes"
+  ],
+  [
+   "stay1",
+   "How to stop in the middle"
+  ],
+  [
+   "moon1",
+   "Try the Moon"
+  ],
+  [
+   "last1",
+   "The answer"
+  ]
+ ]
+}
