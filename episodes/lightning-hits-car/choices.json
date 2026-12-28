@@ -1,0 +1,58 @@
+{
+ "slot": "2026-12-29-1",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "Lightning hits your car. Are you safe?",
+  "why": "Most people know the answer is yes but give the wrong reason (the rubber tires), so there is a surprise. The viewer is inside the danger from the first word, like the best three Shorts so far.",
+  "not_picked": [
+   ["Can a tornado pick up a cow?", "People died in real tornadoes, and the good numbers are guesses"],
+   ["Can a fan push its own sailboat?", "The true answer depends on the sail shape and is hard to show in 40 seconds"],
+   ["Is there sound in space?", "Very well known, so there is no surprise"]
+  ]
+ },
+ "hook": {
+  "picked": "You're driving through a storm, and lightning hits your car. Are you safe?",
+  "why": "You are in the car, the bolt hits within three seconds, and the question is short.",
+  "not_picked": ["Do rubber tires protect you from lightning?"]
+ },
+ "answer": {
+  "text": "Yep. In a closed car with a metal roof, the electricity runs around the outside of the metal shell and into the ground. The tires don't protect you.",
+  "sure": "high",
+  "why": "The National Weather Service, two university pages and Live Science all say the same."
+ },
+ "claims": [
+  {"scene": "bolt", "say": "About three hundred million volts", "url": "https://www.weather.gov/safety/lightning-power", "proof": "A typical lightning flash is about 300 million Volts"},
+  {"scene": "bolt", "say": "Five times hotter than the Sun's surface", "url": "https://www.weather.gov/safety/lightning-temperature", "proof": "5 times hotter than the surface of the sun"},
+  {"scene": "tires", "say": "The rubber tires don't save you", "url": "https://wtamu.edu/~cbaird/sq/2012/12/14/why-do-car-tires-protect-you-from-lightning-strikes/", "proof": "Car tires do not protect you from lightning strikes"},
+  {"scene": "tires", "say": "The bolt jumped through miles of air", "url": "https://en.wikipedia.org/wiki/Lightning", "proof": "plasma channel through the air in excess of 5 km"},
+  {"scene": "cage", "say": "It runs around the outside metal and into the ground", "url": "https://www.weather.gov/safety/lightning-cars", "proof": "then through the tires to the ground"},
+  {"scene": "inside", "say": "You sit in a metal cage and inside it stays calm", "url": "https://wxguys.ssec.wisc.edu/2021/07/07/lightning-safety/", "proof": "without touching the interior contents, including the people inside"},
+  {"scene": "damage", "say": "It can melt the antenna", "url": "https://www.weather.gov/safety/lightning-cars", "proof": "sufficient to partially melt the antenna of a vehicle"},
+  {"scene": "damage", "say": "It can shatter the back window", "url": "https://www.weather.gov/safety/lightning-cars", "proof": "causing the windows to shatter"},
+  {"scene": "damage", "say": "It can destroy a tire", "url": "https://www.weather.gov/safety/lightning-cars", "proof": "very common for the lightning to destroy one or more tires"},
+  {"scene": "rules", "say": "Keep the windows closed", "url": "https://www.weather.gov/safety/lightning-cars", "proof": "provide protection to those inside a vehicle with the windows closed"},
+  {"scene": "rules", "say": "Don't touch any metal", "url": "https://www.livescience.com/39426-can-cars-be-safe-place-during-lightning-strikes.html", "proof": "touch interior metallic areas on a vehicle"},
+  {"scene": "soft", "say": "A convertible won't protect you", "url": "https://wxguys.ssec.wisc.edu/2021/07/07/lightning-safety/", "proof": "you are not in a fully enclosed metal cage"}
+ ],
+ "left_out": [
+  "The name Faraday cage: a new name costs time and the picture of a cage says enough",
+  "The current of 30,000 amps: one big number is enough"
+ ],
+ "pictures": {
+  "main_place": "A car cut open from the side on a stormy night road",
+  "hardest_part": "Showing that the electricity runs in the shell and not inside: moving dots and a glowing line follow the outline of the car"
+ },
+ "title": {
+  "picked": "Lightning Hits Your Car. Are You Safe Inside? #shorts",
+  "not_picked": ["Do Rubber Tires Save You From Lightning? #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: a raised hand covered the face, a tree trunk looked like a post under the car, and the red cross sat on the windshield", "changed": "Moved the hand and the cross, lower trees, dimmer road lines behind the captions"}
+ ],
+ "weak_points": [
+  "Every scene is the same car on the same dark road, so the scenes look alike",
+  "The melted antenna and the flat tire are small on a phone",
+  "Many people already know that a car is safe, so only the reason is new"
+ ],
+ "skill_problems": ["The kit has no happy or surprised face, so a calm hero looks the same as before"]
+}
