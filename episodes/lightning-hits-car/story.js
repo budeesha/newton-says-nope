@@ -72,17 +72,17 @@ function scene(t) {
   }
   if (n === 'inside') {
     const k = A('cage') - .15, c = A('inside') - .1; cam = cm(C(-40, -330, 1.25), C(-20, -325, 1.85), ramp(t, k, c + .3));
-    act = v => { storm(v, t); bolt(ANT[0], ANT[1], t, 20); rain(v, t); car(t, { me: { h1: [36, -38], h2: t > c ? [92, -150 + 10 * Math.sin(t * 8)] : [50, -42] } }); current(t, 1, 11); const a = cl((t - k) / .3) * (1 - .75 * ramp(t, c, c + .4)); if (a > 0) { g.save(); g.globalAlpha = a; path(SHELL); g.clip(); for (let x = -380; x < 400; x += 66) { seg([[x, -520], [x, -90]], INK, 15); seg([[x, -520], [x, -90]], '#dfe8f2', 8); } g.restore(); } };
+    act = v => { storm(v, t); bolt(ANT[0], ANT[1], t, 20); rain(v, t); car(t, { me: { h1: t > c ? [-44, -160] : [36, -38], h2: [50, -42] } }); current(t, 1, 11); const a = cl((t - k) / .3) * (1 - .75 * ramp(t, c, c + .4)); if (a > 0) { g.save(); g.globalAlpha = a; path(SHELL); g.clip(); for (let x = -380; x < 400; x += 66) { seg([[x, -520], [x, -90]], INK, 15); seg([[x, -520], [x, -90]], '#dfe8f2', 8); } g.restore(); } };
     top = () => { big('A METAL CAGE', 230, 134, '#fff', pop(t, k, c)); big('CALM INSIDE', 230, 146, '#7ddc7a', pop(t, c)); };
   }
   if (n === 'damage') {
-    const m = A('melt') - .12, b = A('shatter') - .12, f = A('destroy') - .1; cam = cm(cm(cm(C(-60, -330, 1.15), C(-240, -520, 1.75), ramp(t, m - .5, m)), C(-300, -400, 1.75), ramp(t, b - .3, b)), C(-280, -170, 2), ramp(t, f - .3, f)); shake = Math.max(...[m, b, f].map(q => t > q ? 16 * Math.exp(-(t - q) * 5) : 0));
+    const m = A('melt') - .12, b = A('shatter') - .12, f = A('destroy') - .1; cam = cm(cm(cm(C(-60, -330, 1.15), C(-240, -520, 1.75), ramp(t, m - .5, m)), C(-300, -400, 1.75), ramp(t, b - .3, b)), C(-250, -270, 1.6), ramp(t, f - .3, f)); shake = Math.max(...[m, b, f].map(q => t > q ? 16 * Math.exp(-(t - q) * 5) : 0));
     act = v => { storm(v, t); if (t < m + .7) bolt(ANT[0], ANT[1], t, 20); rain(v, t); car(t, { melt: ramp(t, m, m + .5), glass: t > b ? 0 : 1, flat: ramp(t, f, f + .15), me: { worry: 1, h1: [36, -38], h2: [50, -42] } }); sparksAt(ANT[0], ANT[1] + 40, t - m); if (t > b) { const q = t - b; for (let i = 0; i < 26; i++) { const w = rnd(i), x = -362 + 70 * w - (120 + 200 * rnd(i + .3)) * Math.min(q, 1.1), y = Math.min(-6 + rnd(i + .8) * 30, -300 - 190 * w + (rnd(i + .5) - .6) * 260 * q + 640 * q * q), r = 13 + 12 * rnd(i + .6), a = q * 5 * (rnd(i + .2) - .5) + i; path([0, 2.2, 4.1].map(z => [x + Math.cos(a + z) * r, y + Math.sin(a + z) * r])); fill('#bfeaff'); line(INK, 4); } if (q < .25) star(-330, -395, 85 * cl(q / .08)); } if (t > f && t < f + .4) star(-300, -80, 120 * cl((t - f) / .08)); sparksAt(-300, -60, t - f, 18, .8); for (let i = 0; t > f && i < 7; i++) { const q = (t - f) * .8 + i * .08; if (q < 1) dot(-300 - 90 * q + i * 16, -110 - 170 * q, 22 + 34 * q, `rgba(120,125,140,${.5 * (1 - q)})`); } };
     top = () => { big('YOUR CAR? OUCH', 230, 118, '#fff', pop(t, s.at + .1, m)); big('MELTED ANTENNA', 230, 116, '#ff9a3c', pop(t, m, b)); big('BROKEN WINDOW', 230, 118, '#8fe3ff', pop(t, b, f)); big('DEAD TIRE', 230, 160, '#ff5a40', pop(t, f)); };
   }
   if (n === 'rules') {
     const w = A('windows') - .3, d = A('and') - .05, k = A('touch') - .1; cam = cm(C(-10, -350, 1.75), C(60, -320, 1.95), ramp(t, d, k));
-    act = v => { storm(v, t); rain(v, t); const q = ramp(t, w, w + .6), h = ramp(t, k + .1, k + .5); car(t, { showwin: 1, win: q, me: { h1: [mix(96, 34, h), mix(-92, -36, h)], h2: [mix(101, 50, h), mix(-108, -40, h)] } }); if (t > w && t < d + .3) arrow([-150, -330], [-150, -470], '#7ddc7a', 15); cross(126, -292, 46, cl((t - k) / .15)); };
+    act = v => { storm(v, t); rain(v, t); const q = ramp(t, w, w + .6), h = ramp(t, k + .1, k + .5); car(t, { showwin: 1, win: q, me: { h1: [mix(96, 34, h), mix(-92, -36, h)], h2: [mix(101, 50, h), mix(-108, -40, h)] } }); if (t > w && t < d + .3) arrow([38, -330], [38, -455], '#7ddc7a', 13); cross(126, -292, 46, cl((t - k) / .15)); };
     top = () => { big('WINDOWS CLOSED', 230, 116, '#7ddc7a', pop(t, w, k)); big("DON'T TOUCH METAL", 230, 104, '#ff5a40', pop(t, k)); };
   }
   if (n === 'soft') {
@@ -92,7 +92,7 @@ function scene(t) {
   }
   if (n === 'end') {
     const k = A('yep') - .08; cam = cm(C(0, -350, 1.05), C(-10, -330, 1.3), u); shake = t > k ? 12 * Math.exp(-(t - k) * 4) : 0;
-    act = v => { storm(v, t); bolt(ANT[0], ANT[1], t, 22); rain(v, t); car(t, { me: { h1: [36, -38], h2: t > k ? [92, -158 + 12 * Math.sin(t * 9)] : [50, -42] } }); current(t, 1, 11); };
+    act = v => { storm(v, t); bolt(ANT[0], ANT[1], t, 22); rain(v, t); car(t, { me: { h1: t > k ? [-44, -160] : [36, -38], h2: [50, -42] } }); current(t, 1, 11); };
     top = () => { big('SAFE INSIDE?', 215, 130, '#fff', pop(t, s.at)); big('YEP!', 395, 190, '#7ddc7a', pop(t, k)); };
   }
   return { cam, shake, act, top };
