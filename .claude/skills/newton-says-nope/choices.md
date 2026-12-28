@@ -13,6 +13,16 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Weak points: Many scenes are dark, because the Sun is off. The pictures may look alike to a quick viewer; The hero mostly stands and looks, with few different poses; The part with Einstein and the two dead stars is the hardest to understand without sound; The dates of the cooling come from estimates of scientists, not from a computer model of our own, and the first day differs between pages
 - Problems with the skill: The kit has no face with different moods, so the hero can't look surprised or happy
 
+## 2026-12-29-2: Will quicksand swallow you whole?
+`episodes/quicksand-swallow`, made by Claude Code, Claude Opus
+- Why this question: Everybody knows it from movies and most people believe it. The viewer is in the danger from the first word, and a cut-open view shows what happens under the sand.
+- Not picked: Can you jump off a small moon and never come back? (Good, but the names and sizes of the moons need too much explaining); Can a hot air balloon fly to space? (Nothing surprising happens on the way up); Can you walk on custard? (The answer is a well-known yes)
+- Opening: You step into quicksand, and you start to sink. Will it swallow you whole? (It starts in the middle of the danger, and the picture shows a ghost of you sinking to the bottom.)
+- Answer: Nope. Quicksand is about twice as dense as you, so you float when you are in up to about your waist. The tide is the real danger. (sure: high, National Geographic with a study author, Live Science and BBC Science Focus say the same about the study in Nature.)
+- Main place: A beach cut open, with a pit of quicksand and the sea behind it. Hardest: Legs that can be seen through the sand, and lifting a car as a picture for the force on one foot
+- Weak points: Most scenes are the same pit with the same hero, so the middle may feel slow; One page says that a person who struggles a lot could go under. The study author says no, and the video follows the author; The friend who lifts a car may look like a joke and not like a force
+- Problems with the skill: The kit has no happy face, so the hero looks worried or neutral even when free
+
 ## 2026-12-29-1: Lightning hits your car. Are you safe?
 `episodes/lightning-hits-car`, made by Claude Code, Claude Opus
 - Why this question: Most people know the answer is yes but give the wrong reason (the rubber tires), so there is a surprise. The viewer is inside the danger from the first word, like the best three Shorts so far.
