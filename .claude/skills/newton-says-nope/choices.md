@@ -12,3 +12,13 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Main place: A beach with a palm and an umbrella that comes back dark, frozen and at the end, between space, sea floor, underground and frozen city. Hardest: To show time passing in the dark: a panel that counts how long the Sun is off, and a lamp glow around the hero
 - Weak points: Many scenes are dark, because the Sun is off. The pictures may look alike to a quick viewer; The hero mostly stands and looks, with few different poses; The part with Einstein and the two dead stars is the hardest to understand without sound; The dates of the cooling come from estimates of scientists, not from a computer model of our own, and the first day differs between pages
 - Problems with the skill: The kit has no face with different moods, so the hero can't look surprised or happy
+
+## 2026-12-29-1: Lightning hits your car. Are you safe?
+`episodes/lightning-hits-car`, made by Claude Code, Claude Opus
+- Why this question: Most people know the answer is yes but give the wrong reason (the rubber tires), so there is a surprise. The viewer is inside the danger from the first word, like the best three Shorts so far.
+- Not picked: Can a tornado pick up a cow? (People died in real tornadoes, and the good numbers are guesses); Can a fan push its own sailboat? (The true answer depends on the sail shape and is hard to show in 40 seconds); Is there sound in space? (Very well known, so there is no surprise)
+- Opening: You're driving through a storm, and lightning hits your car. Are you safe? (You are in the car, the bolt hits within three seconds, and the question is short.)
+- Answer: Yep. In a closed car with a metal roof, the electricity runs around the outside of the metal shell and into the ground. The tires don't protect you. (sure: high, The National Weather Service, two university pages and Live Science all say the same.)
+- Main place: A car cut open from the side on a stormy night road. Hardest: Showing that the electricity runs in the shell and not inside: moving dots and a glowing line follow the outline of the car
+- Weak points: Every scene is the same car on the same dark road, so the scenes look alike; The melted antenna and the flat tire are small on a phone; Many people already know that a car is safe, so only the reason is new
+- Problems with the skill: The kit has no happy or surprised face, so a calm hero looks the same as before
