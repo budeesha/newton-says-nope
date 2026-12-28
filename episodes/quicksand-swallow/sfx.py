@@ -1,0 +1,11 @@
+wind(0,T['total'],.012,150,900); squish=lambda t,v=.12: (add(F,env(band(.35,120,900),.01,.32),t,v),add(F,blub(190,.22),t+.08,v*1.2))
+for i in range(3): squish(.15+i*.3,.08)
+squish(at('hook','sink')-.35,.14); add(F,whoosh(1.1,0),at('hook','swallow')-.1,.1); add(F,ring([(110,.8),(116,.6)],1.2,2.5),at('hook','swallow'),.12)
+add(F,motor(1.8,48),at('movies')+.05,.03); [add(F,tap(1.3),at('movies')+.05+i*.14,.04) for i in range(13)]; add(F,blub(230,.3),at('movies','hat'),.16)
+add(F,whoosh(.6),at('movies','but')-.1,.08); add(F,ring([(1300,.5),(1950,.3)],.7,7),at('movies','sand')-.05,.09)
+add(F,env(band(1.2,150,1400),.1,.6),at('sink','liquid')-.2,.07); squish(at('sink','knees')-.2,.15); squish(at('sink','waist')-.2,.17); add(F,thud(),at('sink','stop')-.05,.9)
+k=at('float','twice')+.1; add(F,whoosh(.4),k-.4,.08); add(F,thud(),k,1.); add(F,blub(420,.2),at('float','float'),.17); add(F,blub(560,.18),at('float','cork'),.2)
+nope(at('stuck','stuck')-.05); add(F,env(band(1.4,90,500),.3,.6),at('stuck','pulling'),.06); q=at('stuck','takes')+.15; add(F,thud(),q,.8); add(F,clang(),q,.06); add(F,ring([(233,.6),(277,.5)],.5,5),at('stuck','car')-.1,.1)
+add(F,whoosh(.7,0),at('wiggle','back')-.2,.08); [squish(at('wiggle','wiggle')+i*.3,.06) for i in range(3)]; [add(F,blub(420+50*i),at('wiggle','water')+i*.13,.12) for i in range(6)]; chime(at('wiggle','go')-.05)
+add(F,ring([(98,.9),(147,.4)],1.4,2.2),at('tide','tide')-.1,.16); add(F,env(band(3.2,250,3500),1.6,1.2),at('tide','water')-.8,.09); [add(F,ring([(880,.5),(1100,.4)],.35,5),at('tide','help')-.3+i*.4,.07) for i in range(2)]
+nope(at('end','nope')-.05)

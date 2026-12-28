@@ -1,0 +1,55 @@
+{
+ "slot": "2026-12-29-2",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "Will quicksand swallow you whole?",
+  "why": "Everybody knows it from movies and most people believe it. The viewer is in the danger from the first word, and a cut-open view shows what happens under the sand.",
+  "not_picked": [
+   ["Can you jump off a small moon and never come back?", "Good, but the names and sizes of the moons need too much explaining"],
+   ["Can a hot air balloon fly to space?", "Nothing surprising happens on the way up"],
+   ["Can you walk on custard?", "The answer is a well-known yes"]
+  ]
+ },
+ "hook": {
+  "picked": "You step into quicksand, and you start to sink. Will it swallow you whole?",
+  "why": "It starts in the middle of the danger, and the picture shows a ghost of you sinking to the bottom.",
+  "not_picked": ["Movies lied to you about quicksand."]
+ },
+ "answer": {
+  "text": "Nope. Quicksand is about twice as dense as you, so you float when you are in up to about your waist. The tide is the real danger.",
+  "sure": "high",
+  "why": "National Geographic with a study author, Live Science and BBC Science Focus say the same about the study in Nature."
+ },
+ "claims": [
+  {"scene": "movies", "say": "Quicksand is mostly sand and water", "url": "https://www.livescience.com/33350-how-quicksand-works.html", "proof": "Quicksand is a sloshy mixture of sand and water"},
+  {"scene": "sink", "say": "When you move, it turns liquid", "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/", "proof": "At higher stresses, quicksand liquefies very quickly"},
+  {"scene": "sink", "say": "You sink to your waist and stop", "url": "https://www.livescience.com/9373-quicksand-myth-debunked-float-free.html", "proof": "quicksand victims will float once they get about waist deep"},
+  {"scene": "float", "say": "Size for size, twice as heavy as you", "url": "https://www.livescience.com/33350-how-quicksand-works.html", "proof": "The density of quicksand is about twice that of a human body"},
+  {"scene": "stuck", "say": "Pulling out one foot takes the force to lift a car", "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/", "proof": "equivalent of that required to lift a medium-size car"},
+  {"scene": "wiggle", "say": "Lean back", "url": "https://www.sciencefocus.com/news/simple-trick-to-escape-quicksand", "proof": "by sitting or lying back"},
+  {"scene": "wiggle", "say": "Wiggle your legs slowly, water runs down", "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/", "proof": "through which water can flow down"},
+  {"scene": "tide", "say": "Often near the sea, and the tide is the danger", "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/", "proof": "When the high tide comes in, you could drown"},
+  {"scene": "end", "say": "It can't swallow you whole", "url": "https://www.sciencefocus.com/news/simple-trick-to-escape-quicksand", "proof": "people rarely sink below waist level"}
+ ],
+ "left_out": [
+  "The exact speed for the car comparison (a centimeter a second): the video only says slowly",
+  "Dry quicksand, where a heavy ball did sink in a laboratory: it was never seen in nature"
+ ],
+ "pictures": {
+  "main_place": "A beach cut open, with a pit of quicksand and the sea behind it",
+  "hardest_part": "Legs that can be seen through the sand, and lifting a car as a picture for the force on one foot"
+ },
+ "title": {
+  "picked": "Can Quicksand Swallow You Whole? #shorts",
+  "not_picked": ["Why Quicksand Can't Swallow You #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the head was behind a title, the car was cut off at the edge, and the pit had corners", "changed": "Moved the camera, made the pit round, and marked only one foot"}
+ ],
+ "weak_points": [
+  "Most scenes are the same pit with the same hero, so the middle may feel slow",
+  "One page says that a person who struggles a lot could go under. The study author says no, and the video follows the author",
+  "The friend who lifts a car may look like a joke and not like a force"
+ ],
+ "skill_problems": ["The kit has no happy face, so the hero looks worried or neutral even when free"]
+}
