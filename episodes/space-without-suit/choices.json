@@ -1,0 +1,58 @@
+{
+ "slot": "2026-12-30-1",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "What if you went into space without a spacesuit?",
+  "why": "Movies show people who explode or freeze at once, and both are wrong. The viewer is inside the danger from the first word, like the best three Shorts so far.",
+  "not_picked": [
+   ["What if you fell into a black hole?", "Falling again, and nobody can check what happens inside"],
+   ["Can a magnet lift you?", "Good, but the force is invisible and the reason needs a long explanation"],
+   ["Is there sound in space?", "Very well known, so there is no surprise"]
+  ]
+ },
+ "hook": {
+  "picked": "The hatch flies open, and you're in space with no spacesuit. Do you explode?",
+  "why": "Something happens in the first second, and the question names the movie myth directly.",
+  "not_picked": ["How long can you live in space without a suit?"]
+ },
+ "answer": {
+  "text": "Nope. The skin holds you together and you don't freeze at once. You black out within about 15 seconds from lack of oxygen, and could survive if you are back in air within about 90 seconds.",
+  "sure": "high",
+  "why": "Scientific American, Live Science with an expert of the European Space Agency, and a university physics page agree. The 90 seconds are a rough estimate, mostly from animals."
+ },
+ "claims": [
+  {"scene": "skin", "say": "People don't explode, the skin holds them together", "url": "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/", "proof": "the tight seal of your skin would prevent you from actually bursting apart"},
+  {"scene": "skin", "say": "Real life is not like the movies", "url": "https://wtamu.edu/~cbaird/sq/2012/12/17/how-long-can-a-human-in-outer-space-last-without-a-spacesuit-before-exploding/", "proof": "Humans don't explode in space"},
+  {"scene": "puff", "say": "Water in the body turns to gas", "url": "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/", "proof": "Water in the soft tissues of your body vaporizes"},
+  {"scene": "puff", "say": "Up to twice your size", "url": "https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body", "proof": "may bloat the body up to twice its normal size"},
+  {"scene": "tongue", "say": "The water on your tongue boils", "url": "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/", "proof": "the moisture on his tongue beginning to boil"},
+  {"scene": "freeze", "say": "You don't freeze in a flash", "url": "https://www.livescience.com/space/space-exploration/how-long-could-a-person-survive-in-space-without-a-spacesuit", "proof": "body heat is not easily conducted away in a vacuum"},
+  {"scene": "breath", "say": "Held air expands and tears the lungs", "url": "https://www.livescience.com/space/space-exploration/how-long-could-a-person-survive-in-space-without-a-spacesuit", "proof": "The oxygen starts expanding and rupturing your lungs"},
+  {"scene": "clock", "say": "You black out within about fifteen seconds", "url": "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/", "proof": "renders you unconscious in less than 15 seconds"},
+  {"scene": "rescue", "say": "Back within about ninety seconds, you could survive", "url": "https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body", "proof": "a human will have about 90 seconds to be recompressed"}
+ ],
+ "left_out": [
+  "The NASA technician who blacked out in a test chamber and recovered: a good true story, but two pages give different years and the video would be too long",
+  "The animal tests: not nice in a short video, but the description says where the 90 seconds come from"
+ ],
+ "pictures": {
+  "main_place": "Space above the Earth, beside a spaceship that is cut open",
+  "hardest_part": "Showing a body that puffs up in a funny and not a scary way, and lungs that tear without anything ugly"
+ },
+ "title": {
+  "picked": "What If You Went Into Space Without a Spacesuit? #shorts",
+  "not_picked": ["Do You Explode in Space? #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the open door and the neck ran into titles, many scenes had only empty stars behind the hero, and the oxygen balls were not clear", "changed": "Door opens less, camera lower, the Earth is seen behind the close scenes, and O2 is written on the balls"},
+  {"round": 2, "saw": "Real timing: every object is clear, but the end of the door still showed beside two titles, and the explosion behind the question was too weak", "changed": "The hero flies further from the ship, no ship in the last scene, stronger explosion"}
+ ],
+ "weak_points": [
+  "Many viewers may already know that people don't explode in space",
+  "There are many facts in a short time, so none of them gets a long look",
+  "The 90 seconds are a rough estimate from animal tests, and the video only says about and could"
+ ],
+ "skill_problems": [
+  "The kit still has only one mouth, so this episode draws its own faces over the kit's face"
+ ]
+}

@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2026-12-30-1: What if you went into space without a spacesuit?
+`episodes/space-without-suit`, made by Claude Code, Claude Opus
+- Why this question: Movies show people who explode or freeze at once, and both are wrong. The viewer is inside the danger from the first word, like the best three Shorts so far.
+- Not picked: What if you fell into a black hole? (Falling again, and nobody can check what happens inside); Can a magnet lift you? (Good, but the force is invisible and the reason needs a long explanation); Is there sound in space? (Very well known, so there is no surprise)
+- Opening: The hatch flies open, and you're in space with no spacesuit. Do you explode? (Something happens in the first second, and the question names the movie myth directly.)
+- Answer: Nope. The skin holds you together and you don't freeze at once. You black out within about 15 seconds from lack of oxygen, and could survive if you are back in air within about 90 seconds. (sure: high, Scientific American, Live Science with an expert of the European Space Agency, and a university physics page agree. The 90 seconds are a rough estimate, mostly from animals.)
+- Main place: Space above the Earth, beside a spaceship that is cut open. Hardest: Showing a body that puffs up in a funny and not a scary way, and lungs that tear without anything ugly
+- Weak points: Many viewers may already know that people don't explode in space; There are many facts in a short time, so none of them gets a long look; The 90 seconds are a rough estimate from animal tests, and the video only says about and could
+- Problems with the skill: The kit still has only one mouth, so this episode draws its own faces over the kit's face
+
 ## 2026-12-29-long: What if the Sun went out?
 `long/episodes/sun-goes-out`, made by Claude Code, Claude Opus
 - Why this question: Everybody thinks we would freeze at once, so the true answer is a surprise. It is a journey in time with clear stages (minutes, days, a year, millions of years), and Newton has two real roles: he is right about cooling and wrong about the speed of gravity.
