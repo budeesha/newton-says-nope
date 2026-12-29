@@ -1,0 +1,58 @@
+{
+ "slot": "2026-12-30-2",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "Can you swim in syrup as fast as in water?",
+  "why": "Almost everybody guesses no, and a real pool full of goo proved the opposite. Newton himself guessed it wrong, which is a new kind of ending for this channel.",
+  "not_picked": [
+   ["Can you ice skate on glass?", "The answer is a simple no, and the reason why ice is slippery is still debated"],
+   ["Can a fan push its own sailboat?", "The true answer depends on the shape of the sail and is hard to show in 40 seconds"],
+   ["Can a magnet lift you?", "The force is invisible, and the reason needs a long explanation"]
+  ]
+ },
+ "hook": {
+  "picked": "You jump into a pool full of syrup. Can you swim as fast as in water?",
+  "why": "A funny picture that nobody has seen, and the viewer is in it from the first word.",
+  "not_picked": ["Isaac Newton was wrong about swimming."]
+ },
+ "answer": {
+  "text": "Yep, almost. In goo twice as thick as water the times stayed the same, because more drag and more push cancel out. In syrup 500 times thicker, a champion was about 11 percent slower.",
+  "sure": "high",
+  "why": "The student newspaper of the university where it was done and a science article about the published paper agree, and a swimming magazine gives the times of the TV test."
+ },
+ "claims": [
+  {"scene": "guess", "say": "Newton thought that thickness changes the speed", "url": "https://www.medicaldaily.com/swimmers-guar-gum-pool-experiment-480659", "proof": "speed through a fluid would not depend on viscosity. Newton thought it would"},
+  {"scene": "test", "say": "Almost seven hundred pounds of food thickener", "url": "https://www.medicaldaily.com/swimmers-guar-gum-pool-experiment-480659", "proof": "about 683 pounds, of guar gum"},
+  {"scene": "test", "say": "Twice as thick as water", "url": "https://mndaily.com/202573/uncategorized/u-researcher-makes-swimming-sticky-situation", "proof": "which is twice as thick as water"},
+  {"scene": "race", "say": "Sixteen people swam in both", "url": "https://mndaily.com/202573/uncategorized/u-researcher-makes-swimming-sticky-situation", "proof": "A mix of 16 volunteer and recreational swimmers"},
+  {"scene": "race", "say": "The times were almost the same", "url": "https://mndaily.com/202573/uncategorized/u-researcher-makes-swimming-sticky-situation", "proof": "takes the same amount of time as swimming in a pool of water"},
+  {"scene": "drag", "say": "The goo holds you back more", "url": "https://www.medicaldaily.com/swimmers-guar-gum-pool-experiment-480659", "proof": "Moving through a thicker fluid does create more drag"},
+  {"scene": "push", "say": "Every stroke pushes harder, and it cancels out", "url": "https://www.medicaldaily.com/swimmers-guar-gum-pool-experiment-480659", "proof": "the two effects roughly cancel"},
+  {"scene": "shape", "say": "Body of a snake and arms of a gorilla", "url": "https://www.medicaldaily.com/swimmers-guar-gum-pool-experiment-480659", "proof": "the body of a snake and the arms of a gorilla"},
+  {"scene": "thick", "say": "Syrup five hundred times thicker", "url": "https://swimswam.com/?p=465431", "proof": "500 times thicker than water"},
+  {"scene": "thick", "say": "About eleven percent slower", "calculation": "10.87 seconds in syrup divided by 9.81 seconds in water (SwimSwam) is 1.108, so about 11 percent more time"}
+ ],
+ "left_out": [
+  "Germs: one page says they are much slower in goo, a newer study says some are faster in thick liquids",
+  "Huygens, who was right against Newton: a second old name costs time"
+ ],
+ "pictures": {
+  "main_place": "An indoor pool cut open from the side, filled with syrup, goo or water",
+  "hardest_part": "A swimmer who really does the front crawl, and drag and push as arrows that can be told apart"
+ },
+ "title": {
+  "picked": "Can You Swim in Syrup as Fast as in Water? #shorts",
+  "not_picked": ["Newton Was Wrong About Swimming in Syrup #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero swam out of the last picture, the bottle was cut off, arrows touched each other, and the words on the sacks were upside down", "changed": "Slower swimmer, bottle and arrows moved, bigger lanes in the races, words on the sacks turned"}
+ ],
+ "weak_points": [
+  "The first test used goo that is only twice as thick as water, much thinner than syrup for pancakes, and a quick viewer may miss this",
+  "The TV test had one champion and one try, so eleven percent is one result and not a law",
+  "Most scenes show a swimmer in a pool, so only the color of the liquid changes"
+ ],
+ "skill_problems": [
+  "The kit has no swimming pose, so this episode draws its own swimmer"
+ ]
+}
