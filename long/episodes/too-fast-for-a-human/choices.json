@@ -1,0 +1,423 @@
+{
+ "slot": "2026-12-31-long",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "What speed would kill you?",
+  "why": "Almost everybody thinks there is a deadly speed, and Newton's first law says there is none. It is a journey from 3 miles an hour to almost the speed of light, with a new record in every part, and a turn at the end: near light speed there is a red zone after all, for another reason.",
+  "not_picked": [
+   [
+    "What if the Earth stopped spinning?",
+    "Close to the last long video about the Sun: another end of the world on the same planet"
+   ],
+   [
+    "How deep can a human dive, meter by meter?",
+    "Viewers could copy it, and the snorkel video is close to it"
+   ],
+   [
+    "What if you fell into Jupiter?",
+    "Falling again, and most of the way down is only clouds"
+   ]
+  ]
+ },
+ "hook": {
+  "picked": "You are strapped into a chair, with rockets on the back. In front of you, there is one big lever.",
+  "why": "A funny danger with a clear wish: everybody wants to push the lever. The chair and its dial come back in every part.",
+  "not_picked": [
+   "Right now you are moving at half a million miles an hour",
+   "In 1954, a doctor tied himself to a rocket"
+  ]
+ },
+ "answer": {
+  "text": "None. A steady speed does nothing to your body. A quick change of speed, or something that you hit, is what hurts.",
+  "sure": "high",
+  "why": "BBC Future, BBC Science Focus and two Gizmodo articles with experts say the same, and it follows from Newton's first law."
+ },
+ "claims": [
+  {
+   "scene": "legs2",
+   "say": "Almost 28 miles an hour for the fastest sprinter",
+   "url": "https://en.wikipedia.org/wiki/Footspeed",
+   "proof": "27.78 mph"
+  },
+  {
+   "scene": "legs2",
+   "say": "A house cat can do about 30",
+   "url": "https://en.wikipedia.org/wiki/Footspeed",
+   "proof": "The domestic cat may reach 48 km/h (30 mph)"
+  },
+  {
+   "scene": "rail1",
+   "say": "Rocket, 1829, about 30 miles an hour",
+   "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket",
+   "proof": "Maximum speed 30 mph"
+  },
+  {
+   "scene": "rail2",
+   "say": "Bodies not made for 50 miles an hour",
+   "url": "https://www.mentalfloss.com/article/67806/early-trains-were-thought-make-womens-uteruses-fly-out",
+   "proof": "not designed to go at 50 miles an hour"
+  },
+  {
+   "scene": "rail2",
+   "say": "A human body might melt",
+   "url": "https://www.mentalfloss.com/article/67806/early-trains-were-thought-make-womens-uteruses-fly-out",
+   "proof": "any human body might simply melt at high speeds"
+  },
+  {
+   "scene": "rail3",
+   "say": "French trains at 200 miles an hour",
+   "url": "https://en.wikipedia.org/wiki/TGV",
+   "proof": "commercial operating speeds of up to 320 km/h (200 mph)"
+  },
+  {
+   "scene": "wind2",
+   "say": "Air drag grows with the square of the speed",
+   "url": "https://en.wikipedia.org/wiki/Drag_equation",
+   "proof": "fluid drag increases with the square of flow velocity"
+  },
+  {
+   "scene": "wind3",
+   "say": "A skydiver reaches about 120 miles an hour",
+   "url": "https://en.wikipedia.org/wiki/Skydiving",
+   "proof": "terminal velocity of about 200 km/h (120 mph)"
+  },
+  {
+   "scene": "wind4",
+   "say": "843.6 miles an hour, faster than sound",
+   "url": "https://en.wikipedia.org/wiki/Red_Bull_Stratos",
+   "proof": "broke the sound barrier on his descent"
+  },
+  {
+   "scene": "wind4",
+   "say": "From 24 miles up",
+   "url": "https://en.wikipedia.org/wiki/Red_Bull_Stratos",
+   "proof": "Exit altitude of 38.9694 kilometres (24.2145 mi)"
+  },
+  {
+   "scene": "wind4",
+   "say": "More than 840 miles an hour, second page",
+   "url": "https://en.wikipedia.org/wiki/Skydiving",
+   "proof": "he reached 1,357.6 km/h (843.6 mph)"
+  },
+  {
+   "scene": "jet1",
+   "say": "A passenger jet does about 560 miles an hour",
+   "url": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner",
+   "proof": "561 mph"
+  },
+  {
+   "scene": "jet3",
+   "say": "At a steady 560 miles an hour there is nothing to feel",
+   "url": "https://gizmodo.com/have-fast-can-you-travel-before-it-kills-you-1832524400",
+   "proof": "the speed that kills you, it’s the acceleration"
+  },
+  {
+   "scene": "jet2",
+   "say": "A thing that moves keeps moving",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+   "proof": "an object in motion remains in motion at constant speed"
+  },
+  {
+   "scene": "earth2",
+   "say": "About 1,000 miles an hour at the equator",
+   "url": "https://www.scientificamerican.com/article/how-fast-is-the-earth-mov/",
+   "proof": "roughly 1,000 miles per hour"
+  },
+  {
+   "scene": "earth3",
+   "say": "67,000 miles an hour around the Sun",
+   "url": "https://www.scientificamerican.com/article/how-fast-is-the-earth-mov/",
+   "proof": "or 67,000 miles per hour"
+  },
+  {
+   "scene": "earth3",
+   "say": "About 67,000 miles an hour, second page",
+   "url": "https://en.wikipedia.org/wiki/Earth",
+   "proof": "66,622 mph"
+  },
+  {
+   "scene": "earth4",
+   "say": "About half a million miles an hour around the galaxy",
+   "url": "https://science.nasa.gov/sun/facts/",
+   "proof": "average velocity of 450,000 miles per hour"
+  },
+  {
+   "scene": "earth4",
+   "say": "About half a million, second page",
+   "url": "https://www.scientificamerican.com/article/how-fast-is-the-earth-mov/",
+   "proof": "or 490,000 miles per hour"
+  },
+  {
+   "scene": "gee1",
+   "say": "Not speed is the problem, but the change of speed",
+   "url": "https://www.sciencefocus.com/science/whats-the-maximum-speed-a-human-can-withstand",
+   "proof": "not speed that’s the problem, but acceleration or deceleration"
+  },
+  {
+   "scene": "gee3",
+   "say": "A rocket launch is about 3 gees",
+   "url": "https://www.sciencefocus.com/science/whats-the-maximum-speed-a-human-can-withstand",
+   "proof": "Astronauts endure around 3G on lift-off"
+  },
+  {
+   "scene": "gee3",
+   "say": "A roller coaster reaches 4 to 6 gees",
+   "url": "https://en.wikipedia.org/wiki/Roller_coaster",
+   "proof": "stay in the range of 4 to 6 g"
+  },
+  {
+   "scene": "gee4",
+   "say": "Most people pass out at about 5 gees",
+   "url": "https://www.bbc.com/future/article/20150809-how-fast-could-humans-travel-safely-through-space",
+   "proof": "about five Gs from head to toe before slipping into unconsciousness"
+  },
+  {
+   "scene": "gee4",
+   "say": "The heart can not push the blood up",
+   "url": "https://www.pbs.org/wgbh/nova/article/gravity-forces",
+   "proof": "because our hearts can't summon the necessary pressure"
+  },
+  {
+   "scene": "gee5",
+   "say": "Fighter pilots can handle about 9 gees",
+   "url": "https://www.bbc.com/future/article/20150809-how-fast-could-humans-travel-safely-through-space",
+   "proof": "can still operate their aircraft at about nine Gs"
+  },
+  {
+   "scene": "sled1",
+   "say": "Nine rockets",
+   "url": "https://www.ejectionsite.com/stapp.htm",
+   "proof": "nine rockets detonated with a terrific roar"
+  },
+  {
+   "scene": "sled2",
+   "say": "632 miles an hour in five seconds",
+   "url": "https://en.wikipedia.org/wiki/John_Stapp",
+   "proof": "in five seconds and 2,800 feet"
+  },
+  {
+   "scene": "sled2",
+   "say": "He passed an airplane",
+   "url": "https://www.ejectionsite.com/stapp.htm",
+   "proof": "He went by me like I was standing still"
+  },
+  {
+   "scene": "sled3",
+   "say": "Stopped in 1.4 seconds",
+   "url": "https://en.wikipedia.org/wiki/John_Stapp",
+   "proof": "slowed to a stop in 1.4 seconds"
+  },
+  {
+   "scene": "sled4",
+   "say": "46 gees",
+   "url": "https://en.wikipedia.org/wiki/John_Stapp",
+   "proof": "a human can withstand at least 46.2 g"
+  },
+  {
+   "scene": "sled4",
+   "say": "Over 7,700 pounds",
+   "url": "https://www.pbs.org/wgbh/nova/article/gravity-forces",
+   "proof": "his 168-pound body had weighed over 7,700 pounds"
+  },
+  {
+   "scene": "sled4",
+   "say": "As much as an elephant",
+   "url": "https://en.wikipedia.org/wiki/Asian_elephant",
+   "proof": "8,800 lb ) in weight and females"
+  },
+  {
+   "scene": "sled5",
+   "say": "He lived to be 89",
+   "url": "https://www.pbs.org/wgbh/nova/article/gravity-forces",
+   "proof": "dying quietly at home in 1999 at the age of 89"
+  },
+  {
+   "scene": "sled5",
+   "say": "He could not see for a while",
+   "url": "https://en.wikipedia.org/wiki/John_Stapp",
+   "proof": "caused temporary vision loss"
+  },
+  {
+   "scene": "sled5",
+   "say": "He fought for seat belts",
+   "url": "https://www.ejectionsite.com/stapp.htm",
+   "proof": "He lobbied hard for the installation of seat belts"
+  },
+  {
+   "scene": "stop5",
+   "say": "A crumple zone gives you more time",
+   "url": "https://en.wikipedia.org/wiki/Crumple_zone",
+   "proof": "inversely related to the time over which it is applied"
+  },
+  {
+   "scene": "moon2",
+   "say": "24,791 miles an hour in 1969",
+   "url": "https://www.nasa.gov/history/50-years-ago-apollo-10-clears-the-way-for-the-first-moon-landing/",
+   "proof": "was traveling at 24,791 miles per hour"
+  },
+  {
+   "scene": "moon2",
+   "say": "24,791 miles an hour, second page",
+   "url": "https://en.wikipedia.org/wiki/Apollo_10",
+   "proof": "24,791 miles per hour"
+  },
+  {
+   "scene": "moon3",
+   "say": "The crew of 2026 reached 24,664 miles an hour",
+   "url": "https://www.yahoo.com/news/articles/artemis-iis-grand-moon-finale-100716519.html",
+   "proof": "24,664 mph (39,693 kph) — just shy of the record"
+  },
+  {
+   "scene": "moon4",
+   "say": "The body can take any constant speed",
+   "url": "https://gizmodo.com/why-the-human-body-cant-handle-heavy-acceleration-1640491171",
+   "proof": "the human body can withstand any constant speed"
+  },
+  {
+   "scene": "moon4",
+   "say": "The body can take any constant speed, second page",
+   "url": "https://www.bbc.com/future/article/20150809-how-fast-could-humans-travel-safely-through-space",
+   "proof": "For the human body, constant is good"
+  },
+  {
+   "scene": "moon4",
+   "say": "The body can take any constant speed, third page",
+   "url": "https://gizmodo.com/have-fast-can-you-travel-before-it-kills-you-1832524400",
+   "proof": "When you’re in outer space you can go as fast as you want"
+  },
+  {
+   "scene": "push4",
+   "say": "About three quarters of the speed of light after a year",
+   "url": "https://math.ucr.edu/home/baez/physics/Relativity/SR/Rocket/rocket.html",
+   "proof": "1 & 1.19 & 0.56 & 0.77 & 1.58"
+  },
+  {
+   "scene": "light2",
+   "say": "It would take endless energy to reach light speed",
+   "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+   "proof": "infinite amount of energy to accelerate an object with mass"
+  },
+  {
+   "scene": "light3",
+   "say": "Clocks flown around the world in 1971",
+   "url": "https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment",
+   "proof": "were found to disagree with one another"
+  },
+  {
+   "scene": "light4",
+   "say": "About twenty years to the middle of the galaxy",
+   "url": "https://math.ucr.edu/home/baez/physics/Relativity/SR/Rocket/rocket.html",
+   "proof": "\\text{Centre of our galaxy} & 20"
+  },
+  {
+   "scene": "atom2",
+   "say": "An atom or two in a cubic centimeter",
+   "url": "https://www.nbcnews.com/id/wbna35770625",
+   "proof": "just two hydrogen atoms per cubic centimeter on average in space"
+  },
+  {
+   "scene": "atom2",
+   "say": "About one atom in a cubic centimeter, second page",
+   "url": "https://www.bbc.com/future/article/20150809-how-fast-could-humans-travel-safely-through-space",
+   "proof": "around one atom in a cubic centimetre"
+  },
+  {
+   "scene": "atom4",
+   "say": "Deadly almost at once at about 95 percent of light speed",
+   "url": "https://www.bbc.com/future/article/20150809-how-fast-could-humans-travel-safely-through-space",
+   "proof": "At speeds around 95% of light, the exposure would be near-instantly deadly"
+  },
+  {
+   "scene": "atom4",
+   "say": "At 99 percent, ten times a deadly dose every second",
+   "url": "https://www.nbcnews.com/id/wbna35770625",
+   "proof": "a radiation dose from hydrogen of 61 sieverts per second"
+  },
+  {
+   "scene": "legs1",
+   "say": "You walk at about 3 miles an hour",
+   "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed",
+   "proof": "(4.4 km/h; 2.8 mph)"
+  },
+  {
+   "scene": "wind2",
+   "say": "Four times and nine times as hard",
+   "calculation": "The push of the air grows with the square of the speed: 2 times 2 is 4, and 3 times 3 is 9"
+  },
+  {
+   "scene": "earth3",
+   "say": "New York to Los Angeles in just over two minutes",
+   "calculation": "2,450 miles in a straight line over the ground divided by 67,000 miles an hour is 2.2 minutes"
+  },
+  {
+   "scene": "stop3",
+   "say": "Less than one gee with the brakes",
+   "calculation": "60 miles an hour is 26.8 meters a second. Squared, divided by twice 180 feet (54.9 meters), is 6.6 meters a second squared, or 0.67 gees"
+  },
+  {
+   "scene": "stop4",
+   "say": "About 60 gees in two feet, over 1,400 in one inch",
+   "calculation": "26.8 squared, divided by twice 0.61 meters, is 590, or 60 gees. Divided by twice 0.0254 meters it is 14,160, or 1,444 gees"
+  },
+  {
+   "scene": "moon3",
+   "say": "Almost 7 miles a second and just over a hundred miles an hour less",
+   "calculation": "24,791 divided by 3,600 seconds is 6.9. 24,791 minus 24,664 is 127"
+  },
+  {
+   "scene": "push2",
+   "say": "The record after 19 minutes and the Moon after two and a half hours",
+   "calculation": "11,082 meters a second divided by 9.81 is 1,130 seconds or 18.8 minutes. Square root of 2 times 384,400,000 meters divided by 9.81 is 8,852 seconds or 2.5 hours, without the pull of the Earth"
+  },
+  {
+   "scene": "push3",
+   "say": "Almost two million miles an hour after a day",
+   "calculation": "9.81 meters a second squared times 86,400 seconds is 847,600 meters a second, or 1.9 million miles an hour"
+  },
+  {
+   "scene": "light1",
+   "say": "Newton would say faster than light after a year",
+   "calculation": "9.81 meters a second squared times 31.6 million seconds is 1.03 times the speed of light"
+  },
+  {
+   "scene": "light5",
+   "say": "About 30,000 years on Earth",
+   "calculation": "The published table gives 30,000 light-years to the middle of the galaxy. Almost at the speed of light this takes just over 30,000 years on Earth"
+  },
+  {
+   "scene": "atom3",
+   "say": "Billions of atoms every second",
+   "calculation": "One atom in a cubic centimeter times 28.5 billion centimeters a second is 28 billion hits on each square centimeter every second"
+  },
+  {
+   "scene": "atom5",
+   "say": "95 percent of light speed in less than two years",
+   "calculation": "The formula of the relativistic rocket: 0.97 years times the inverse hyperbolic tangent of 0.95 is 1.78 years on board"
+  }
+ ],
+ "left_out": [
+  "How many gees the Apollo 10 crew felt on the way down: the pages I opened gave no number",
+  "That the glow of space itself gets deadly hot near light speed: true, but one idea too many",
+  "A racing driver who lived through more than 200 gees: he was badly hurt",
+  "The famous quote that train passengers could not breathe: nobody can prove that it was ever said"
+ ],
+ "pictures": {
+  "main_place": "A red rocket chair with a lever and a big dial, that comes back on a test track, in space and at the end, between about 20 other places",
+  "hardest_part": "To show speed that you can't feel, and gees that nobody can see: weights, a big number, and calm pictures beside wild ones"
+ },
+ "title": {
+  "picked": "What Speed Would Kill You?",
+  "not_picked": [
+   "How Fast Is Too Fast for a Human?",
+   "Why Speed Can't Kill You (But Stopping Can)"
+  ]
+ },
+ "rounds": [],
+ "weak_points": [
+  "The part about Einstein is the hardest to follow without sound",
+  "Several kinds of facts in one video: a quick viewer may lose the main question between the trains and the space ship"
+ ],
+ "skill_problems": [
+  "The kit has no face with different moods, so this episode draws a smile and a shocked mouth over the kit's face"
+ ]
+}
