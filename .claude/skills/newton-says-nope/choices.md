@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2026-12-31-long: What speed would kill you?
+`long/episodes/too-fast-for-a-human`, made by Claude Code, Claude Opus
+- Why this question: Almost everybody thinks there is a deadly speed, and Newton's first law says there is none. It is a journey from 3 miles an hour to almost the speed of light, with a new record in every part, and a turn at the end: near light speed there is a red zone after all, for another reason.
+- Not picked: What if the Earth stopped spinning? (Close to the last long video about the Sun: another end of the world on the same planet); How deep can a human dive, meter by meter? (Viewers could copy it, and the snorkel video is close to it); What if you fell into Jupiter? (Falling again, and most of the way down is only clouds)
+- Opening: You are strapped into a chair, with rockets on the back. In front of you, there is one big lever. (A funny danger with a clear wish: everybody wants to push the lever. The chair and its dial come back in every part.)
+- Answer: None. A steady speed does nothing to your body. A quick change of speed, or something that you hit, is what hurts. (sure: high, BBC Future, BBC Science Focus and two Gizmodo articles with experts say the same, and it follows from Newton's first law.)
+- Main place: A red rocket chair with a lever and a big dial, that comes back on a test track, in space and at the end, between about 20 other places. Hardest: To show speed that you can't feel, and gees that nobody can see: weights, a big number, and calm pictures beside wild ones
+- Weak points: The part about Einstein is the hardest to follow without sound; Several kinds of facts in one video: a quick viewer may lose the main question between the trains and the space ship
+- Problems with the skill: The kit has no face with different moods, so this episode draws a smile and a shocked mouth over the kit's face
+
 ## 2026-12-30-2: Can you swim in syrup as fast as in water?
 `episodes/swim-in-syrup`, made by Claude Code, Claude Opus
 - Why this question: Almost everybody guesses no, and a real pool full of goo proved the opposite. Newton himself guessed it wrong, which is a new kind of ending for this channel.

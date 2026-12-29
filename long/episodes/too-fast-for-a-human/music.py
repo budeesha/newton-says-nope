@@ -1,0 +1,6 @@
+bed(0,at('legs1')-.6,[AM,F_,DM,EM],104,'drive'); bed(at('legs1'),at('wind1')-.6,[CC,GG,AM,F_],108,'happy'); bed(at('wind1'),end('wind3')+.2,[AM,F_,CC,GG],108,'drive'); bed(at('wind4'),end('wind4')+.2,[F_,CC,AM,GG],74,'still',1.4); bed(at('wind5'),at('jet1')-.6,[AM,F_,CC,GG],108,'drive')
+bed(at('jet1'),at('earth1')-.6,[CC,AM,F_,GG],90); bed(at('earth1'),end('earth2')+.2,[F_,CC,DM,AM],88); bed(at('earth3'),end('earth4')+.2,[F_,CC,AM,GG],74,'still',1.4); bed(at('earth5'),at('gee1')-.6,[CC,F_,AM,GG],106,'happy')
+bed(at('gee1'),at('sled1')-.6,[DM,AM,F_,EM],94); bed(at('sled1'),end('sled4')+.2,[AM,F_,DM,EM],114,'drive',1.05); bed(at('sled5'),at('stop1')-.6,[F_,CC,AM,GG],84)
+bed(at('stop1'),at('moon1')-.6,[AM,CC,DM,F_],92); bed(at('moon1'),end('moon3')+.2,[AM,F_,CC,GG],108,'drive'); bed(at('moon4'),at('push1')-.6,[F_,CC,AM,GG],76,'still',1.4)
+bed(at('push1'),at('light1')-.6,[AM,F_,CC,GG],104,'drive'); bed(at('light1'),end('light2')+.2,[DM,AM,F_,EM],92); bed(at('light3'),at('atom1')-.6,[F_,CC,AM,GG],74,'still',1.4)
+bed(at('atom1'),end('atom2')+.2,[AM,EM,F_,DM],88); bed(at('atom3'),at('last1')-.6,[AM,F_,DM,EM],112,'drive'); bed(at('last1'),T['total'],[AM,F_,CC,GG],106,'happy')
