@@ -13,7 +13,7 @@ add(F,ring([(620,.6),(780,.5)],.8,2.4),at('rail1','1829')-.2,.07); hit(at('rail1
 for i in range(4): add(F,blub(240-30*i,.25),at('rail2','melt')-.3+i*.2,.13)
 wo(at('rail3')-.1,2.2,.1); ding(at('rail3','two')-.1); add(F,ring([(92,.7),(97,.5)],.7,3),at('rail3','snore')-.05,.12); chime(at('rail3','nobody')-.1)
 # wind
-wo(max(at('wind1','roof')-.3,at('wind1')+2),1.,.12); wind(at('wind1','now'),end('wind2'),.028,200,1600); hit(at('wind1','back')-.2,.6); pop(at('wind2','mean')-.1); hit(at('wind2','four')-.1,.55); hit(at('wind2','nine')-.1,.85)
+wo(max(at('wind1','roof')-.3,at('wind1')+1.75),1.,.12); wind(at('wind1','now'),end('wind2'),.028,200,1600); hit(at('wind1','back')-.2,.6); pop(at('wind2','mean')-.1); hit(at('wind2','four')-.1,.55); hit(at('wind2','nine')-.1,.85)
 wind(at('wind3'),end('wind3')+.2,.04,200,1800); ding(at('wind3','hundred')-.15); pop(at('wind3','air')-.1,.14); pop(at('wind3','gravity')-.1,.14)
 add(F,ring([(330,.5),(440,.3)],2.2,1.4),at('wind4','twenty')-.1,.08); wo(at('wind4','fell')-.2,2.4,.12); hit(at('wind4','sound')-.35,1.1); wo(at('wind4','landed')-.3,.8,.06); chime(at('wind4','feet')-.2)
 wind(at('wind5'),at('wind5','wall')-.1,.04,200,1700); add(F,clang(),at('wind5','wall')-.2,.07); chime(at('wind5','gone')-.15)
@@ -45,9 +45,9 @@ chime(at('moon4','answer')-.1); ding(at('moon4','thousand')-.1); ding(at('moon4'
 # the long push
 add(F,motor(end('push1')-at('push1','just'),50),at('push1','just'),.03); chime(at('push1','kitchen')-.35); ding(at('push2','nineteen')-.15); wo(at('push2','past')-.7,1.8,.09); wo(at('push3'),2.,.06); ding(at('push3','two')-.15,2200); add(F,env(band(1.2,500,3000),.1,.2),at('push3','pour')-.15,.035); wo(at('push4'),2.6,.08); hit(at('push4','rules')-.35,.7)
 # light
-wo(at('light1','faster')-.1,1.3,.09); nope(at('light1','nope')-.05); hit(at('light1','albert')-.3,.8); wo(at('light2')+.3,at('light2','never')-at('light2'),.05); add(F,alarm(1.2),at('light2','never')-.1,.02); chime(at('light3','gift')-.2)
+wo(at('light1','faster')-.1,1.3,.09); nope(at('light1','nope')-.05); wo(at('light1','somebody')-.2,.6,.08); wo(at('light2')+.3,at('light2','never')-at('light2'),.05); add(F,alarm(1.2),at('light2','never')-.1,.02); chime(at('light3','gift')-.2)
 for i in range(6): add(F,tap(1.4),at('light3','clock')+i*.5,.05)
-wo(at('light3','1971'),2.2,.06); chime(at('light3','true')-.2); wo(at('light4','reach')-.5,2.6,.06); ding(at('light4','twenty')-.1); beeps(at('light5')+.3,at('light5','thirty')+.5,.09); add(F,ring([(392,.5),(370,.4)],1.4,2.2),at('light5','say')-.1,.1)
+wo(at('light3','1971'),2.2,.06); chime(at('light3','true')-.6); wo(at('light4','reach')-.5,2.6,.06); ding(at('light4','twenty')-.1); beeps(at('light5')+.3,at('light5','thirty')+.5,.09); add(F,ring([(392,.5),(370,.4)],1.4,2.2),at('light5','say')-.1,.1)
 # the atom
 add(F,ring([(196,.6),(185,.5)],1.6,2.2),at('atom1','atom')-.3,.16); pop(at('atom2','cube')-.3); pop(at('atom2','two')-.5,.14); pop(at('atom2','two')-.1,.14); wo(at('atom2','never')-.1,1.2,.05)
 for i in range(26): add(F,tap(1.8+.3*(i%4)),at('atom3','billions')-.1+i*.17,.035)

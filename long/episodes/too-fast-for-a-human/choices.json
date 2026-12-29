@@ -412,7 +412,18 @@
    "Why Speed Can't Kill You (But Stopping Can)"
   ]
  },
- "rounds": [],
+ "rounds": [
+  {
+   "round": 1,
+   "saw": "Looked at own small test pictures before the first run on GitHub: the couch sat on the pole while the voice said equator, titles covered windows and heads, the crumpled car front was hidden, the dial had a wrong red ring",
+   "changed": "New view of the Earth from above the pole, titles and windows moved, bigger folds in the car, dial corrected"
+  },
+  {
+   "round": 2,
+   "saw": "GitHub test, 8:27 long, one word misheard as crumbles. The roof flew off too late, the parachute was cut off, the sled got slower before it reached the water, and the egg scene stood still",
+   "changed": "New timing for the roof, the landing and the water, and a slow camera move with a rocking egg"
+  }
+ ],
  "weak_points": [
   "The part about Einstein is the hardest to follow without sound",
   "Several kinds of facts in one video: a quick viewer may lose the main question between the trains and the space ship"
