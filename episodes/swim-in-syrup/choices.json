@@ -45,7 +45,8 @@
   "not_picked": ["Newton Was Wrong About Swimming in Syrup #shorts"]
  },
  "rounds": [
-  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero swam out of the last picture, the bottle was cut off, arrows touched each other, and the words on the sacks were upside down", "changed": "Slower swimmer, bottle and arrows moved, bigger lanes in the races, words on the sacks turned"}
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero swam out of the last picture, the bottle was cut off, arrows touched each other, and the words on the sacks were upside down", "changed": "Slower swimmer, bottle and arrows moved, bigger lanes in the races, words on the sacks turned"},
+  {"round": 2, "saw": "Real timing: all objects are clear, but the gorilla arms came at the last moment, dark and behind a white star", "changed": "Snake and gorilla come one or two words earlier, lighter fur, shorter star"}
  ],
  "weak_points": [
   "The first test used goo that is only twice as thick as water, much thinner than syrup for pancakes, and a quick viewer may miss this",
