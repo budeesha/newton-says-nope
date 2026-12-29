@@ -65,9 +65,9 @@ function chest(t, k, tear) {
 function scene(t) {
   const s = cur(t), n = s.name, u = cl((t - s.at) / (s.len + .2)), A = (w, k) => at(n, w, k); let cam = C(0, 0, 1), shake = 0, act = () => { }, top = () => { };
   if (n === 'hook') {
-    const k = A('flies') - .1, z = A('no') - .2, e = A('explode') - .3, q = t - k, x = t < k ? -190 : -190 + 700 * (1 - Math.exp(-q * 1.5)), rot = t < k ? 0 : 5.9 * (1 - Math.exp(-q * 1.1)) + .1;
-    cam = cm(cm(C(-60, -20, 1.25), C(270, 0, 1.0), ramp(t, k, k + .8)), C(510, -10, 2.1), ramp(t, e - .3, e + .4)); shake = t > k ? 18 * Math.exp(-q * 2.5) : 0;
-    act = v => { space(v, t); ship(t, t < k ? 0 : ramp(t, k, k + .25)); if (t > k) air(t, k); if (t > e) { const r = 165 + 22 * Math.sin(t * 16); g.save(); g.globalAlpha = .55 + .3 * Math.sin(t * 16); star(x, 0, r * 1.35, '#ff5a40'); star(x, 0, r, '#ffd23c'); g.restore(); } me(x, t < k ? 32 : 0, t, { mood: 'scared', rot: t < k ? 0 : t > e ? (rot - 2 * PI) * .6 : rot, pose: t < k ? 'stand' : 'float' }); };
+    const k = A('flies') - .1, z = A('no') - .2, e = A('explode') - .3, q = t - k, x = t < k ? -190 : -190 + 950 * (1 - Math.exp(-q * 1.5)), rot = t < k ? 0 : 5.9 * (1 - Math.exp(-q * 1.1)) + .1;
+    cam = cm(cm(C(-60, -20, 1.25), C(300, 0, .98), ramp(t, k, k + .8)), C(x, -10, 2.1), ramp(t, e - .3, e + .4)); shake = t > k ? 18 * Math.exp(-q * 2.5) : 0;
+    act = v => { space(v, t); ship(t, t < k ? 0 : ramp(t, k, k + .25)); if (t > k) air(t, k); if (t > e) { const r = 165 + 22 * Math.sin(t * 16); g.save(); g.globalAlpha = .82 + .15 * Math.sin(t * 16); star(x, 0, r * 1.35, '#ff5a40'); star(x, 0, r, '#ffd23c'); g.restore(); } me(x, t < k ? 32 : 0, t, { mood: 'scared', rot: t < k ? 0 : t > e ? (rot - 2 * PI) * .6 : rot, pose: t < k ? 'stand' : 'float' }); };
     top = () => { big('NO SPACESUIT!', 230, 134, t < z ? '#fff' : '#ffd23c', pop(t, -1, e)); big('DO YOU EXPLODE?', 230, 122, '#ff5a40', pop(t, e)); };
   }
   if (n === 'skin') {
@@ -115,7 +115,7 @@ function scene(t) {
   }
   if (n === 'end') {
     const k = A('nope') - .08, w = A('suit') - .35, X = 620; cam = cm(C(X - 40, -10, 1.35), C(X, -10, 1.95), ramp(t, k - .2, w)); shake = t > k ? 12 * Math.exp(-(t - k) * 4) : 0;
-    act = v => { space(v, t); ship(t, 1); if (t > w && t < w + .35) star(X, 0, 330 * cl((t - w) / .12), '#fff'); me(X, 0, t, { mood: t > k ? 'calm' : 'scared', suit: t > w + .08, rot: .06 * Math.sin(t * 2) }); };
+    act = v => { space(v, t, { lift: 200 }); if (t > w && t < w + .35) star(X, 0, 330 * cl((t - w) / .12), '#fff'); me(X, 0, t, { mood: t > k ? 'calm' : 'scared', suit: t > w + .08, rot: .06 * Math.sin(t * 2) }); };
     top = () => { big('DO YOU EXPLODE?', 230, 122, '#fff', pop(t, s.at, k)); big('NOPE!', 240, 210, '#ff5a40', pop(t, k, w)); big('BRING THE SUIT!', 230, 122, '#7ddc7a', pop(t, w)); };
   }
   return { cam, shake, act, top };

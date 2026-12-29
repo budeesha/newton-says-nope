@@ -44,7 +44,8 @@
   "not_picked": ["Do You Explode in Space? #shorts"]
  },
  "rounds": [
-  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the open door and the neck ran into titles, many scenes had only empty stars behind the hero, and the oxygen balls were not clear", "changed": "Door opens less, camera lower, the Earth is seen behind the close scenes, and O2 is written on the balls"}
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the open door and the neck ran into titles, many scenes had only empty stars behind the hero, and the oxygen balls were not clear", "changed": "Door opens less, camera lower, the Earth is seen behind the close scenes, and O2 is written on the balls"},
+  {"round": 2, "saw": "Real timing: every object is clear, but the end of the door still showed beside two titles, and the explosion behind the question was too weak", "changed": "The hero flies further from the ship, no ship in the last scene, stronger explosion"}
  ],
  "weak_points": [
   "Many viewers may already know that people don't explode in space",
