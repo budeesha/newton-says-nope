@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2026-12-30-2: Can you swim in syrup as fast as in water?
+`episodes/swim-in-syrup`, made by Claude Code, Claude Opus
+- Why this question: Almost everybody guesses no, and a real pool full of goo proved the opposite. Newton himself guessed it wrong, which is a new kind of ending for this channel.
+- Not picked: Can you ice skate on glass? (The answer is a simple no, and the reason why ice is slippery is still debated); Can a fan push its own sailboat? (The true answer depends on the shape of the sail and is hard to show in 40 seconds); Can a magnet lift you? (The force is invisible, and the reason needs a long explanation)
+- Opening: You jump into a pool full of syrup. Can you swim as fast as in water? (A funny picture that nobody has seen, and the viewer is in it from the first word.)
+- Answer: Yep, almost. In goo twice as thick as water the times stayed the same, because more drag and more push cancel out. In syrup 500 times thicker, a champion was about 11 percent slower. (sure: high, The student newspaper of the university where it was done and a science article about the published paper agree, and a swimming magazine gives the times of the TV test.)
+- Main place: An indoor pool cut open from the side, filled with syrup, goo or water. Hardest: A swimmer who really does the front crawl, and drag and push as arrows that can be told apart
+- Weak points: The first test used goo that is only twice as thick as water, much thinner than syrup for pancakes, and a quick viewer may miss this; The TV test had one champion and one try, so eleven percent is one result and not a law; Most scenes show a swimmer in a pool, so only the color of the liquid changes
+- Problems with the skill: The kit has no swimming pose, so this episode draws its own swimmer
+
 ## 2026-12-30-1: What if you went into space without a spacesuit?
 `episodes/space-without-suit`, made by Claude Code, Claude Opus
 - Why this question: Movies show people who explode or freeze at once, and both are wrong. The viewer is inside the danger from the first word, like the best three Shorts so far.
