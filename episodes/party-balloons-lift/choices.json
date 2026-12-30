@@ -100,12 +100,18 @@
    "round": 1,
    "saw": "Pictures drawn on this computer with guessed word times: the thousands of balloons made a spiral like a lollipop, the arrow beside the house measured nothing clear, and four bunches touched the titles",
    "changed": "Mixed colors, one arrow on the bunch and an equal one on the house, cameras higher"
+  },
+  {
+   "round": 2,
+   "saw": "Real timing: every object is clear and every number comes on its word. The cow's balloons almost touched the last title",
+   "changed": "The cow rises more slowly"
   }
  ],
  "weak_points": [
   "Six to ten thousand is a wide range, because it depends on your weight and on how full the balloons are",
   "Viewers who have seen the well-known movie about a flying house may already know that it takes thousands",
-  "The hero hangs on strings in most scenes, so the poses look alike"
+  "The hero hangs on strings in most scenes, so the poses look alike",
+  "The bunches show only the balloons at the front: about 40 above the flying house instead of 300, and the first bunch has about 20, which could never lift anybody"
  ],
  "skill_problems": [
   "sfx.py runs inside sound.py, so a short variable name such as n or t breaks the sound. The kit doesn't warn about it",
