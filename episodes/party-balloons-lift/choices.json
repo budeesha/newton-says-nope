@@ -1,0 +1,120 @@
+{
+ "slot": "2026-12-31-2",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "How many party balloons would it take to lift you?",
+  "why": "Every child has held a balloon and wondered about it, and most people guess a hundred. The true number is so big that the bunch is a picture nobody has seen. It also fits New Year's Eve, a day with many balloons.",
+  "not_picked": [
+   [
+    "Why doesn't a cloud fall down?",
+    "Good, but nothing dangerous or funny happens to the viewer"
+   ],
+   [
+    "Can a coin derail a train?",
+    "A viewer could copy it and walk on a track"
+   ],
+   [
+    "Can a hot air balloon fly to space?",
+    "Nothing surprising happens on the way up"
+   ]
+  ]
+ },
+ "hook": {
+  "picked": "You grab a bunch of party balloons, and you float off the ground. Could that really happen?",
+  "why": "The feet leave the ground within three seconds, and the viewer is in it from the first word.",
+  "not_picked": [
+   "How many balloons can lift you? A hundred?"
+  ]
+ },
+ "answer": {
+  "text": "Yep, with about 6,000 to 10,000 party balloons, a bunch as tall as a two-story house. Higher up they swell and pop, and you can't steer.",
+  "sure": "high",
+  "why": "BBC Science Focus says about 10,000 for 70 kilograms, Omni Calculator says 6,000 without the rubber and 9,000 with it for an average American man. The range covers all three."
+ },
+ "claims": [
+  {
+   "scene": "push",
+   "say": "Helium is lighter than air and the air pushes the balloon up",
+   "url": "https://www.mcgill.ca/oss/article/general-science/soaring-helium",
+   "proof": "weighs less than the air it displaces and will therefore be subjected to"
+  },
+  {
+   "scene": "tiny",
+   "say": "One balloon lifts about two nickels",
+   "url": "https://www.omnicalculator.com/insights/science/how-many-helium-balloons-to-lift-you",
+   "proof": "can lift about as much as two US nickels"
+  },
+  {
+   "scene": "count",
+   "say": "About six thousand",
+   "url": "https://www.omnicalculator.com/other/helium-balloons",
+   "proof": "You will need over six thousand balloons to fly"
+  },
+  {
+   "scene": "count",
+   "say": "About ten thousand",
+   "url": "https://www.sciencefocus.com/science/how-many-helium-balloons-would-it-take-to-make-me-float",
+   "proof": "very roughly 10,000 normal balloons"
+  },
+  {
+   "scene": "size",
+   "say": "The bunch is as tall as a two-story house",
+   "calculation": "An 11-inch ball holds 0.0114 cubic meters. 8,000 of them, packed so that 64 percent of the space is balloon, fill 143 cubic meters, a ball about 6.5 meters or 21 feet across"
+  },
+  {
+   "scene": "real",
+   "say": "A TV team lifted a small house with a pilot in 2011",
+   "url": "https://www.guinnessworldrecords.com/world-records/largest-object-lifted-by-helium-balloons",
+   "proof": "frame plus the ballast, rigging and pilot"
+  },
+  {
+   "scene": "real",
+   "say": "With three hundred giant balloons",
+   "url": "https://www.guinnessworldrecords.com/world-records/largest-object-lifted-by-helium-balloons",
+   "proof": "using a cluster of 300 helium-filled balloons"
+  },
+  {
+   "scene": "pops",
+   "say": "Higher up the air is thinner, and in the end balloons burst",
+   "url": "https://indianapublicmedia.org/amomentofscience/high-inflation/",
+   "proof": "As you go higher into the atmosphere, the air becomes thinner"
+  }
+ ],
+ "left_out": [
+  "At what height party balloons pop: the pages give numbers between 5 and 7 miles without a good test",
+  "People who really flew with many balloons: some did it without permission, and some accidents were deadly",
+  "The weight of the strings: it needs even more balloons, but no page gives a number"
+ ],
+ "pictures": {
+  "main_place": "A green backyard with one house, seen from the side, and the sky above it",
+  "hardest_part": "A bunch of thousands of balloons drawn at the right size next to the hero"
+ },
+ "title": {
+  "picked": "How Many Party Balloons Would It Take to Lift You? #shorts",
+  "not_picked": [
+   "Can Party Balloons Lift You Off the Ground? #shorts"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "saw": "Pictures drawn on this computer with guessed word times: the thousands of balloons made a spiral like a lollipop, the arrow beside the house measured nothing clear, and four bunches touched the titles",
+   "changed": "Mixed colors, one arrow on the bunch and an equal one on the house, cameras higher"
+  },
+  {
+   "round": 2,
+   "saw": "Real timing: every object is clear and every number comes on its word. The cow's balloons almost touched the last title",
+   "changed": "The cow rises more slowly"
+  }
+ ],
+ "weak_points": [
+  "Six to ten thousand is a wide range, because it depends on your weight and on how full the balloons are",
+  "Viewers who have seen the well-known movie about a flying house may already know that it takes thousands",
+  "The hero hangs on strings in most scenes, so the poses look alike",
+  "The bunches show only the balloons at the front: about 40 above the flying house instead of 300, and the first bunch has about 20, which could never lift anybody"
+ ],
+ "skill_problems": [
+  "sfx.py runs inside sound.py, so a short variable name such as n or t breaks the sound. The kit doesn't warn about it",
+  "The kit has no pose for a person who hangs from something"
+ ]
+}

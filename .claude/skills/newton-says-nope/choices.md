@@ -13,6 +13,16 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Weak points: The part about Einstein is the hardest to follow without sound; Several kinds of facts in one video: a quick viewer may lose the main question between the trains and the space ship
 - Problems with the skill: The kit has no face with different moods, so this episode draws a smile and a shocked mouth over the kit's face
 
+## 2026-12-31-2: How many party balloons would it take to lift you?
+`episodes/party-balloons-lift`, made by Claude Code, Claude Opus
+- Why this question: Every child has held a balloon and wondered about it, and most people guess a hundred. The true number is so big that the bunch is a picture nobody has seen. It also fits New Year's Eve, a day with many balloons.
+- Not picked: Why doesn't a cloud fall down? (Good, but nothing dangerous or funny happens to the viewer); Can a coin derail a train? (A viewer could copy it and walk on a track); Can a hot air balloon fly to space? (Nothing surprising happens on the way up)
+- Opening: You grab a bunch of party balloons, and you float off the ground. Could that really happen? (The feet leave the ground within three seconds, and the viewer is in it from the first word.)
+- Answer: Yep, with about 6,000 to 10,000 party balloons, a bunch as tall as a two-story house. Higher up they swell and pop, and you can't steer. (sure: high, BBC Science Focus says about 10,000 for 70 kilograms, Omni Calculator says 6,000 without the rubber and 9,000 with it for an average American man. The range covers all three.)
+- Main place: A green backyard with one house, seen from the side, and the sky above it. Hardest: A bunch of thousands of balloons drawn at the right size next to the hero
+- Weak points: Six to ten thousand is a wide range, because it depends on your weight and on how full the balloons are; Viewers who have seen the well-known movie about a flying house may already know that it takes thousands; The hero hangs on strings in most scenes, so the poses look alike; The bunches show only the balloons at the front: about 40 above the flying house instead of 300, and the first bunch has about 20, which could never lift anybody
+- Problems with the skill: sfx.py runs inside sound.py, so a short variable name such as n or t breaks the sound. The kit doesn't warn about it; The kit has no pose for a person who hangs from something
+
 ## 2026-12-31-1: What if the Earth suddenly stopped spinning?
 `episodes/earth-stops-spinning`, made by Claude Code, Claude Opus
 - Why this question: Everybody stands on this ground, and almost nobody knows that it carries them at about a thousand miles an hour. The danger starts with the first word, and the viewer is in it.
