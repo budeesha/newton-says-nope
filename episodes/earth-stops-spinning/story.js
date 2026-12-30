@@ -26,7 +26,7 @@ const onTop = (a, lift = 0) => [Math.sin(a) * (R + lift), R - Math.cos(a) * (R +
 function beach(v, t, o = {}) {
   sky(v, '#4fb4ee', '#fbe6b8'); dot(v.x0 + (v.x1 - v.x0) * .8, v.y0 + (v.y1 - v.y0) * .27, 80 / V.z, '#fff1a8'); for (let i = Math.floor(v.x0 / 620) - 1; i < v.x1 / 620 + 1; i++) { path([[i * 620 - 330, 0], [i * 620, -250 - 120 * rnd(i)], [i * 620 + 360, 0]]); fill('#8cc7b4'); } for (let i = 0; i < 12; i++) cloud(((i * 610 + t * (o.wind ? 1500 : 14)) % 7300) - 2600, -720 - 190 * rnd(i), 1.5 + rnd(i + .3));
   g.fillStyle = INK; g.fillRect(v.x0 - 5, -8, v.x1 - v.x0 + 10, 3000); g.fillStyle = '#f0cd86'; g.fillRect(v.x0 - 5, 2, v.x1 - v.x0 + 10, 3000); g.fillStyle = '#d9ad62'; g.fillRect(v.x0 - 5, 130, v.x1 - v.x0 + 10, 3000); g.fillStyle = '#a97c48'; g.fillRect(v.x0 - 5, 330, v.x1 - v.x0 + 10, 3000); for (let i = Math.floor(v.x0 / 70); i < v.x1 / 70; i++) dot(i * 70 + 40 * rnd(i), 30 + rnd(i + .4) * 480, 6 + 8 * rnd(i + .7), i % 2 ? 'rgba(120,80,40,.4)' : 'rgba(255,245,215,.55)');
-  if (!o.nosea && v.x0 < -560) { g.fillStyle = INK; g.fillRect(v.x0 - 5, -10, -560 - v.x0, 220); path([[v.x0 - 5, 2], [-560, 2], [-760, 200], [v.x0 - 5, 200]]); fill('#2f8fd6'); }
+  if (!o.nosea && v.x0 < -560) { path([[v.x0 - 30, 2], [-560, 2], [-760, 200], [v.x0 - 30, 200]]); g.lineJoin = 'round'; fill('#2f8fd6'); line(INK, 12); }
 }
 function streak(v, t, n, c = 'rgba(255,255,255,.75)', w = 9) { for (let i = 0; i < n; i++) { const L = v.x1 - v.x0 + 900, x = v.x0 - 450 + ((t * (2600 + 900 * rnd(i)) + rnd(i + .2) * L) % L), y = v.y0 + rnd(i + .5) * (Math.min(v.y1, -10) - v.y0); seg([[x, y], [x + 190 + 160 * rnd(i + .8), y]], c, w); } }
 function ground(v) { for (let i = -1; i < 2; i++) seg([[i * 90, 20], [i * 90 + 40, 60]], INK, 7); }
