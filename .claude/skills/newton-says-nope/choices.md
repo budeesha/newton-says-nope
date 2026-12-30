@@ -13,6 +13,16 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Weak points: The part about Einstein is the hardest to follow without sound; Several kinds of facts in one video: a quick viewer may lose the main question between the trains and the space ship
 - Problems with the skill: The kit has no face with different moods, so this episode draws a smile and a shocked mouth over the kit's face
 
+## 2026-12-31-1: What if the Earth suddenly stopped spinning?
+`episodes/earth-stops-spinning`, made by Claude Code, Claude Opus
+- Why this question: Everybody stands on this ground, and almost nobody knows that it carries them at about a thousand miles an hour. The danger starts with the first word, and the viewer is in it.
+- Not picked: Can a coin derail a train? (A viewer could copy it and walk on a track); Does a sinking ship suck you down? (People died in real sinkings, and good pages disagree); Why doesn't a cloud fall down? (Good, but nothing dangerous or funny happens to the viewer)
+- Opening: The Earth suddenly stops spinning. Do you stay where you are? (The planet stops in the first two seconds, and the picture shows the hero sliding off its top.)
+- Answer: Nope. At the equator you, the air and the sea keep going east at about 1,000 miles an hour. You don't reach space, and near the poles you hardly move at all. (sure: high, Astronomy magazine (two articles), the Smithsonian air and space museum and Live Science agree, and it is Newton's first law.)
+- Main place: A tiny round Earth with the hero on top, and a tropical beach town at the equator. Hardest: Showing that the ground stops and everything else goes on: the hero is carried around by the planet first, and slides off when it stops
+- Weak points: Many people have seen another video about this question, so only the pole and the space answer may be new; Everybody would die in this story, and the funny pictures don't say it; At 1,000 miles an hour only the equator is meant. A viewer in the US would move slower, and the video doesn't give that number
+- Problems with the skill: The kit has no face with different moods, so this episode draws its own faces over the kit's face; sfx.py runs inside sound.py, so a short variable name such as n breaks the sound. The kit doesn't warn about it
+
 ## 2026-12-30-2: Can you swim in syrup as fast as in water?
 `episodes/swim-in-syrup`, made by Claude Code, Claude Opus
 - Why this question: Almost everybody guesses no, and a real pool full of goo proved the opposite. Newton himself guessed it wrong, which is a new kind of ending for this channel.
