@@ -112,6 +112,16 @@
    "round": 1,
    "saw": "Pictures drawn on this computer with guessed word times: the hero was cut off in the first picture, hung in front of the palm tree in the wind, and hid behind titles on the wave and in space. The arrow at the North Pole turned the wrong way",
    "changed": "Hero moved into view in all of them, lower wave, arrow turned around, sign away from the bear's paw"
+  },
+  {
+   "round": 2,
+   "saw": "GitHub stopped at the sound: a variable name in sfx.py was already used by the shared sound program",
+   "changed": "Other variable names, and a black corner under the sea removed"
+  },
+  {
+   "round": 3,
+   "saw": "Real timing: every object is clear. The hero passes in front of a palm tree and a house while flying, but stays easy to see",
+   "changed": "Nothing"
   }
  ],
  "weak_points": [
@@ -120,6 +130,7 @@
   "At 1,000 miles an hour only the equator is meant. A viewer in the US would move slower, and the video doesn't give that number"
  ],
  "skill_problems": [
-  "The kit has no face with different moods, so this episode draws its own faces over the kit's face"
+  "The kit has no face with different moods, so this episode draws its own faces over the kit's face",
+  "sfx.py runs inside sound.py, so a short variable name such as n breaks the sound. The kit doesn't warn about it"
  ]
 }
