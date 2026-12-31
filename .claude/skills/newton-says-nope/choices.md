@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2027-01-01-2: What if you tried to fly by flapping your arms?
+`episodes/fly-with-your-arms`, made by Claude Code, Claude Opus
+- Why this question: Every child has tried it. Everybody knows that it fails on Earth, and almost nobody knows that there is a real place where it should work.
+- Not picked: What if you fell into a black hole? (Falling again, and nobody can check what happens inside); How high could you jump on the Moon? (The answer is only a bigger number and has no turn); Can you outrun the sunset? (Close to the video about the Earth that stops spinning)
+- Opening: You strap on big wings, run, and flap your arms like crazy. Do you fly? (A funny picture that moves from the first second, and the viewer has the same wish. It starts on flat grass and not on a cliff, so that nobody copies a jump.)
+- Answer: On Earth nope: arms are far too weak. On Titan yep: weak gravity and air four times denser make it possible, at least on paper. (sure: high, An MIT professor says never on Earth. The physicist behind What If says that people could take off on Titan by flapping wings, and students of the University of Leicester calculated the same for a wingsuit and a fast run.)
+- Main place: A green meadow on Earth against Titan with orange haze, ice mountains and a dark lake of methane. Hardest: Wings that really flap, once from the front for running and once from the side for flying
+- Weak points: Flying on Titan is calculated and never tested. The voice only says could once, and the ending says a clear yep; The falling speed on Titan comes from one hobby page and our own formula; Four scenes in a row have the same orange background
+- Problems with the skill: The kit has no wings and no flying pose, so this episode draws its own
+
 ## 2027-01-01-1: Can you drink through a straw from a rooftop?
 `episodes/straw-from-the-roof`, made by Claude Code, Claude Opus
 - Why this question: Everybody uses a straw and almost everybody thinks that they pull the drink up. A pump that sucks out all the air and still fails is a real surprise, and the answer can be seen in one side view.

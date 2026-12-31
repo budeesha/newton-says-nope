@@ -1,0 +1,135 @@
+{
+ "slot": "2027-01-01-2",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "What if you tried to fly by flapping your arms?",
+  "why": "Every child has tried it. Everybody knows that it fails on Earth, and almost nobody knows that there is a real place where it should work.",
+  "not_picked": [
+   [
+    "What if you fell into a black hole?",
+    "Falling again, and nobody can check what happens inside"
+   ],
+   [
+    "How high could you jump on the Moon?",
+    "The answer is only a bigger number and has no turn"
+   ],
+   [
+    "Can you outrun the sunset?",
+    "Close to the video about the Earth that stops spinning"
+   ]
+  ]
+ },
+ "hook": {
+  "picked": "You strap on big wings, run, and flap your arms like crazy. Do you fly?",
+  "why": "A funny picture that moves from the first second, and the viewer has the same wish. It starts on flat grass and not on a cliff, so that nobody copies a jump.",
+  "not_picked": [
+   "There is one place where you could fly like a bird. Where is it?"
+  ]
+ },
+ "answer": {
+  "text": "On Earth nope: arms are far too weak. On Titan yep: weak gravity and air four times denser make it possible, at least on paper.",
+  "sure": "high",
+  "why": "An MIT professor says never on Earth. The physicist behind What If says that people could take off on Titan by flapping wings, and students of the University of Leicester calculated the same for a wingsuit and a fast run."
+ },
+ "claims": [
+  {
+   "scene": "earth",
+   "say": "Your arms are far too weak",
+   "url": "https://engineering.mit.edu/ask-an-engineer/can-humans-fly-like-birds",
+   "proof": "do not have anywhere near enough muscle mass"
+  },
+  {
+   "scene": "titan",
+   "say": "Titan is the biggest moon of Saturn",
+   "url": "https://www.sciencedaily.com/releases/2014/03/140303084300.htm",
+   "proof": "Titan is Saturn's largest moon"
+  },
+  {
+   "scene": "weigh",
+   "say": "Gravity there is weaker than on our Moon",
+   "url": "https://what-if.xkcd.com/30/",
+   "proof": "lower than that of the Moon"
+  },
+  {
+   "scene": "weigh",
+   "say": "A hundred seventy pounds become twenty-three",
+   "calculation": "Gravity on Titan is 1.35 meters per second squared (Planetary Society), on Earth 9.81. 170 times 1.35 divided by 9.81 is 23.4"
+  },
+  {
+   "scene": "air",
+   "say": "The air is four times denser",
+   "url": "https://openstax.org/books/astronomy-2e/pages/12-3-titan-and-triton",
+   "proof": "surface density of its atmosphere is four times greater than that on Earth"
+  },
+  {
+   "scene": "lift",
+   "say": "You can lift off by flapping wings",
+   "url": "https://what-if.xkcd.com/30/",
+   "proof": "or even take off by flapping artificial wings"
+  },
+  {
+   "scene": "lift",
+   "say": "It could be as easy as walking",
+   "url": "https://what-if.xkcd.com/30/",
+   "proof": "it would probably take no more effort than walking"
+  },
+  {
+   "scene": "cold",
+   "say": "Minus two hundred ninety degrees",
+   "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+   "proof": "290 degrees Fahrenheit"
+  },
+  {
+   "scene": "cold",
+   "say": "You can't breathe the air",
+   "url": "https://eklhad.net/scilit/tv.html",
+   "proof": "There is no oxygen on Titan"
+  },
+  {
+   "scene": "drop",
+   "say": "You would fall at about twenty miles an hour",
+   "url": "https://eklhad.net/scilit/tv.html",
+   "proof": "spread out to maintain a steady 19 mph"
+  },
+  {
+   "scene": "drop",
+   "say": "The same number from our own formula, against 120 on Earth",
+   "calculation": "Falling speed goes with the square root of gravity divided by air density: 120 mph times the square root of 0.138 divided by 4 to 4.4 is 21 to 22 mph"
+  }
+ ],
+ "left_out": [
+  "The size of the wings: the pages give different numbers, from a normal wingsuit with a very fast run to several square meters",
+  "Wings made of feathers would get stiff in this cold",
+  "The heavy suit makes flying harder, but no page gives a number"
+ ],
+ "pictures": {
+  "main_place": "A green meadow on Earth against Titan with orange haze, ice mountains and a dark lake of methane",
+  "hardest_part": "Wings that really flap, once from the front for running and once from the side for flying"
+ },
+ "title": {
+  "picked": "What If You Tried to Fly by Flapping Your Arms? #shorts",
+  "not_picked": [
+   "The Only Moon Where You Could Fly Like a Bird #shorts"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "saw": "Pictures drawn on this computer with guessed word times: the wing tips were cut off, the number for Earth and the Earth air were shown on Titan, and the wings were folded in many flying pictures",
+   "changed": "Cameras farther away, short cuts back to the meadow for the Earth numbers, and faster wings in the middle of a flap"
+  },
+  {
+   "round": 2,
+   "saw": "Real voice: the raised wings covered the arrows for weight and push, and a wing hid the chicken at the end",
+   "changed": "The wings stay lower in that scene, and the chicken stands in front of the hero"
+  }
+ ],
+ "weak_points": [
+  "Flying on Titan is calculated and never tested. The voice only says could once, and the ending says a clear yep",
+  "The falling speed on Titan comes from one hobby page and our own formula",
+  "Four scenes in a row have the same orange background"
+ ],
+ "skill_problems": [
+  "The kit has no wings and no flying pose, so this episode draws its own"
+ ]
+}
