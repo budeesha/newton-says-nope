@@ -1,0 +1,120 @@
+{
+ "slot": "2027-01-01-1",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "Can you drink through a straw from a rooftop?",
+  "why": "Everybody uses a straw and almost everybody thinks that they pull the drink up. A pump that sucks out all the air and still fails is a real surprise, and the answer can be seen in one side view.",
+  "not_picked": [
+   [
+    "Can you outrun an explosion?",
+    "The good numbers depend on the kind of bomb, and that is close to weapons"
+   ],
+   [
+    "Can a magnet lift you?",
+    "The force is invisible, and the reason needs a long explanation"
+   ],
+   [
+    "What if the Moon came closer?",
+    "Another end of the world, right after the Earth that stops"
+   ]
+  ]
+ },
+ "hook": {
+  "picked": "You're on a rooftop, four floors up, with a giant straw. Can you drink the lemonade down on the street?",
+  "why": "The first picture shows the whole question: a roof, a very long straw and a glass far below.",
+  "not_picked": [
+   "How long can a straw be before it stops working?"
+  ]
+ },
+ "answer": {
+  "text": "Nope. The air outside pushes the drink up, and at sea level it can lift it only about 34 feet, even with a perfect pump. The roof is 44 feet up.",
+  "sure": "high",
+  "why": "Scientific American says about 30 feet, a chemistry textbook says 10.3 meters (33.8 feet), and Nerdist calls 34 feet the theoretical maximum."
+ },
+ "claims": [
+  {
+   "scene": "push",
+   "say": "You take air out, and the air outside pushes the drink in",
+   "url": "https://www.scientificamerican.com/article/a-really-long-straw/",
+   "proof": "which allows the atmospheric pressure to push the liquid up the straw"
+  },
+  {
+   "scene": "mouth",
+   "say": "A science host got fourteen feet with his mouth",
+   "url": "https://nerdist.com/article/suck-liquid-through-worlds-longest-straw-34-feet",
+   "proof": "the host is able to draw liquid 14 feet up the straw"
+  },
+  {
+   "scene": "stop",
+   "say": "It stops at about thirty-four feet",
+   "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/11%3A_Gases/11.01%3A_Extra-Long_Straws",
+   "proof": "would be enough to push water to a total height of about 10.3"
+  },
+  {
+   "scene": "why",
+   "say": "A stronger pump changes nothing, because a perfect vacuum is the limit",
+   "url": "https://www.ipm.org/show/amomentofscience/2023-11-21/air-pressure-and-drinking-straws",
+   "proof": "Even if you could suck all the air out of a forty-foot straw"
+  },
+  {
+   "scene": "moon",
+   "say": "With no air around, a straw is useless",
+   "url": "https://www.ipm.org/show/amomentofscience/2023-11-21/air-pressure-and-drinking-straws",
+   "proof": "a straw wouldn't work at all"
+  },
+  {
+   "scene": "tree",
+   "say": "Redwoods are over three hundred feet tall",
+   "url": "https://www.nps.gov/redw/learn/nature/about-the-trees.htm",
+   "proof": "may grow to a height of 367 feet"
+  },
+  {
+   "scene": "tree",
+   "say": "They pull the water from their leaves",
+   "url": "https://www.scientificamerican.com/article/how-do-large-trees-such-a/",
+   "proof": "it exerts a small pull on adjacent water molecules"
+  },
+  {
+   "scene": "hook",
+   "say": "Four floors are higher than the limit",
+   "calculation": "Four floors of about 11 feet are 44 feet, 10 feet more than the limit of about 34"
+  }
+ ],
+ "left_out": [
+  "Water in a perfect vacuum boils at the top and can splash a little higher: true, but too much for a short video",
+  "On the Moon the lemonade itself would boil away in an open glass",
+  "Lemonade is a little heavier than water, so its limit is slightly lower"
+ ],
+ "pictures": {
+  "main_place": "A brick house of four floors with a straw from the roof down to a glass on the street, drawn at true height",
+  "hardest_part": "Showing that air pushes and nobody pulls: air dots, arrows on the drink and a scale with lemonade against air"
+ },
+ "title": {
+  "picked": "Can You Drink Through a Straw From a Rooftop? #shorts",
+  "not_picked": [
+   "Why Straws Stop Working at 34 Feet #shorts"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "saw": "Pictures drawn on this computer with guessed word times: the pump on the roof was behind the title, the redwood twig ended in the air, and the air dots stayed only at the top",
+   "changed": "Cameras higher, a longer twig, air dots all around the glass"
+  },
+  {
+   "round": 2,
+   "saw": "Real voice: every object can be told apart and each number comes on its word. In the wide pictures the hero is small, because the house has its true height",
+   "changed": "Nothing, the true height is the point of these pictures"
+  }
+ ],
+ "weak_points": [
+  "Nothing dangerous happens to the viewer, unlike in the best three Shorts",
+  "The scale with lemonade and air is a comparison, and a quick viewer may think that the air in a glass box is that heavy",
+  "The redwood part is a second idea, and the way that leaves pull is only shown and not explained",
+  "In the three wide pictures the hero is only about 120 pixels tall"
+ ],
+ "skill_problems": [
+  "The kit has no way to draw test pictures on this computer before the voice exists. Guessed word times in build/timing.json work well for a first look",
+  "The kit has no face with different moods, so this episode draws its own face"
+ ]
+}

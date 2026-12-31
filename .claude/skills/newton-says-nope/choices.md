@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2027-01-01-1: Can you drink through a straw from a rooftop?
+`episodes/straw-from-the-roof`, made by Claude Code, Claude Opus
+- Why this question: Everybody uses a straw and almost everybody thinks that they pull the drink up. A pump that sucks out all the air and still fails is a real surprise, and the answer can be seen in one side view.
+- Not picked: Can you outrun an explosion? (The good numbers depend on the kind of bomb, and that is close to weapons); Can a magnet lift you? (The force is invisible, and the reason needs a long explanation); What if the Moon came closer? (Another end of the world, right after the Earth that stops)
+- Opening: You're on a rooftop, four floors up, with a giant straw. Can you drink the lemonade down on the street? (The first picture shows the whole question: a roof, a very long straw and a glass far below.)
+- Answer: Nope. The air outside pushes the drink up, and at sea level it can lift it only about 34 feet, even with a perfect pump. The roof is 44 feet up. (sure: high, Scientific American says about 30 feet, a chemistry textbook says 10.3 meters (33.8 feet), and Nerdist calls 34 feet the theoretical maximum.)
+- Main place: A brick house of four floors with a straw from the roof down to a glass on the street, drawn at true height. Hardest: Showing that air pushes and nobody pulls: air dots, arrows on the drink and a scale with lemonade against air
+- Weak points: Nothing dangerous happens to the viewer, unlike in the best three Shorts; The scale with lemonade and air is a comparison, and a quick viewer may think that the air in a glass box is that heavy; The redwood part is a second idea, and the way that leaves pull is only shown and not explained; In the three wide pictures the hero is only about 120 pixels tall
+- Problems with the skill: The kit has no way to draw test pictures on this computer before the voice exists. Guessed word times in build/timing.json work well for a first look; The kit has no face with different moods, so this episode draws its own face
+
 ## 2026-12-31-long: What speed would kill you?
 `long/episodes/too-fast-for-a-human`, made by Claude Code, Claude Opus
 - Why this question: Almost everybody thinks there is a deadly speed, and Newton's first law says there is none. It is a journey from 3 miles an hour to almost the speed of light, with a new record in every part, and a turn at the end: near light speed there is a red zone after all, for another reason.
