@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2027-01-02-long: What if you shrank to the size of an ant?
+`long/episodes/shrink-to-ant-size`, made by Claude Code, Claude Opus
+- Why this question: Everybody knows it from movies, and everybody fears the shoe or the spider. The true answer is a surprise: a normal warm room. It is a journey with clear stages (one foot, three inches, one inch, an ant, dust, a germ, an atom), and one rule explains all of them. It is not falling and not the end of the world, like the last long videos.
+- Not picked: What if you fell into a black hole? (Falling again, and most of the pictures would be black); How deep can a human dive, meter by meter? (Viewers could copy it, and the snorkel video is close to it); How big can an animal get? (Good, but the viewer is not in danger. It became one part of this video, with the giant)
+- Opening: Your friend built a shrink ray. It works. And right now, it is pointed at you. (Three short sentences, a funny danger, and the viewer is in it from the first word.)
+- Answer: Not the shoe and not the spider. You lose heat so fast that you have hypothermia after about two seconds and are as cold as the room after about a minute. (sure: high, A biologist of the University of Chicago and NBC News give the same numbers for the lost heat, and Haldane explains the same for small animals. The seconds are our own calculation with Newton's law of cooling. They could be off by about a factor of two, but not enough to change the winner.)
+- Main place: A kitchen that grows around you: the floor, under the table, on the table, and then the world of dust and germs. Hardest: To show cold, which nobody can see: orange heat arrows, a body that turns blue, a thermometer and a graph
+- Weak points: The seconds of the cooling are our own calculation. The voice does not say so, only the description does; The answer comes at about half of the video, a little earlier than the skill asks for; The hero stands and shivers in many scenes, with few different poses; A real shrunk person would have more problems, such as breathing, that the video does not mention
+- Problems with the skill: The kit still has no face with different moods, so this episode draws its own mouths; The kit has no command for a first look on this computer with guessed word times. A small script of our own did it in a few seconds
+
 ## 2027-01-01-2: What if you tried to fly by flapping your arms?
 `episodes/fly-with-your-arms`, made by Claude Code, Claude Opus
 - Why this question: Every child has tried it. Everybody knows that it fails on Earth, and almost nobody knows that there is a real place where it should work.

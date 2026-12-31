@@ -1,0 +1,375 @@
+{
+ "slot": "2027-01-02-long",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "What if you shrank to the size of an ant?",
+  "why": "Everybody knows it from movies, and everybody fears the shoe or the spider. The true answer is a surprise: a normal warm room. It is a journey with clear stages (one foot, three inches, one inch, an ant, dust, a germ, an atom), and one rule explains all of them. It is not falling and not the end of the world, like the last long videos.",
+  "not_picked": [
+   [
+    "What if you fell into a black hole?",
+    "Falling again, and most of the pictures would be black"
+   ],
+   [
+    "How deep can a human dive, meter by meter?",
+    "Viewers could copy it, and the snorkel video is close to it"
+   ],
+   [
+    "How big can an animal get?",
+    "Good, but the viewer is not in danger. It became one part of this video, with the giant"
+   ]
+  ]
+ },
+ "hook": {
+  "picked": "Your friend built a shrink ray. It works. And right now, it is pointed at you.",
+  "why": "Three short sentences, a funny danger, and the viewer is in it from the first word.",
+  "not_picked": [
+   "An ant can lift fifty times its own weight. What if you were an ant?",
+   "You wake up, and your bed is as big as a football field."
+  ]
+ },
+ "answer": {
+  "text": "Not the shoe and not the spider. You lose heat so fast that you have hypothermia after about two seconds and are as cold as the room after about a minute.",
+  "sure": "high",
+  "why": "A biologist of the University of Chicago and NBC News give the same numbers for the lost heat, and Haldane explains the same for small animals. The seconds are our own calculation with Newton's law of cooling. They could be off by about a factor of two, but not enough to change the winner."
+ },
+ "claims": [
+  {
+   "scene": "rule2",
+   "say": "Half as tall is one eighth of the weight",
+   "calculation": "A cube of 2 x 2 x 2 small cubes has 8 of them, and one small cube is half as tall"
+  },
+  {
+   "scene": "rule3",
+   "say": "You lose weight faster than you lose skin",
+   "url": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law",
+   "proof": "its volume grows faster than its surface area"
+  },
+  {
+   "scene": "rule4",
+   "say": "Galileo wrote this down in 1638",
+   "url": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law",
+   "proof": "it was first described in 1638 by Galileo Galilei"
+  },
+  {
+   "scene": "foot2",
+   "say": "Smaller animals are stronger for their size",
+   "url": "https://fathom.lib.uchicago.edu/2/21701757/",
+   "proof": "smaller animals are proportionally stronger"
+  },
+  {
+   "scene": "foot2",
+   "say": "Almost six times stronger at one foot",
+   "calculation": "Strength for the weight grows with 1 / height (LaBarbera). 69 inches divided by 12 inches is 5.75"
+  },
+  {
+   "scene": "foot3",
+   "say": "Five friends instead of one",
+   "calculation": "Somebody who can just carry one person of the same size now has 5.75 times the strength for the weight, so 5 people"
+  },
+  {
+   "scene": "foot4",
+   "say": "A jump does not care much about size",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "more nearly independent of its size than proportional to it"
+  },
+  {
+   "scene": "mouse2",
+   "say": "The table is as high as a five story building",
+   "calculation": "A 30 inch table is 10 times a height of 3 inches. 10 x 5.75 feet is 57 feet, about five floors of 11 feet"
+  },
+  {
+   "scene": "mouse4",
+   "say": "A skydiver falls at about 120 miles an hour",
+   "url": "https://fathom.lib.uchicago.edu/2/21701757/",
+   "proof": "it s about 120 mph"
+  },
+  {
+   "scene": "mouse4",
+   "say": "You never go faster than about twenty",
+   "calculation": "Weight equals air drag for a body scaled down 23 times (6 grams) with a drag coefficient of about 1.2: 8.3 meters a second, 19 miles an hour. Haldane says that a mouse survives any fall"
+  },
+  {
+   "scene": "mouse5",
+   "say": "A mouse falls down a deep mine shaft and walks away",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "gets a slight shock and walks away"
+  },
+  {
+   "scene": "mouse6",
+   "say": "Small animals cannot be hurt by a fall",
+   "url": "https://fathom.lib.uchicago.edu/2/21701757/",
+   "proof": "sufficiently small animals cannot be hurt in a fall from any height"
+  },
+  {
+   "scene": "cold3",
+   "say": "At one inch the heat source is about 350,000 times smaller",
+   "url": "https://www.nbcnews.com/science/weird-science/why-are-ant-man-shrink-rays-impossible-n391421",
+   "proof": "would be reduced by a factor of 350,000"
+  },
+  {
+   "scene": "cold3",
+   "say": "The skin is about 5,000 times smaller",
+   "url": "https://www.nbcnews.com/science/weird-science/why-are-ant-man-shrink-rays-impossible-n391421",
+   "proof": "sheds heat, by a factor of 5,000"
+  },
+  {
+   "scene": "cold3",
+   "say": "He has a hard time staying warm",
+   "url": "https://fathom.lib.uchicago.edu/2/21701757/",
+   "proof": "to have a hard time maintaining his body temperature"
+  },
+  {
+   "scene": "cold4",
+   "say": "A mouse eats about a quarter of its weight a day",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "eats about one quarter its own weight of food every day"
+  },
+  {
+   "scene": "cold5",
+   "say": "The lightest mammal on Earth, 1.8 grams (a penny is 2.5 grams)",
+   "url": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+   "proof": "is the smallest known extant mammal by mass"
+  },
+  {
+   "scene": "cold5",
+   "say": "It eats up to twice its weight a day",
+   "url": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+   "proof": "times its own body weight per day"
+  },
+  {
+   "scene": "cold5",
+   "say": "Its heart beats up to 25 times a second",
+   "url": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+   "proof": "25 beats/s"
+  },
+  {
+   "scene": "ant1",
+   "say": "A quarter of an inch, the size of an ant",
+   "calculation": "Ants are 0.03 to 2 inches long (Wikipedia), and many common ones are about a quarter of an inch"
+  },
+  {
+   "scene": "ant3",
+   "say": "The room is at seventy degrees",
+   "calculation": "This is the room that we chose for the calculation: 70 degrees Fahrenheit is a normal room"
+  },
+  {
+   "scene": "ant4",
+   "say": "Ninety five degrees after about two seconds",
+   "calculation": "A person of 80 kg and 1.9 square meters scaled down 276 times: 3.8 milligrams, 0.25 square centimeters. Air and radiation take 37 watts per square meter and degree, so the time constant is 14.5 seconds and 98.6 F falls to 95 F in 1.9 seconds"
+  },
+  {
+   "scene": "ant4",
+   "say": "Below 95 degrees is hypothermia",
+   "url": "https://en.wikipedia.org/wiki/Hypothermia",
+   "proof": "human body core temperature below 35"
+  },
+  {
+   "scene": "ant5",
+   "say": "Newton published his law of cooling in 1701",
+   "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+   "proof": "published his work on cooling anonymously in 1701"
+  },
+  {
+   "scene": "ant5",
+   "say": "The bigger the difference, the faster the heat leaves",
+   "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+   "proof": "directly proportional to the difference in the temperatures"
+  },
+  {
+   "scene": "ant6",
+   "say": "Halfway after ten seconds, room temperature after about a minute",
+   "calculation": "Time constant 14.5 seconds: half of the difference is gone after 14.5 x 0.69 = 10 seconds, and 98 percent after 60 seconds"
+  },
+  {
+   "scene": "ant8",
+   "say": "The sweater is thinner than a hair",
+   "calculation": "A thick sweater of 3 to 5 millimeters divided by 276 is 0.011 to 0.018 millimeters. A hair is about 0.075 millimeters"
+  },
+  {
+   "scene": "water2",
+   "say": "A drop as big as your head sticks to the hand",
+   "url": "https://fathom.lib.uchicago.edu/2/21701757/",
+   "proof": "coated with a drop of water the size of his head"
+  },
+  {
+   "scene": "water3",
+   "say": "About one pound of water comes out of the bath with you",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "this weighs roughly a pound"
+  },
+  {
+   "scene": "water4",
+   "say": "A wet mouse carries its own weight in water",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "A wet mouse has to carry about its own weight of water"
+  },
+  {
+   "scene": "water4",
+   "say": "A wet fly has to lift many times its own weight",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "a wet fly has to lift many times its own weight"
+  },
+  {
+   "scene": "water5",
+   "say": "A raindrop of fifty times its weight, and the mosquito survives",
+   "url": "https://www.npr.org/2012/06/05/154300189/splish-splat-why-raindrops-dont-kill-mosquitoes",
+   "proof": "a raindrop weighing 50 times more than one can hit the insect"
+  },
+  {
+   "scene": "water5",
+   "say": "The drops lose little speed because the mosquito is so light",
+   "url": "https://www.smithsonianmag.com/legacy_blog/how-do-mosquitoes-fly-in-the-rain/",
+   "proof": "drops lose very little momentum when they collide"
+  },
+  {
+   "scene": "water6",
+   "say": "Water striders walk on the surface",
+   "url": "https://en.wikipedia.org/wiki/Surface_tension",
+   "proof": "use surface tension to walk on the surface of a pond"
+  },
+  {
+   "scene": "sense2",
+   "say": "More than thirty thousand waves a second",
+   "calculation": "A normal voice of 120 waves a second times 276 is 33,000, if the voice box shrinks in every direction"
+  },
+  {
+   "scene": "sense2",
+   "say": "People hear up to about twenty thousand",
+   "url": "https://en.wikipedia.org/wiki/Ultrasound",
+   "proof": "approximate upper audible limit of human hearing"
+  },
+  {
+   "scene": "sense3",
+   "say": "A tiny eye cannot make a sharp picture",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "impossible to form a definite image smaller than a wave length of light"
+  },
+  {
+   "scene": "sense4",
+   "say": "A person has 86 billion brain cells",
+   "url": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons",
+   "proof": "brain contains 86 billion neurons"
+  },
+  {
+   "scene": "sense4",
+   "say": "About four thousand cells left, against 250,000 in an ant",
+   "calculation": "86 billion divided by 276 x 276 x 276 is 4,100, if the cells keep their size. The same list gives 250,000 for an ant"
+  },
+  {
+   "scene": "dust2",
+   "say": "The smallest flying insect is about six thousandths of an inch",
+   "url": "https://en.wikipedia.org/wiki/Fairyfly",
+   "proof": "smallest known flying insect, only 0.15 mm"
+  },
+  {
+   "scene": "dust2",
+   "say": "Wings like feathers",
+   "url": "https://en.wikipedia.org/wiki/Fairyfly",
+   "proof": "giving them a hairy or feathery appearance"
+  },
+  {
+   "scene": "dust2",
+   "say": "They almost swim through the air",
+   "url": "https://en.wikipedia.org/wiki/Fairyfly",
+   "proof": "different swimming-like flapping motion in flight"
+  },
+  {
+   "scene": "dust3",
+   "say": "Twenty minutes from the table to the floor",
+   "calculation": "A body of 0.02 millimeters with the density of water falls at 0.64 millimeters a second in still air (Stokes law). 760 millimeters take 1,190 seconds"
+  },
+  {
+   "scene": "germ2",
+   "say": "A germ slides a tenth of an atom",
+   "url": "https://arxiv.org/html/2410.20648",
+   "proof": "a tenth the size of a hydrogen atom"
+  },
+  {
+   "scene": "germ4",
+   "say": "Molecules bump into you from all sides",
+   "url": "https://en.wikipedia.org/wiki/Brownian_motion",
+   "proof": "hit more on one side than another"
+  },
+  {
+   "scene": "germ6",
+   "say": "A hair is about a million atoms wide",
+   "url": "https://en.wikipedia.org/wiki/Atom",
+   "proof": "A human hair is about a million carbon atoms wide"
+  },
+  {
+   "scene": "germ5",
+   "say": "Atoms are smaller than a light wave, and a light microscope cannot show them",
+   "url": "https://en.wikipedia.org/wiki/Atom",
+   "proof": "smaller than the shortest wavelength of visible light"
+  },
+  {
+   "scene": "giant2",
+   "say": "A thousand times the weight at sixty feet",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "their total weight was a thousand times his"
+  },
+  {
+   "scene": "giant3",
+   "say": "Every bone carries ten times the load",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "had to support ten times the weight borne"
+  },
+  {
+   "scene": "giant3",
+   "say": "A thigh bone breaks at about that load",
+   "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm",
+   "proof": "thigh-bone breaks under about ten times the human weight"
+  },
+  {
+   "scene": "real3",
+   "say": "A baby has about three times more skin for its weight",
+   "url": "https://www.chop.edu/pages/warmth-and-temperature-regulation",
+   "proof": "about three times greater than an adult"
+  },
+  {
+   "scene": "real3",
+   "say": "A baby can lose heat up to four times faster",
+   "url": "https://www.chop.edu/pages/warmth-and-temperature-regulation",
+   "proof": "as much as four times more quickly than adults"
+  }
+ ],
+ "left_out": [
+  "How long you could hold your breath: I found no page with a clear number",
+  "That an ant lifts fifty times its weight: the numbers differ a lot between kinds of ants",
+  "How much energy a real shrink ray would need: another topic",
+  "The horse in Haldane's mine shaft: too ugly for this channel"
+ ],
+ "pictures": {
+  "main_place": "A kitchen that grows around you: the floor, under the table, on the table, and then the world of dust and germs",
+  "hardest_part": "To show cold, which nobody can see: orange heat arrows, a body that turns blue, a thermometer and a graph"
+ },
+ "title": {
+  "picked": "What If You Shrank to the Size of an Ant?",
+  "not_picked": [
+   "What Would Kill You First If You Were Ant-Sized?",
+   "Why You Would Freeze in a Warm Room"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "saw": "First look on this computer with guessed word times: titles on top of the building, the bones, the ant and the faces, germs behind the hero, one empty scene",
+   "changed": "Titles and objects moved, the size panel uses short words, the three circles come in earlier"
+  },
+  {
+   "round": 2,
+   "saw": "GitHub test pictures with the real voice, 8:59 long, every word heard: fish behind the captions on the pond, one title touching the size panel",
+   "changed": "Fish smaller and higher, title smaller, and slow movement added in two calm scenes"
+  }
+ ],
+ "weak_points": [
+  "The seconds of the cooling are our own calculation. The voice does not say so, only the description does",
+  "The answer comes at about half of the video, a little earlier than the skill asks for",
+  "The hero stands and shivers in many scenes, with few different poses",
+  "A real shrunk person would have more problems, such as breathing, that the video does not mention"
+ ],
+ "skill_problems": [
+  "The kit still has no face with different moods, so this episode draws its own mouths",
+  "The kit has no command for a first look on this computer with guessed word times. A small script of our own did it in a few seconds"
+ ]
+}

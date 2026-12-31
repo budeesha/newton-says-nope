@@ -1,0 +1,5 @@
+bed(0,at('rule1')-.6,[AM,F_,DM,EM],96,'drive'); bed(at('rule1'),at('foot1')-.6,[CC,AM,F_,GG],88); bed(at('foot1'),at('mouse1')-.6,[CC,GG,AM,F_],112,'happy')
+bed(at('mouse1'),end('mouse4')+.3,[AM,F_,CC,GG],108,'drive'); bed(at('mouse5'),at('cold1')-.6,[CC,F_,CC,GG],104,'happy'); bed(at('cold1'),end('cold3')+.3,[AM,EM,F_,DM],72,'still',1.4); bed(at('cold4'),at('ant1')-.6,[DM,AM,F_,EM],90)
+bed(at('ant1'),end('ant4')+.3,[AM,F_,CC,GG],116,'drive',1.1); bed(at('ant5'),end('ant6')+.3,[AM,EM,DM,AM],74,'still',1.4); bed(at('ant7'),at('water1')-.6,[AM,F_,CC,GG],104,'drive')
+bed(at('water1'),at('sense1')-.6,[F_,CC,DM,GG],92); bed(at('sense1'),at('dust1')-.6,[CC,AM,F_,GG],106,'happy'); bed(at('dust1'),at('germ1')-.6,[F_,CC,AM,GG],72,'still',1.5); bed(at('germ1'),end('germ3')+.3,[DM,AM,F_,EM],94)
+bed(at('germ4'),at('giant1')-.6,[AM,F_,CC,EM],76,'still',1.4); bed(at('giant1'),at('real1')-.6,[CC,GG,AM,F_],110,'happy'); bed(at('real1'),at('last1')-.6,[F_,CC,DM,CC],88); bed(at('last1'),T['total'],[AM,F_,CC,GG],100,'drive')
