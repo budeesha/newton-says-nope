@@ -1,0 +1,62 @@
+{
+ "slot": "2027-01-02-2",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "You float in the middle of a space station and can't reach a wall. Are you stuck forever?",
+  "why": "Few people have thought about it, everybody understands it at once, and the answer is Newton's third law with a funny picture: throw your shoe. The viewer is in trouble from the first word.",
+  "not_picked": [
+   ["What if you ate a spoonful of a neutron star?", "Only very big numbers, and nothing that the viewer can picture"],
+   ["What if you fell into a black hole?", "Falling again, and nobody can check what happens inside"],
+   ["Can you heat coffee by yelling at it?", "The coffee cools faster than you can yell, so the big number has no clear answer"]
+  ]
+ },
+ "hook": {
+  "picked": "You float in the middle of a space station. You can't reach a wall. Are you stuck forever?",
+  "why": "Three short sentences and one simple problem that the first picture shows completely.",
+  "not_picked": ["Every astronaut needs to know this trick with a shoe."]
+ },
+ "answer": {
+  "text": "Nope. Throw a shoe and you drift the other way until you touch the wall, or wait until the air from the fans carries you to a vent.",
+  "sure": "high",
+  "why": "An astronaut answered this question himself and says the air pulls you to an inlet, the Smithsonian air and space museum says a thrown ball pushes you back, and it is Newton's third law."
+ },
+ "claims": [
+  {"scene": "real", "say": "An astronaut says that it can really happen", "url": "https://huffingtonpost.co.uk/amp/entry/space-station-stuck-chris-hadfield_n_4389898", "proof": "you can get stuck floating in the center of Node 1"},
+  {"scene": "real", "say": "In the widest room", "url": "https://www.zmescience.com/space/chris-hadfield-questions-05122013", "proof": "where open space is biggest due to hatches on all sides"},
+  {"scene": "real", "say": "The picture says 15 feet", "url": "https://en.wikipedia.org/wiki/Unity_(ISS_module)", "proof": "(15.0 ft) in diameter"},
+  {"scene": "swim", "say": "Air is about eight hundred times thinner than water", "url": "https://blog.myswimpro.com/2023/01/23/is-water-really-800-times-more-dense-than-air-we-did-the-math/", "proof": "more dense than air"},
+  {"scene": "swim", "say": "Swimming in air hardly works", "url": "https://xmaslectures.imanastronaut.uk/question/since-there-no-gravity-in-space-would-the-people-in-space-would-be-swimming-in-air/", "proof": "but it would be a lot harder than swimming in water"},
+  {"scene": "rule", "say": "You throw something one way and go the other way", "url": "https://howthingsfly.si.edu/ask-an-explainer/why-it-hard-move-space", "proof": "Throw a ball forward, and you fly back"},
+  {"scene": "shoe", "say": "Throwing your clothes or a shoe sets you free", "url": "https://www.upworthy.com/astronaut-unlocks-a-new-phobia-with-a-demonstration-of-being-stuck-in-mid-air-on-the-iss/", "proof": "create a force that would propel you backward"},
+  {"scene": "drift", "say": "You drift at about two inches a second", "calculation": "Momentum: a shoe of 1 pound thrown at 20 miles an hour by a person of 170 pounds gives 20 / 170 = 0.12 miles an hour, which is 2.1 inches a second"},
+  {"scene": "drift", "say": "Half a minute later you touch the wall", "calculation": "From the middle of a 15 foot room the wall is 7.5 feet away. With about 2.5 feet of arm, 5 feet or 60 inches are left. 60 inches at 2 inches a second is 30 seconds"},
+  {"scene": "fan", "say": "The fans make a small breeze that carries you to a vent", "url": "https://huffingtonpost.co.uk/amp/entry/space-station-stuck-chris-hadfield_n_4389898", "proof": "Wait long enough, you'll get pulled to an air inlet"},
+  {"scene": "breath", "say": "Without moving air, your breath could form a bubble around your head", "url": "https://asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp", "proof": "could form a bubble around their head"}
+ ],
+ "left_out": [
+  "A throw over the shoulder also makes you spin. True, but no page gives a number",
+  "Blowing hard also moves you, only much slower",
+  "How you got into the middle without moving: somebody has to put you there and let go very carefully"
+ ],
+ "pictures": {
+  "main_place": "The widest room of a space station, cut open, with space and the Earth around it",
+  "hardest_part": "A hero who floats and doesn't stand, and air that nobody can see: dots in water against dots in air, and blue streaks for the breeze"
+ },
+ "title": {
+  "picked": "Stuck Floating in a Space Station. Can You Get Out? #shorts",
+  "not_picked": ["The Shoe Trick That Saves You in Space #shorts", "Can You Swim Through the Air in Space? #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero stood straight like on a floor, the round window touched his head at the wall, the solar panels hung in space without a mast, an arm hid the face while waiting, and arrows crossed Newton's legs", "changed": "Tilted body, higher window, longer masts, folded arms, lower arrows, and a straight sleeper in the bag"}
+ ],
+ "weak_points": [
+  "Seven of nine scenes are in the same white room",
+  "The two inches a second and the half minute are our own calculation. Only the description says so",
+  "Nobody gets hurt and nothing big happens, so it is less dramatic than a fall or a T-rex",
+  "The bubble of breath is a second idea and has little to do with being stuck"
+ ],
+ "skill_problems": [
+  "The kit has no floating person with free arms and legs, so this episode draws its own",
+  "The speech check marks a word with a hyphen, such as T-rex, as unheard although it was heard correctly. This happened in the other video of this day"
+ ]
+}
