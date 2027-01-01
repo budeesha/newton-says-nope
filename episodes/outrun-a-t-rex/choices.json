@@ -1,0 +1,60 @@
+{
+ "slot": "2027-01-02-1",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "Can you outrun a T-rex?",
+  "why": "Everybody knows the movie chase, and the viewer is in the danger from the first word. The reason is real physics: bones get too weak when an animal gets very big.",
+  "not_picked": [
+   ["What if you fell into a black hole?", "Falling again, and nobody can check what happens inside"],
+   ["Would you sink in lava?", "The answer is the same as for quicksand: you float"],
+   ["Can you swim in a pool on the Moon?", "Close to running on water and swimming in syrup"]
+  ]
+ },
+ "hook": {
+  "picked": "A hungry T-rex is right behind you. Can you outrun it?",
+  "why": "Danger in the first second, everybody knows the animal, and the chase moves all the time.",
+  "not_picked": ["The most famous chase in the movies is wrong. Here is why."]
+ },
+ "answer": {
+  "text": "In a short sprint maybe, in a long chase nope. A T-rex reached about 12 to 17 miles an hour, and its bones would break if it ran faster. You get tired first.",
+  "sure": "medium",
+  "why": "National Geographic and Popular Science report the same model with 12 miles an hour and a second one with almost 17. Other models give up to 25, so the voice says about, might and maybe."
+ },
+ "claims": [
+  {"scene": "movie", "say": "The real one couldn't keep up with a car", "url": "https://www.nationalgeographic.com/news/2017/07/tyrannosaur-trex-running-speed/", "proof": "No way T. rex could have chased down that Jeep"},
+  {"scene": "heavy", "say": "It weighed about seven tons", "url": "https://www.nationalgeographic.com/news/2017/07/tyrannosaur-trex-running-speed/", "proof": "around seven tons"},
+  {"scene": "rule", "say": "Weight grows much faster than size when an animal is scaled up", "url": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law", "proof": "while its mass would increase by the cube of the scaling factor"},
+  {"scene": "rule", "say": "Twice as tall is eight times heavier, with bones four times stronger", "calculation": "Weight goes with the size cubed: 2 x 2 x 2 = 8. The strength of a bone goes with the area of its cut, the size squared: 2 x 2 = 4. This is for the same shape"},
+  {"scene": "bones", "say": "At movie speed its leg bones would shatter", "url": "https://www.nationalgeographic.com/news/2017/07/tyrannosaur-trex-running-speed/", "proof": "Any faster, and its bones would have shattered"},
+  {"scene": "speed", "say": "Top speed about twelve miles an hour", "url": "https://www.popsci.com/you-might-be-able-to-outrun-t-rex-but-only-in-sprint", "proof": "probably tops out around 12.4 mph"},
+  {"scene": "speed", "say": "Or seventeen in another model", "url": "https://www.popsci.com/you-might-be-able-to-outrun-t-rex-but-only-in-sprint", "proof": "slightly higher max speed of around 16.8 mph"},
+  {"scene": "you", "say": "You might sprint that fast", "url": "https://uk.news.yahoo.com/jurassic-park-wrong-outrun-t-070609676.html", "proof": "an attainable sprinting speed for a human being"},
+  {"scene": "tired", "say": "At nine miles an hour it catches you", "url": "https://www.popsci.com/you-might-be-able-to-outrun-t-rex-but-only-in-sprint", "proof": "just over 9 mph, which would make you T. rex food"},
+  {"scene": "young", "say": "A younger, smaller T-rex was probably faster", "url": "https://www.popsci.com/you-might-be-able-to-outrun-t-rex-but-only-in-sprint", "proof": "a younger T. rex could probably go even faster"}
+ ],
+ "left_out": [
+  "A number for the young T-rex: some of these fossils are now seen as another kind of dinosaur",
+  "How long a T-rex could keep going: nobody knows, the page only says if it decided to keep up the chase",
+  "Older estimates of up to 45 miles an hour"
+ ],
+ "pictures": {
+  "main_place": "A warm plain with ferns, conifers and a volcano, with a T-rex at its true size behind the hero",
+  "hardest_part": "A T-rex that really walks and bites, and a see-through leg with bones that break in a computer model"
+ },
+ "title": {
+  "picked": "Can You Outrun a T-Rex? #shorts",
+  "not_picked": ["Why a T-Rex Couldn't Run #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: strong green trees hid the hero and the T-rex, the big T-rex was cut off in the size picture, the speed sign covered its nose, and stars hid the broken bones", "changed": "Pale trees in the background, a smaller size picture, the T-rex stops before the sign, short stars, and bigger weights and bones"}
+ ],
+ "weak_points": [
+  "The answer is a maybe and a nope, not one clear word",
+  "Five scenes show the same chase from the same side",
+  "The long chase needs a T-rex that doesn't get tired, and nobody knows if that is true",
+  "The rule about size is the hardest part to follow for a quick viewer"
+ ],
+ "skill_problems": [
+  "The kit has no face with different moods and no fast upright run, so this episode draws a face and speeds up the walk"
+ ]
+}
