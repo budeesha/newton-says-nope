@@ -46,7 +46,8 @@
   "not_picked": ["Why a T-Rex Couldn't Run #shorts"]
  },
  "rounds": [
-  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: strong green trees hid the hero and the T-rex, the big T-rex was cut off in the size picture, the speed sign covered its nose, and stars hid the broken bones", "changed": "Pale trees in the background, a smaller size picture, the T-rex stops before the sign, short stars, and bigger weights and bones"}
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: strong green trees hid the hero and the T-rex, the big T-rex was cut off in the size picture, the speed sign covered its nose, and stars hid the broken bones", "changed": "Pale trees in the background, a smaller size picture, the T-rex stops before the sign, short stars, and bigger weights and bones"},
+  {"round": 2, "saw": "Real voice, 43 seconds: every object is clear and every title comes on its word. The hero is about 250 pixels tall in the chase, but smaller beside the scale and the young T-rex", "changed": "Nothing. The speech check did not recognize the name T-rex, which it splits into two words"}
  ],
  "weak_points": [
   "The answer is a maybe and a nope, not one clear word",
