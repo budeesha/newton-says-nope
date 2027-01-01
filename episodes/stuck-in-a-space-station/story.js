@@ -81,7 +81,7 @@ function scene(t) {
   }
   if (n === 'fan') {
     const w = A('wait') - .1, f = A('fans') - .15, e = A('vent') - .2, q = ramp(t, f, e + .3), x = mix(-130, 205, q); cam = cm(C(-20, 0, 1.1), C(70, 0, 1.22), ramp(t, f, e)); act = v => { room(v, t); fan(R - 48, -72, 78, t * 9); if (t > f) for (let i = 0; i < 26; i++) { const a = (t * .42 + rnd(i)) % 1, X = mix(-R + 10, R - 60, a), Y = mix(-380 + 760 * rnd(i + .4), -72, a * a * a); if (Math.abs(X - x) > 0) { seg([[X - 46, Y - (Y + 72) * .0], [X, Y]], '#3f9fe8', 10); dot(X, Y, 10, '#3f9fe8'); } }
-      body(x, 10 + 6 * Math.sin(t * 1.5), t, { sock: 1, rot: .1 * Math.sin(t * .9), mood: t > e ? 'happy' : 'flat', h1: t < f ? [66, -34] : undefined, h2: t > e - .2 ? [116, -80] : t < f ? [-44, -26] : undefined, b2: t < f ? 1 : -1, b1: 1, f1: [-30, 156], f2: [24, 158] }); };
+      body(x, 10 + 6 * Math.sin(t * 1.5), t, { sock: 1, rot: mix(.32 * Math.sin(t * 1.1 + .6), .08, q), mood: t > e ? 'happy' : 'flat', h1: t < f ? [66, -34] : undefined, h2: t > e - .2 ? [116, -80] : t < f ? [-44, -26] : undefined, b2: t < f ? 1 : -1, b1: 1, f1: [-30, 156], f2: [24, 158] }); };
     top = () => { big('NO SHOE?', 230, 160, '#ffd23c', pop(t, s.at + .05, w)); big('JUST WAIT', 230, 160, '#fff', pop(t, w, f)); big('A SMALL BREEZE', 230, 122, '#8fe3ff', pop(t, f, e)); big('FREE RIDE!', 230, 160, '#7ddc7a', pop(t, e)); };
   }
   if (n === 'breath') {

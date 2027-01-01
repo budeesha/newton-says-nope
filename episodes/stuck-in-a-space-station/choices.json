@@ -47,7 +47,8 @@
   "not_picked": ["The Shoe Trick That Saves You in Space #shorts", "Can You Swim Through the Air in Space? #shorts"]
  },
  "rounds": [
-  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero stood straight like on a floor, the round window touched his head at the wall, the solar panels hung in space without a mast, an arm hid the face while waiting, and arrows crossed Newton's legs", "changed": "Tilted body, higher window, longer masts, folded arms, lower arrows, and a straight sleeper in the bag"}
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero stood straight like on a floor, the round window touched his head at the wall, the solar panels hung in space without a mast, an arm hid the face while waiting, and arrows crossed Newton's legs", "changed": "Tilted body, higher window, longer masts, folded arms, lower arrows, and a straight sleeper in the bag"},
+  {"round": 2, "saw": "Real voice, 41 seconds: every word was recognized, and every title and throw comes on its word. While waiting for the breeze the hero still looked like standing on a floor", "changed": "He tilts slowly from side to side while he waits"}
  ],
  "weak_points": [
   "Seven of nine scenes are in the same white room",
