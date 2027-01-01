@@ -13,6 +13,16 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Weak points: The seconds of the cooling are our own calculation. The voice does not say so, only the description does; The answer comes at about half of the video, a little earlier than the skill asks for; The hero stands and shivers in many scenes, with few different poses; A real shrunk person would have more problems, such as breathing, that the video does not mention
 - Problems with the skill: The kit still has no face with different moods, so this episode draws its own mouths; The kit has no command for a first look on this computer with guessed word times. A small script of our own did it in a few seconds
 
+## 2027-01-02-2: You float in the middle of a space station and can't reach a wall. Are you stuck forever?
+`episodes/stuck-in-a-space-station`, made by Claude Code, Claude Opus
+- Why this question: Few people have thought about it, everybody understands it at once, and the answer is Newton's third law with a funny picture: throw your shoe. The viewer is in trouble from the first word.
+- Not picked: What if you ate a spoonful of a neutron star? (Only very big numbers, and nothing that the viewer can picture); What if you fell into a black hole? (Falling again, and nobody can check what happens inside); Can you heat coffee by yelling at it? (The coffee cools faster than you can yell, so the big number has no clear answer)
+- Opening: You float in the middle of a space station. You can't reach a wall. Are you stuck forever? (Three short sentences and one simple problem that the first picture shows completely.)
+- Answer: Nope. Throw a shoe and you drift the other way until you touch the wall, or wait until the air from the fans carries you to a vent. (sure: high, An astronaut answered this question himself and says the air pulls you to an inlet, the Smithsonian air and space museum says a thrown ball pushes you back, and it is Newton's third law.)
+- Main place: The widest room of a space station, cut open, with space and the Earth around it. Hardest: A hero who floats and doesn't stand, and air that nobody can see: dots in water against dots in air, and blue streaks for the breeze
+- Weak points: Seven of nine scenes are in the same white room; The two inches a second and the half minute are our own calculation. Only the description says so; Nobody gets hurt and nothing big happens, so it is less dramatic than a fall or a T-rex; The bubble of breath is a second idea and has little to do with being stuck
+- Problems with the skill: The kit has no floating person with free arms and legs, so this episode draws its own; The speech check marks a word with a hyphen, such as T-rex, as unheard although it was heard correctly. This happened in the other video of this day
+
 ## 2027-01-02-1: Can you outrun a T-rex?
 `episodes/outrun-a-t-rex`, made by Claude Code, Claude Opus
 - Why this question: Everybody knows the movie chase, and the viewer is in the danger from the first word. The reason is real physics: bones get too weak when an animal gets very big.
