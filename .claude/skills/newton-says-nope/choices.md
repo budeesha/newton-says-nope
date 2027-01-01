@@ -13,6 +13,16 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Weak points: The seconds of the cooling are our own calculation. The voice does not say so, only the description does; The answer comes at about half of the video, a little earlier than the skill asks for; The hero stands and shivers in many scenes, with few different poses; A real shrunk person would have more problems, such as breathing, that the video does not mention
 - Problems with the skill: The kit still has no face with different moods, so this episode draws its own mouths; The kit has no command for a first look on this computer with guessed word times. A small script of our own did it in a few seconds
 
+## 2027-01-02-1: Can you outrun a T-rex?
+`episodes/outrun-a-t-rex`, made by Claude Code, Claude Opus
+- Why this question: Everybody knows the movie chase, and the viewer is in the danger from the first word. The reason is real physics: bones get too weak when an animal gets very big.
+- Not picked: What if you fell into a black hole? (Falling again, and nobody can check what happens inside); Would you sink in lava? (The answer is the same as for quicksand: you float); Can you swim in a pool on the Moon? (Close to running on water and swimming in syrup)
+- Opening: A hungry T-rex is right behind you. Can you outrun it? (Danger in the first second, everybody knows the animal, and the chase moves all the time.)
+- Answer: In a short sprint maybe, in a long chase nope. A T-rex reached about 12 to 17 miles an hour, and its bones would break if it ran faster. You get tired first. (sure: medium, National Geographic and Popular Science report the same model with 12 miles an hour and a second one with almost 17. Other models give up to 25, so the voice says about, might and maybe.)
+- Main place: A warm plain with ferns, conifers and a volcano, with a T-rex at its true size behind the hero. Hardest: A T-rex that really walks and bites, and a see-through leg with bones that break in a computer model
+- Weak points: The answer is a maybe and a nope, not one clear word; Five scenes show the same chase from the same side; The long chase needs a T-rex that doesn't get tired, and nobody knows if that is true; The rule about size is the hardest part to follow for a quick viewer
+- Problems with the skill: The kit has no face with different moods and no fast upright run, so this episode draws a face and speeds up the walk
+
 ## 2027-01-01-2: What if you tried to fly by flapping your arms?
 `episodes/fly-with-your-arms`, made by Claude Code, Claude Opus
 - Why this question: Every child has tried it. Everybody knows that it fails on Earth, and almost nobody knows that there is a real place where it should work.
