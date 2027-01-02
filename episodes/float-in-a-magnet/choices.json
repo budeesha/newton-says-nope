@@ -1,0 +1,64 @@
+{
+ "slot": "2027-01-03-1",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "Can a giant magnet make you float?",
+  "why": "Everybody knows that magnets pull iron, and almost nobody knows that they push water, and so people, away. A real frog floated, which is a funny picture and a true proof. The viewer is inside the machine from the first word.",
+  "not_picked": [
+   ["Could an airplane toilet suck you in?", "Close to the plane door video: air pressure on a hole again"],
+   ["What if all friction disappeared?", "Funny, but I found no clear number and it has many small answers instead of one"],
+   ["What if you fell into a black hole?", "Falling again, and nobody can check what happens inside"]
+  ]
+ },
+ "hook": {
+  "picked": "You climb into a giant magnet. Could it make you float?",
+  "why": "Two short sentences, the viewer is in the machine, and the picture shows the rise before the answer.",
+  "not_picked": ["Scientists once made a frog fly. Are you next?"]
+ },
+ "answer": {
+  "text": "Yep, on paper. A magnet pushes the water in you away, and a frog really floated. For a person it would need a huge magnet and about a billion watts, and nobody has built one.",
+  "sure": "high",
+  "why": "The scientist who floated the frog wrote that a person can be lifted in principle and gave the power, and students of the University of Leicester calculated it independently. They disagree on the strength (almost 40 or 70 tesla), so the voice gives no strength for a person."
+ },
+ "claims": [
+  {"scene": "water", "say": "You are mostly water", "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body", "proof": "Up to 60% of the human adult body is water"},
+  {"scene": "water", "say": "Magnets push water away", "url": "https://en.wikipedia.org/wiki/Diamagnetism", "proof": "the field of the magnet significantly repels the water"},
+  {"scene": "fridge", "say": "With a fridge magnet you don't notice it", "url": "https://en.wikipedia.org/wiki/Diamagnetism", "proof": "its effects are not observable in everyday life"},
+  {"scene": "frog", "say": "The magnet was 16 tesla", "url": "https://en.wikipedia.org/wiki/Diamagnetism", "proof": "in a magnetic field of about 16 teslas"},
+  {"scene": "frog", "say": "Over a thousand times stronger than a fridge magnet", "calculation": "A strong refrigerator magnet has 100 gauss or 0.01 tesla according to the MagLab page. 16 divided by 0.01 is 1,600"},
+  {"scene": "float", "say": "The frog floated and was fine", "url": "https://www.dailymaverick.co.za/article/2022-08-08-levitating-frogs-and-the-power-of-play", "proof": "with no ill effect on the creature"},
+  {"scene": "gap", "say": "The hole was barely wider than an inch", "url": "https://en.wikipedia.org/wiki/Diamagnetism", "proof": "(1.26 in) diameter vertical bore"},
+  {"scene": "huge", "say": "A person needs about a billion watts", "url": "https://www.physics.umd.edu/grt/taj/411c/EveryonesMagnetism.pdf", "proof": "almost 40 T and about one GW of continuous power consumption"},
+  {"scene": "huge", "say": "As much as a nuclear power plant makes", "url": "https://www.energy.gov/ne/articles/infographic-how-much-power-does-nuclear-reactor-produce", "proof": "A typical nuclear reactor produces 1 gigawatt of power"},
+  {"scene": "keys", "say": "Metal things fly into a strong magnet", "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks", "proof": "if those objects become projectiles"},
+  {"scene": "offer", "say": "A man offered a million pounds to float in front of a crowd", "url": "https://www.npr.org/transcripts/130353581", "proof": "a million of pounds if we could levitate him in front"},
+  {"scene": "end", "say": "On paper it works", "url": "https://physicstoday.aip.org/features/everyones-magnetism", "proof": "In principle, even a child can be levitated by a magnet"}
+ ],
+ "left_out": [
+  "The strength of the magnet for a person: one page says almost 40 tesla, another one 70",
+  "That the man with the million was the leader of a religious group: it is not needed and could hurt somebody",
+  "What such a strong magnet would do to a person: nobody has tested it"
+ ],
+ "pictures": {
+  "main_place": "A giant magnet cut open in a lab, with copper coils on both sides and you in the hole",
+  "hardest_part": "A push that nobody can see: blue running lines, yellow arrows, and a body that turns into water"
+ },
+ "title": {
+  "picked": "Can a Giant Magnet Make You Float? #shorts",
+  "not_picked": ["Scientists Made a Frog Float. Are You Next? #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the arrows under the frog were black blobs, old pictures showed behind the small magnet, and the arrows for the hole lay on the title", "changed": "Arrows drawn on the screen, a full background, and the camera farther away from the small magnet"}
+ ],
+ "weak_points": [
+  "The billion watts come from one article of the frog scientist in a PDF, and nobody has built the magnet to test it",
+  "The hero floats in the same pose in several scenes",
+  "The man with the million pounds is a second idea and not needed for the answer",
+  "The answer is yep only on paper, which a quick viewer may take for a real machine"
+ ],
+ "skill_problems": [
+  "The kit's arrow has a dark edge of a fixed size, so it turns into a black blob when the camera is very close",
+  "The kit still has no floating person and no faces, so this episode copies them from stuck-in-a-space-station",
+  "facts.py can't read a PDF, and the best page for the power is one"
+ ]
+}
