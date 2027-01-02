@@ -48,7 +48,8 @@
   "not_picked": ["Scientists Made a Frog Float. Are You Next? #shorts"]
  },
  "rounds": [
-  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the arrows under the frog were black blobs, old pictures showed behind the small magnet, and the arrows for the hole lay on the title", "changed": "Arrows drawn on the screen, a full background, and the camera farther away from the small magnet"}
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the arrows under the frog were black blobs, old pictures showed behind the small magnet, and the arrows for the hole lay on the title", "changed": "Arrows drawn on the screen, a full background, and the camera farther away from the small magnet"},
+  {"round": 2, "saw": "Real voice, 40 seconds: every word was recognized and every title comes on its word. The little flashes above the lab magnet touched the title", "changed": "Camera a little higher in the frog scene, so that the flashes stay under the title"}
  ],
  "weak_points": [
   "The billion watts come from one article of the frog scientist in a PDF, and nobody has built the magnet to test it",

@@ -70,7 +70,7 @@ function scene(t) {
     top = () => { big('FRIDGE MAGNET', 230, 130, '#fff', pop(t, s.at + .05, w)); big('WAY TOO WEAK', 230, 138, '#ff5a40', pop(t, w)); };
   }
   if (n === 'frog' || n === 'float') {
-    const k = at('frog', 'thousand') - .15, p = at('frog', 'put') - .1, f = at('float', 'floated') - .12, drop = ramp(t, p, f); cam = t < p ? cm(C(0, -430, 1.02), C(20, -380, 1.15), cl((t - at('frog')) / (p - at('frog')))) : cm(C(0, -18, 15), C(0, 0, 17.5), cl((t - p) / 3.2));
+    const k = at('frog', 'thousand') - .15, p = at('frog', 'put') - .1, f = at('float', 'floated') - .12, drop = ramp(t, p, f); cam = t < p ? cm(C(0, -430, 1.02), C(20, -440, 1.12), cl((t - at('frog')) / (p - at('frog')))) : cm(C(0, -18, 15), C(0, 0, 17.5), cl((t - p) / 3.2));
     act = v => { if (t < p) { lab(v, t); g.save(); g.translate(-120, -420); g.scale(.8, .8); small({ y0: -999, y1: 999 }, t); g.restore(); box(-400, -14, 560, 20, 4, INK); for (const d of [-1, 1]) seg([[-120 + d * 180, -25], [-120 + d * 180, -6]], INK, 30);
         me(300, 2, t, { dir: -1, mood: 'happy', s: 1.15, look: { coat: '#f2f5f7', pants: '#4a5a66', hair: '#8a6a3a', i: 4 }, h2: [90, -240], hold: h => frog(h[0] + 4, h[1] - 32, t, .42) }); for (let i = 0; i < 4; i++) bolt(-320 + i * 130, -900 - 20 * Math.sin(t * 9 + i * 2), .9); }
       else { small(v, t); const y = mix(-62, 2, drop) + (t > f ? 1.3 * Math.sin((t - f) * 3) : 0); frog(1.2 * Math.sin(t * 1.3), y, t, .085, t > f ? .3 * Math.sin((t - f) * 1.9) : -.1); } };
