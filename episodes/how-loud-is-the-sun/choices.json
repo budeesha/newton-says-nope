@@ -1,0 +1,62 @@
+{
+ "slot": "2027-01-03-2",
+ "made_by": "Claude Code, Claude Opus",
+ "question": {
+  "picked": "How loud would the Sun be if space were full of air?",
+  "why": "Everybody knows that the Sun is hot and bright, and almost nobody has wondered if it is loud. The answer is one clear number, and the slow sound gives a second surprise: you would hear the Sun for years after it went out.",
+  "not_picked": [
+   ["Is there sound in space?", "Very well known. Here it is only one step on the way to a bigger surprise"],
+   ["What if the Moon came closer?", "Another end of the world, like the Earth that stops and the Sun that goes out"],
+   ["What if all friction disappeared?", "I found no clear number, and it has many small answers instead of one"]
+  ]
+ },
+ "hook": {
+  "picked": "Space fills with air, and now you can hear the Sun. How loud is it?",
+  "why": "A strange change in the first second, and then the Sun shouts at the viewer.",
+  "not_picked": ["The Sun is screaming at you right now. Why can't you hear it?"]
+ },
+ "answer": {
+  "text": "About 100 decibels on Earth, close to a rock concert, all day long. It is silent only because space is almost empty.",
+  "sure": "medium",
+  "why": "It is the estimate of one solar scientist, told by two magazines. I checked it: 100 to 300 watts a square meter at the Sun, spread over the distance to the Earth, gives 93 to 98 decibels."
+ },
+ "claims": [
+  {"scene": "quiet", "say": "Sound needs something to travel through, and space is almost empty", "url": "https://www.popsci.com/science/does-the-sun-make-noise/", "proof": "needs a medium to carry it"},
+  {"scene": "boil", "say": "About a million hot bubbles, each the size of Texas", "url": "https://www.astronomy.com/observing/what-would-the-sun-sound-like/", "proof": "a million of these at any given time, each about the size"},
+  {"scene": "siren", "say": "Like ten thousand Earths covered in screaming sirens", "url": "https://futurism.com/the-byte/sound-of-the-sun", "proof": "10,000 Earths covered in police sirens, all screaming"},
+  {"scene": "far", "say": "Ninety-three million miles", "url": "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth", "proof": "(93 million miles) away from Earth"},
+  {"scene": "loud", "say": "About a hundred decibels on Earth", "url": "https://www.astronomy.com/observing/what-would-the-sun-sound-like/", "proof": "at around 100 decibels, a bit quieter than the speakers at a rock concert"},
+  {"scene": "loud", "say": "The hundred decibels fit the physics", "calculation": "200 watts a square meter at the Sun, times (the Sun's radius 0.696 million km divided by 149.6 million km) squared, is 0.0043 watts a square meter, which is 96 decibels"},
+  {"scene": "night", "say": "It would get quieter at night", "url": "https://www.astronomy.com/observing/what-would-the-sun-sound-like/", "proof": "as we turn away from the Sun, the roar would fade"},
+  {"scene": "slow", "say": "The sound would need about fourteen years", "calculation": "149.6 billion meters divided by 340 meters a second is 440 million seconds, which is 13.9 years"},
+  {"scene": "slow", "say": "The picture says that light needs 8 minutes", "url": "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth", "proof": "about 8 minutes and 20 seconds to travel from the Sun to Earth"},
+  {"scene": "gone", "say": "You'd hear it for fourteen more years", "url": "https://www.ladbible.com/news/sun-screaming-sirens-revealed-scientists-nasa-851484-20230606", "proof": "we would be listening to its death for fourteen years afterwards"}
+ ],
+ "left_out": [
+  "Real sound waves this strong would break up close to the Sun and turn into heat. Only the description says so",
+  "So much air between the Sun and the Earth would have a huge mass and gravity. Only the description says so",
+  "How long your ears would stand it: that would be medical advice"
+ ],
+ "pictures": {
+  "main_place": "A backyard with a house under a Sun that has a face and shouts, and the space between the Sun and the Earth",
+  "hardest_part": "Showing sound without sound: orange rings, a shouting face, hands on the ears and a meter"
+ },
+ "title": {
+  "picked": "How Loud Would the Sun Be If Space Had Air? #shorts",
+  "not_picked": ["What If You Could Hear the Sun? #shorts"]
+ },
+ "rounds": [
+  {"round": 1, "saw": "Pictures drawn on this computer with guessed word times: the hero was tiny in the silent and the night scene, the sirens were a mess of red and blue, and the numbers were wider than their boxes", "changed": "Bigger hero, a bed on top of the Earth, three sirens on each Earth, wider boxes, and a snail that arrives after 14 years"},
+  {"round": 2, "saw": "Real voice, 43 seconds: every word was recognized except for the spelling of ninety-three, and every title comes on its word. The title lay on the rays of the Sun in the decibel scene and at the end", "changed": "The Sun hangs lower in both scenes"}
+ ],
+ "weak_points": [
+  "The hundred decibels are the estimate of one scientist. Both magazines quote the same person",
+  "In the first seconds the viewer would not hear the Sun yet, because the sound needs 14 years. The video only says this later",
+  "Three scenes show the same backyard with the same hands on the ears",
+  "With the sound off the big surprise, the loudness, is only rings and a meter"
+ ],
+ "skill_problems": [
+  "The kit has no pose for hands on the ears and no faces, so this episode draws its own",
+  "There is no command for a first look on this computer. A small script with guessed word times found most faults before the first test"
+ ]
+}

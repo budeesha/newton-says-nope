@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2027-01-03-2: How loud would the Sun be if space were full of air?
+`episodes/how-loud-is-the-sun`, made by Claude Code, Claude Opus
+- Why this question: Everybody knows that the Sun is hot and bright, and almost nobody has wondered if it is loud. The answer is one clear number, and the slow sound gives a second surprise: you would hear the Sun for years after it went out.
+- Not picked: Is there sound in space? (Very well known. Here it is only one step on the way to a bigger surprise); What if the Moon came closer? (Another end of the world, like the Earth that stops and the Sun that goes out); What if all friction disappeared? (I found no clear number, and it has many small answers instead of one)
+- Opening: Space fills with air, and now you can hear the Sun. How loud is it? (A strange change in the first second, and then the Sun shouts at the viewer.)
+- Answer: About 100 decibels on Earth, close to a rock concert, all day long. It is silent only because space is almost empty. (sure: medium, It is the estimate of one solar scientist, told by two magazines. I checked it: 100 to 300 watts a square meter at the Sun, spread over the distance to the Earth, gives 93 to 98 decibels.)
+- Main place: A backyard with a house under a Sun that has a face and shouts, and the space between the Sun and the Earth. Hardest: Showing sound without sound: orange rings, a shouting face, hands on the ears and a meter
+- Weak points: The hundred decibels are the estimate of one scientist. Both magazines quote the same person; In the first seconds the viewer would not hear the Sun yet, because the sound needs 14 years. The video only says this later; Three scenes show the same backyard with the same hands on the ears; With the sound off the big surprise, the loudness, is only rings and a meter
+- Problems with the skill: The kit has no pose for hands on the ears and no faces, so this episode draws its own; There is no command for a first look on this computer. A small script with guessed word times found most faults before the first test
+
 ## 2027-01-03-1: Can a giant magnet make you float?
 `episodes/float-in-a-magnet`, made by Claude Code, Claude Opus
 - Why this question: Everybody knows that magnets pull iron, and almost nobody knows that they push water, and so people, away. A real frog floated, which is a funny picture and a true proof. The viewer is inside the machine from the first word.
@@ -132,13 +142,3 @@ Use it to be different from the last videos, and to avoid the weak points that c
 - Main place: A beach cut open, with a pit of quicksand and the sea behind it. Hardest: Legs that can be seen through the sand, and lifting a car as a picture for the force on one foot
 - Weak points: Most scenes are the same pit with the same hero, so the middle may feel slow; One page says that a person who struggles a lot could go under. The study author says no, and the video follows the author; The friend who lifts a car may look like a joke and not like a force
 - Problems with the skill: The kit has no happy face, so the hero looks worried or neutral even when free
-
-## 2026-12-29-1: Lightning hits your car. Are you safe?
-`episodes/lightning-hits-car`, made by Claude Code, Claude Opus
-- Why this question: Most people know the answer is yes but give the wrong reason (the rubber tires), so there is a surprise. The viewer is inside the danger from the first word, like the best three Shorts so far.
-- Not picked: Can a tornado pick up a cow? (People died in real tornadoes, and the good numbers are guesses); Can a fan push its own sailboat? (The true answer depends on the sail shape and is hard to show in 40 seconds); Is there sound in space? (Very well known, so there is no surprise)
-- Opening: You're driving through a storm, and lightning hits your car. Are you safe? (You are in the car, the bolt hits within three seconds, and the question is short.)
-- Answer: Yep. In a closed car with a metal roof, the electricity runs around the outside of the metal shell and into the ground. The tires don't protect you. (sure: high, The National Weather Service, two university pages and Live Science all say the same.)
-- Main place: A car cut open from the side on a stormy night road. Hardest: Showing that the electricity runs in the shell and not inside: moving dots and a glowing line follow the outline of the car
-- Weak points: Every scene is the same car on the same dark road, so the scenes look alike; The melted antenna and the flat tire are small on a phone; Many people already know that a car is safe, so only the reason is new
-- Problems with the skill: The kit has no happy or surprised face, so a calm hero looks the same as before
