@@ -3,6 +3,16 @@
 Written by the maker itself in `choices.json` of each episode, and put here by GitHub. Don't edit this file.
 Use it to be different from the last videos, and to avoid the weak points that come back.
 
+## 2027-01-03-1: Can a giant magnet make you float?
+`episodes/float-in-a-magnet`, made by Claude Code, Claude Opus
+- Why this question: Everybody knows that magnets pull iron, and almost nobody knows that they push water, and so people, away. A real frog floated, which is a funny picture and a true proof. The viewer is inside the machine from the first word.
+- Not picked: Could an airplane toilet suck you in? (Close to the plane door video: air pressure on a hole again); What if all friction disappeared? (Funny, but I found no clear number and it has many small answers instead of one); What if you fell into a black hole? (Falling again, and nobody can check what happens inside)
+- Opening: You climb into a giant magnet. Could it make you float? (Two short sentences, the viewer is in the machine, and the picture shows the rise before the answer.)
+- Answer: Yep, on paper. A magnet pushes the water in you away, and a frog really floated. For a person it would need a huge magnet and about a billion watts, and nobody has built one. (sure: high, The scientist who floated the frog wrote that a person can be lifted in principle and gave the power, and students of the University of Leicester calculated it independently. They disagree on the strength (almost 40 or 70 tesla), so the voice gives no strength for a person.)
+- Main place: A giant magnet cut open in a lab, with copper coils on both sides and you in the hole. Hardest: A push that nobody can see: blue running lines, yellow arrows, and a body that turns into water
+- Weak points: The billion watts come from one article of the frog scientist in a PDF, and nobody has built the magnet to test it; The hero floats in the same pose in several scenes; The man with the million pounds is a second idea and not needed for the answer; The answer is yep only on paper, which a quick viewer may take for a real machine
+- Problems with the skill: The kit's arrow has a dark edge of a fixed size, so it turns into a black blob when the camera is very close; The kit still has no floating person and no faces, so this episode copies them from stuck-in-a-space-station; facts.py can't read a PDF, and the best page for the power is one
+
 ## 2027-01-02-long: What if you shrank to the size of an ant?
 `long/episodes/shrink-to-ant-size`, made by Claude Code, Claude Opus
 - Why this question: Everybody knows it from movies, and everybody fears the shoe or the spider. The true answer is a surprise: a normal warm room. It is a journey with clear stages (one foot, three inches, one inch, an ant, dust, a germ, an atom), and one rule explains all of them. It is not falling and not the end of the world, like the last long videos.
